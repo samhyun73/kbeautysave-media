@@ -15,18 +15,18 @@
     {
       "say": "Leaving your sheet mask on until it dries? Here's the better way.",
       "query": [
-        "woman sheet mask face",
-        "sheet mask skincare",
-        "face mask relaxing woman"
+        "facial mask woman home",
+        "beauty face mask",
+        "woman skincare mirror towel"
       ]
     },
     {
       "say": "Wash your face and pat on toner first.",
       "label": "Step 1",
       "query": [
-        "woman washing face",
-        "toner cotton pad face",
-        "patting skincare face hands"
+        "woman applying toner",
+        "skincare routine bathroom",
+        "washing face water"
       ],
       "check": "Clean skin, toner first"
     },
@@ -34,9 +34,9 @@
       "say": "Line up the eyes and mouth, then smooth it out from the center.",
       "label": "Step 2",
       "query": [
-        "applying sheet mask",
-        "woman putting on face mask",
-        "sheet mask mirror"
+        "facial mask applying",
+        "cosmetic face mask",
+        "woman beauty mask mirror"
       ],
       "check": "Eyes first, smooth outward"
     },
@@ -44,9 +44,9 @@
       "say": "Leave it on fifteen to twenty minutes, or what the pack says.",
       "label": "Step 3",
       "query": [
-        "woman relaxing face mask",
-        "sheet mask lying down",
-        "face mask spa relax"
+        "face mask relax",
+        "woman relaxing bathrobe",
+        "beauty mask relax sofa"
       ],
       "check": "15 to 20 minutes"
     },
@@ -54,9 +54,9 @@
       "say": "Take it off while it's still wet, pat the extra in, and seal with moisturizer.",
       "label": "Step 4",
       "query": [
-        "removing face mask",
-        "applying face cream",
-        "moisturizer cream hands face"
+        "woman applying face cream",
+        "face cream skincare",
+        "moisturizer face"
       ],
       "check": "Off while wet, then seal"
     },
@@ -64,17 +64,17 @@
       "say": "The common mistake is waiting until it's dry. Once the sheet dries out, it's just paper on your face.",
       "label": "Common mistake",
       "query": [
-        "woman face mask clock",
-        "sheet mask woman phone",
-        "face mask woman waiting"
+        "woman looking mirror skincare",
+        "skincare bathroom woman",
+        "face mask woman"
       ]
     },
     {
       "say": "Off while it's wet, then seal it in. The shopping link is in my profile.",
       "query": [
-        "glowing skin woman",
-        "woman touching face skincare",
-        "healthy skin woman mirror"
+        "woman applying cream mirror",
+        "skincare glow woman",
+        "woman smiling mirror skincare"
       ]
     }
   ],
