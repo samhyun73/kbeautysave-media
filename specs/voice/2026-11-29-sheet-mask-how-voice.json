@@ -18,6 +18,10 @@
         "facial mask woman home",
         "beauty face mask",
         "woman skincare mirror towel"
+      ],
+      "clips": [
+        "pb210574",
+        "pb210846"
       ]
     },
     {
@@ -28,7 +32,11 @@
         "skincare routine bathroom",
         "washing face water"
       ],
-      "check": "Clean skin, toner first"
+      "check": "Clean skin, toner first",
+      "clips": [
+        "cvbg3TnsGFZw",
+        "pb103255"
+      ]
     },
     {
       "say": "Line up the eyes and mouth, then smooth it out from the center.",
@@ -38,7 +46,10 @@
         "cosmetic face mask",
         "woman beauty mask mirror"
       ],
-      "check": "Eyes first, smooth outward"
+      "check": "Eyes first, smooth outward",
+      "clips": [
+        "pb209634"
+      ]
     },
     {
       "say": "Leave it on fifteen to twenty minutes, or what the pack says.",
@@ -48,7 +59,11 @@
         "woman relaxing bathrobe",
         "beauty mask relax sofa"
       ],
-      "check": "15 to 20 minutes"
+      "check": "15 to 20 minutes",
+      "clips": [
+        "pb23644",
+        "pb1700"
+      ]
     },
     {
       "say": "Take it off while it's still wet, pat the extra in, and seal with moisturizer.",
@@ -58,7 +73,11 @@
         "face cream skincare",
         "moisturizer face"
       ],
-      "check": "Off while wet, then seal"
+      "check": "Off while wet, then seal",
+      "clips": [
+        "pb117113",
+        "pb38080"
+      ]
     },
     {
       "say": "The common mistake is waiting until it's dry. Once the sheet dries out, it's just paper on your face.",
@@ -67,6 +86,10 @@
         "woman looking mirror skincare",
         "skincare bathroom woman",
         "face mask woman"
+      ],
+      "clips": [
+        "cvawZzHfhHhC",
+        "cvWdw6RibTBZ"
       ]
     },
     {
@@ -75,6 +98,10 @@
         "woman applying cream mirror",
         "skincare glow woman",
         "woman smiling mirror skincare"
+      ],
+      "clips": [
+        "cvJOVHfRRxzH",
+        "cvwEgILCSBPK"
       ]
     }
   ],
