@@ -1,0 +1,15 @@
+{
+ "slug": "day60x3-clay-mask-how",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2062,
+ "hangul": "클레이 팩",
+ "frames": [
+  {"type": "hook", "kicker": "Clay mask basics", "title": "Clay mask cracking?", "sub": "Rinse it sooner ↓", "dur": 2.5},
+  {"type": "step", "title": "Thin layer", "line": "nose, forehead, chin", "sub": "Skip dry cheeks.", "dur": 2.6},
+  {"type": "step", "title": "Rinse early", "line": "about 10 min, still damp", "sub": "Lukewarm water, soft hands.", "dur": 2.6},
+  {"type": "step", "title": "Then hydrate", "line": "toner and moisturizer", "sub": "Once or twice a week.", "dur": 2.6},
+  {"type": "statement", "lines": ["Damp clay,", "happy skin."], "sub": "Cracked means too long.", "dur": 2.4},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ]
+}

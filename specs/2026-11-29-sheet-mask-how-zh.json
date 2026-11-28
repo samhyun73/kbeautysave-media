@@ -1,0 +1,16 @@
+{
+  "slug": "day60-sheet-mask-how-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 60,
+  "hangul": "시트 마스크",
+  "frames": [
+    {"type": "hook", "kicker": "시트 마스크 · 面膜怎么敷", "title": "敷到干？", "sub": "20分钟就够 ↓", "dur": 2.5},
+    {"type": "step", "title": "先做准备", "line": "洁面后拍爽肤水", "sub": "皮肤微微湿润", "dur": 2.3},
+    {"type": "step", "title": "先对眼睛", "line": "从中间往外抚平", "sub": "挤出小气泡", "dur": 2.3},
+    {"type": "step", "title": "定个时", "line": "15到20分钟", "sub": "或按包装说明", "dur": 2.3},
+    {"type": "step", "title": "趁湿揭下", "line": "剩下的精华拍开", "sub": "再薄涂一层面霜", "dur": 2.3},
+    {"type": "statement", "lines": ["趁湿揭，", "再锁水。"], "sub": "干了就只是一张纸", "dur": 2.5},
+    {"type": "cta", "title": "收藏备用", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}

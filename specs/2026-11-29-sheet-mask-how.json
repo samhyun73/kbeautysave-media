@@ -1,0 +1,44 @@
+{
+  "slug": "day60-sheet-mask-how",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 60,
+  "hangul": "시트 마스크",
+  "frames": [
+    {"type": "hook", "kicker": "Sheet mask basics", "title": "Sheet mask on for 40 minutes?", "sub": "20 is plenty ↓", "dur": 2.5},
+    {"type": "step", "title": "Prep first", "line": "wash, then toner", "sub": "Skin a little damp.", "dur": 2.3},
+    {"type": "step", "title": "Eyes first", "line": "smooth from the center", "sub": "Push out the air bubbles.", "dur": 2.3},
+    {"type": "step", "title": "Set a timer", "line": "15 to 20 minutes", "sub": "Or what the pack says.", "dur": 2.3},
+    {"type": "step", "title": "Peel it off", "line": "while it's still wet", "sub": "Pat the extra in, then seal.", "dur": 2.3},
+    {"type": "statement", "lines": ["Wet off,", "then seal."], "sub": "A dry sheet is just paper.", "dur": 2.5},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ],
+  "pin": {
+    "kicker": "Sheet masks",
+    "title": "Sheet Mask Basics",
+    "sub": "Two steps people skip",
+    "steps": [
+      {"title": "Prep first", "body": "Toner on clean skin."},
+      {"title": "Off while wet", "body": "Pat in, then seal."}
+    ],
+    "avoid": ["Wearing it till dry", "Rinsing it off"],
+    "note": "Find Korean sheet masks at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Winter Mask List",
+      "dates": "29 Nov – 5 Dec",
+      "dates_label": "Awards week",
+      "sub": "On Olive Young Global · deals vary by country",
+      "items": [
+        {"title": "Hydrating sheet masks", "body": "A box for 2 to 3 nights a week."},
+        {"title": "A sleeping mask", "body": "Last step on dry winter nights."},
+        {"title": "A wash-off clay mask", "body": "T-zone only, once a week."},
+        {"title": "A simple moisturizer", "body": "To seal in every mask."}
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

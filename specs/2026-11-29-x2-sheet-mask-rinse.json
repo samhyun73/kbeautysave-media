@@ -1,0 +1,15 @@
+{
+ "slug": "day60x2-sheet-mask-rinse",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1061,
+ "hangul": "에센스",
+ "frames": [
+  {"type": "hook", "kicker": "Sheet mask mistake", "title": "Rinsing after a sheet mask?", "sub": "Keep the essence ↓", "dur": 2.5},
+  {"type": "step", "title": "Don't rinse", "line": "pat the extra in", "sub": "Fingertips, about 30 seconds.", "dur": 2.6},
+  {"type": "step", "title": "Neck next", "line": "spread what's left down", "sub": "Nothing goes to waste.", "dur": 2.6},
+  {"type": "step", "title": "Seal it", "line": "thin moisturizer on top", "sub": "So it doesn't dry off.", "dur": 2.6},
+  {"type": "statement", "lines": ["Pat it in,", "don't wash it off."], "sub": "The essence is the point.", "dur": 2.4},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ]
+}
