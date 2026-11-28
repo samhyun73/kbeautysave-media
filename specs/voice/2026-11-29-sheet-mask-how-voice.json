@@ -1,0 +1,85 @@
+{
+  "type": "voice_short",
+  "slug": "v10-sheet-mask-how",
+  "lang": "en",
+  "hangul": "시트 마스크",
+  "headline": "How to use a sheet mask",
+  "mood": "bright",
+  "seed": 60,
+  "voice_id": "tc_692799c46508f6b9468c54c7",
+  "tempo": 1.1,
+  "emotion": "competence",
+  "shareable_line": "Off while it's wet, then seal it in.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Leaving your sheet mask on until it dries? Here's the better way.",
+      "query": [
+        "woman sheet mask face",
+        "sheet mask skincare",
+        "face mask relaxing woman"
+      ]
+    },
+    {
+      "say": "Wash your face and pat on toner first.",
+      "label": "Step 1",
+      "query": [
+        "woman washing face",
+        "toner cotton pad face",
+        "patting skincare face hands"
+      ],
+      "check": "Clean skin, toner first"
+    },
+    {
+      "say": "Line up the eyes and mouth, then smooth it out from the center.",
+      "label": "Step 2",
+      "query": [
+        "applying sheet mask",
+        "woman putting on face mask",
+        "sheet mask mirror"
+      ],
+      "check": "Eyes first, smooth outward"
+    },
+    {
+      "say": "Leave it on fifteen to twenty minutes, or what the pack says.",
+      "label": "Step 3",
+      "query": [
+        "woman relaxing face mask",
+        "sheet mask lying down",
+        "face mask spa relax"
+      ],
+      "check": "15 to 20 minutes"
+    },
+    {
+      "say": "Take it off while it's still wet, pat the extra in, and seal with moisturizer.",
+      "label": "Step 4",
+      "query": [
+        "removing face mask",
+        "applying face cream",
+        "moisturizer cream hands face"
+      ],
+      "check": "Off while wet, then seal"
+    },
+    {
+      "say": "The common mistake is waiting until it's dry. Once the sheet dries out, it's just paper on your face.",
+      "label": "Common mistake",
+      "query": [
+        "woman face mask clock",
+        "sheet mask woman phone",
+        "face mask woman waiting"
+      ]
+    },
+    {
+      "say": "Off while it's wet, then seal it in. The shopping link is in my profile.",
+      "query": [
+        "glowing skin woman",
+        "woman touching face skincare",
+        "healthy skin woman mirror"
+      ]
+    }
+  ],
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
+}
