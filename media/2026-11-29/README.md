@@ -7,3 +7,4 @@
 - Clips (Pixabay + Coverr): pb210574, cvbg3TnsGZFw, pb209634, pb23644, pb117113, pb38080, pb210846, pb103255, cvwEgILCSBPK → captions carry "🎥 Stock footage: Coverr"
 - No code, no link; captions point to the profile. ai_generated: false (stock footage only)
 - Made and scheduled by the unattended daily run (RUNBOOK 5v)
+- Buffer (19:00 KST 2026-11-29, all `scheduled`, durationMs 33700): IG 6b0b696e5d4376bde3ea40ef · FB 6b0b69796deb644351ec184f · YT 6b0b69795e276ead9fe34401
