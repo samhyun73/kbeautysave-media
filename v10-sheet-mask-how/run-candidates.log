@@ -1,29 +1,29 @@
-  search 'woman sheet mask face': 60 Pixabay, 0 Coverr
-  search 'sheet mask skincare': 60 Pixabay, 0 Coverr
-  search 'face mask relaxing woman': 60 Pixabay, 0 Coverr
-scene 1: 8 on-topic clips (0 Coverr)
-  search 'woman washing face': 60 Pixabay, 0 Coverr
-  search 'toner cotton pad face': 60 Pixabay, 0 Coverr
-  search 'patting skincare face hands': 60 Pixabay, 1 Coverr
-scene 2: 8 on-topic clips (1 Coverr)
-  search 'applying sheet mask': 60 Pixabay, 0 Coverr
-  search 'woman putting on face mask': 60 Pixabay, 4 Coverr
-  search 'sheet mask mirror': 60 Pixabay, 0 Coverr
-scene 3: 5 on-topic clips (0 Coverr)
-  search 'woman relaxing face mask': 60 Pixabay, 0 Coverr
-  search 'sheet mask lying down': 60 Pixabay, 0 Coverr
-  search 'face mask spa relax': 60 Pixabay, 0 Coverr
+  search 'facial mask woman home': 60 Pixabay, 1 Coverr
+  search 'beauty face mask': 60 Pixabay, 30 Coverr
+  search 'woman skincare mirror towel': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (1 Coverr)
+  search 'woman applying toner': 60 Pixabay, 0 Coverr
+  search 'skincare routine bathroom': 60 Pixabay, 0 Coverr
+  search 'washing face water': 60 Pixabay, 0 Coverr
+scene 2: 8 on-topic clips (0 Coverr)
+  search 'facial mask applying': 60 Pixabay, 0 Coverr
+  search 'cosmetic face mask': 60 Pixabay, 29 Coverr
+  search 'woman beauty mask mirror': 60 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (2 Coverr)
+  search 'face mask relax': 60 Pixabay, 0 Coverr
+  search 'woman relaxing bathrobe': 60 Pixabay, 0 Coverr
+  search 'beauty mask relax sofa': 60 Pixabay, 0 Coverr
 scene 4: 8 on-topic clips (0 Coverr)
-  search 'removing face mask': 60 Pixabay, 0 Coverr
-  search 'applying face cream': 60 Pixabay, 0 Coverr
-  search 'moisturizer cream hands face': 60 Pixabay, 0 Coverr
-scene 5: 0 on-topic clips (0 Coverr)
-  search 'woman face mask clock': 60 Pixabay, 0 Coverr
-  search 'sheet mask woman phone': 60 Pixabay, 0 Coverr
-  search 'face mask woman waiting': 60 Pixabay, 0 Coverr
-scene 6: 3 on-topic clips (0 Coverr)
-  search 'glowing skin woman': 60 Pixabay, 0 Coverr
-  search 'woman touching face skincare': 60 Pixabay, 0 Coverr
-  search 'healthy skin woman mirror': 60 Pixabay, 0 Coverr
-scene 7: 8 on-topic clips (0 Coverr)
-candidates: 40 clips in 7 scenes -> out/vs/candidates.jpg
+  search 'woman applying face cream': 60 Pixabay, 0 Coverr
+  search 'face cream skincare': 60 Pixabay, 0 Coverr
+  search 'moisturizer face': 60 Pixabay, 0 Coverr
+scene 5: 8 on-topic clips (0 Coverr)
+  search 'woman looking mirror skincare': 60 Pixabay, 2 Coverr
+  search 'skincare bathroom woman': 60 Pixabay, 3 Coverr
+  search 'face mask woman': 60 Pixabay, 12 Coverr
+scene 6: 8 on-topic clips (7 Coverr)
+  search 'woman applying cream mirror': 60 Pixabay, 0 Coverr
+  search 'skincare glow woman': 60 Pixabay, 11 Coverr
+  search 'woman smiling mirror skincare': 60 Pixabay, 1 Coverr
+scene 7: 8 on-topic clips (8 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
