@@ -43,7 +43,10 @@
         "painted nails hands",
         "nail polish bottle"
       ],
-      "check": "Roll, don't shake"
+      "check": "Roll, don't shake",
+      "clips": [
+        "pb140928"
+      ]
     },
     {
       "say": "Wipe the brush almost dry, then dab the glitter right where you want it.",
@@ -80,6 +83,10 @@
         "manicure woman",
         "nail polish manicure",
         "red nails hands"
+      ],
+      "clips": [
+        "pb256242",
+        "pb113819"
       ]
     },
     {
@@ -88,6 +95,9 @@
         "manicure hands",
         "painted nails",
         "red nails"
+      ],
+      "clips": [
+        "pb121287"
       ]
     }
   ],
