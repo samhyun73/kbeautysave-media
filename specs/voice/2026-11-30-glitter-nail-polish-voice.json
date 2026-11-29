@@ -2,7 +2,7 @@
   "type": "voice_short",
   "slug": "v11-glitter-nail-polish",
   "lang": "en",
-  "hangul": "글리터 네일",
+  "hangul": "\uae00\ub9ac\ud130 \ub124\uc77c",
   "headline": "Patchy glitter nails?",
   "mood": "calm",
   "seed": 61,
@@ -14,38 +14,81 @@
   "scenes": [
     {
       "say": "Glitter polish going on patchy, with bare spots all over?",
-      "query": ["glitter nail polish", "nail polish sparkle manicure", "glitter nails close up"]
+      "query": [
+        "glitter nail polish",
+        "nail polish sparkle manicure",
+        "glitter nails close up"
+      ],
+      "clips": [
+        "pb121299",
+        "pb121297"
+      ]
     },
     {
       "say": "It's usually not the polish. It's the way you brush it on.",
-      "query": ["painting nails nail polish", "manicure nail polish brush", "woman painting nails"]
+      "query": [
+        "painting nails nail polish",
+        "manicure nail polish brush",
+        "woman painting nails"
+      ],
+      "clips": [
+        "cvH0yI0f2fKq"
+      ]
     },
     {
       "say": "Roll the bottle between your palms, so the glitter isn't stuck at the bottom.",
       "label": "Step 1",
-      "query": ["nail polish bottle hands", "nail polish bottles", "holding nail polish"],
+      "query": [
+        "manicure hands",
+        "painted nails hands",
+        "nail polish bottle"
+      ],
       "check": "Roll, don't shake"
     },
     {
       "say": "Wipe the brush almost dry, then dab the glitter right where you want it.",
       "label": "Step 2",
-      "query": ["applying nail polish close up", "manicure brush nail", "nail art brush"],
-      "check": "Dab, don't sweep"
+      "query": [
+        "applying nail polish close up",
+        "manicure brush nail",
+        "nail art brush"
+      ],
+      "check": "Dab, don't sweep",
+      "clips": [
+        "pb121288",
+        "pb121292"
+      ]
     },
     {
       "say": "Add a second thin layer, then two coats of top coat to smooth the bumps.",
       "label": "Step 3",
-      "query": ["clear top coat nail polish", "manicure finishing", "glossy nails"],
-      "check": "Two top coats"
+      "query": [
+        "clear top coat nail polish",
+        "manicure finishing",
+        "glossy nails"
+      ],
+      "check": "Two top coats",
+      "clips": [
+        "pb121289",
+        "pb121293"
+      ]
     },
     {
       "say": "The common mistake is brushing it on like normal polish. The glitter slides off to the tips.",
       "label": "Common mistake",
-      "query": ["nail polish application", "woman manicure home", "painting fingernails"]
+      "query": [
+        "manicure woman",
+        "nail polish manicure",
+        "red nails hands"
+      ]
     },
     {
       "say": "Dab it, don't brush it. The shopping link is in my profile.",
-      "query": ["sparkly nails hands", "manicured hands glitter", "festive manicure hands"]
+      "query": [
+        "manicure hands",
+        "painted nails",
+        "red nails"
+      ]
     }
   ],
   "cta": {
