@@ -1,0 +1,23 @@
+{
+  "slug": "day61-glitter-nail-polish-zh",
+  "lang": "zh",
+  "mood": "calm",
+  "seed": 61,
+  "hangul": "글리터 네일",
+  "frames": [
+    {"type": "hook", "kicker": "글리터 네일 · 韩式美甲", "title": "亮片不均？", "sub": "问题在刷法 ↓", "dur": 2.5},
+    {"type": "swatch", "title": "节日亮片",
+     "swatches": [
+       {"name": "金色", "color": "#C9A54C", "sheer": false, "finish": "shimmer"},
+       {"name": "银色", "color": "#B9BEC6", "sheer": false, "finish": "shimmer"},
+       {"name": "红色", "color": "#A3192B", "sheer": false, "finish": "shimmer"},
+       {"name": "玫瑰", "color": "#C98A92", "sheer": true, "finish": "shimmer"}
+     ],
+     "sub": "透色打底，亮片在上", "dur": 3.2},
+    {"type": "step", "title": "先搓瓶子", "line": "在掌心来回滚", "sub": "亮片会沉底", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "点涂上去", "line": "按压，别来回刷", "sub": "刷头几乎擦干", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "封层两遍", "line": "抚平凹凸感", "sub": "每层都薄涂", "tone": "cool", "dur": 2.6},
+    {"type": "statement", "lines": ["要点涂，", "不要刷。"], "sub": "亮片放哪就在哪", "dur": 2.5},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}

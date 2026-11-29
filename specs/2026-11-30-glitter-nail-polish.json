@@ -1,0 +1,56 @@
+{
+  "slug": "day61-glitter-nail-polish",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 61,
+  "hangul": "글리터 네일",
+  "frames": [
+    {"type": "hook", "kicker": "글리터 네일 · Korean nails", "title": "Glitter nails look patchy?", "sub": "It's how you brush ↓", "dur": 2.5},
+    {"type": "swatch", "title": "Holiday glitter",
+     "swatches": [
+       {"name": "Gold", "color": "#C9A54C", "sheer": false, "finish": "shimmer"},
+       {"name": "Silver", "color": "#B9BEC6", "sheer": false, "finish": "shimmer"},
+       {"name": "Red", "color": "#A3192B", "sheer": false, "finish": "shimmer"},
+       {"name": "Rose", "color": "#C98A92", "sheer": true, "finish": "shimmer"}
+     ],
+     "sub": "Sheer base, glitter on top.", "dur": 3.2},
+    {"type": "step", "title": "Roll it", "line": "between your palms", "sub": "Glitter sinks to the bottom.", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "Dab it on", "line": "press, don't sweep", "sub": "Wipe the brush almost dry.", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "Seal twice", "line": "two coats of top coat", "sub": "That smooths the bumps.", "tone": "cool", "dur": 2.6},
+    {"type": "statement", "lines": ["Dabbed,", "not brushed."], "sub": "Glitter stays where you put it.", "dur": 2.5},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ],
+  "pin": {
+    "kicker": "Korean nails at home",
+    "title": "Glitter Nails",
+    "sub": "Holiday sparkle, no patches",
+    "swatches": [
+      {"name": "Gold", "color": "#C9A54C", "sheer": false, "finish": "shimmer"},
+      {"name": "Silver", "color": "#B9BEC6", "sheer": false, "finish": "shimmer"},
+      {"name": "Red", "color": "#A3192B", "sheer": false, "finish": "shimmer"}
+    ],
+    "steps": [
+      {"title": "Roll the bottle", "body": "Never shake it."},
+      {"title": "Dab it on", "body": "Press, don't sweep."}
+    ],
+    "avoid": ["Brushing it like polish", "Thick coats"],
+    "note": "Find nail polish at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Glitter Nail Kit",
+      "dates": "29 Nov – 5 Dec",
+      "dates_label": "Awards week",
+      "sub": "On Olive Young Global · deals vary by country",
+      "items": [
+        {"title": "Glitter polish", "body": "Fine gold or silver."},
+        {"title": "A sheer base shade", "body": "So gaps don't show."},
+        {"title": "A thick top coat", "body": "Two coats smooth it."},
+        {"title": "Polish remover", "body": "Plus foil for glitter."}
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

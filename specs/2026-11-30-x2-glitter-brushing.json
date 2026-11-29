@@ -1,0 +1,51 @@
+{
+ "slug": "day61x2-glitter-brushing",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1062,
+ "hangul": "반짝이",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Glitter nail mistake",
+   "title": "Brushing glitter like polish?",
+   "sub": "That's the bald spots ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Wipe the brush",
+   "line": "on the bottle neck",
+   "sub": "Almost dry is right.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Dab, then lift",
+   "line": "where you want glitter",
+   "sub": "No sweeping strokes.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Fill the gaps",
+   "line": "one more dab",
+   "sub": "Thin layers only.",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Dab,",
+    "don't drag."
+   ],
+   "sub": "Then two top coats.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

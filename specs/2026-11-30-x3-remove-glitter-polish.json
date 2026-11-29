@@ -1,0 +1,15 @@
+{
+  "slug": "day61x3-remove-glitter-polish",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 2063,
+  "hangul": "리무버",
+  "frames": [
+    {"type": "hook", "kicker": "Glitter nails off", "title": "Scrubbing glitter polish off?", "sub": "Try the foil way ↓", "dur": 2.5},
+    {"type": "step", "title": "Soak a pad", "line": "cotton plus remover", "sub": "Cut it to nail size.", "dur": 2.6},
+    {"type": "step", "title": "Wrap in foil", "line": "about 5 minutes", "sub": "Let it sit, no rubbing.", "dur": 2.6},
+    {"type": "step", "title": "Press and slide", "line": "toward the tip", "sub": "Most of it comes off.", "dur": 2.6},
+    {"type": "statement", "lines": ["Soak, wait,", "then slide."], "sub": "Hand cream after.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

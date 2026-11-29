@@ -1,0 +1,132 @@
+{
+  "slug": "day61-glitter-nail-polish-ja",
+  "lang": "ja",
+  "mood": "calm",
+  "seed": 61,
+  "hangul": "글리터 네일",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "글리터 네일 · 韓国ネイル",
+      "title": "ラメむら？",
+      "sub": "塗り方を変えるだけ ↓",
+      "dur": 2.5
+    },
+    {
+      "type": "swatch",
+      "title": "冬のラメ",
+      "swatches": [
+        {
+          "name": "ゴールド",
+          "color": "#C9A54C",
+          "sheer": false,
+          "finish": "shimmer"
+        },
+        {
+          "name": "シルバー",
+          "color": "#B9BEC6",
+          "sheer": false,
+          "finish": "shimmer"
+        },
+        {
+          "name": "レッド",
+          "color": "#A3192B",
+          "sheer": false,
+          "finish": "shimmer"
+        },
+        {
+          "name": "ローズ",
+          "color": "#C98A92",
+          "sheer": true,
+          "finish": "shimmer"
+        }
+      ],
+      "sub": "シアーな下地にラメ",
+      "dur": 3.2
+    },
+    {
+      "type": "step",
+      "title": "手で転がす",
+      "line": "ボトルを両手で",
+      "sub": "ラメは底に沈む",
+      "tone": "cool",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "置くように",
+      "line": "なでずに押す",
+      "sub": "ブラシはほぼ空に",
+      "tone": "warm",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "トップ2回",
+      "line": "凹凸をなめらかに",
+      "sub": "1回ずつ薄く",
+      "tone": "cool",
+      "dur": 2.6
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "なでずに、",
+        "置く。"
+      ],
+      "sub": "ラメが思い通りの位置に",
+      "dur": 2.5
+    },
+    {
+      "type": "cta",
+      "title": "保存してね",
+      "code_label": "ログイン後 クーポンコード",
+      "where_html": "<b>Olive Young Global</b> で5%オフ",
+      "tags": "#PR #oliveyoungaffiliate",
+      "dur": 3.0
+    }
+  ],
+  "pin": {
+    "kicker": "韓国風ネイル",
+    "title": "ラメネイル",
+    "sub": "まばらにならない2つのコツ",
+    "swatches": [
+      {
+        "name": "ゴールド",
+        "color": "#C9A54C",
+        "sheer": false,
+        "finish": "shimmer"
+      },
+      {
+        "name": "シルバー",
+        "color": "#B9BEC6",
+        "sheer": false,
+        "finish": "shimmer"
+      },
+      {
+        "name": "レッド",
+        "color": "#A3192B",
+        "sheer": false,
+        "finish": "shimmer"
+      }
+    ],
+    "steps": [
+      {
+        "title": "ボトルを転がす",
+        "body": "振らないこと"
+      },
+      {
+        "title": "置くように塗る",
+        "body": "なでずに押す"
+      }
+    ],
+    "avoid": [
+      "普通に塗る",
+      "厚塗り"
+    ],
+    "note": "ネイルは Olive Young Global で",
+    "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+    "avoid_label": "やらないこと",
+    "tag": "#PR"
+  }
+}
