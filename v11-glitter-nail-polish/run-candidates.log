@@ -1,0 +1,29 @@
+  search 'glitter nail polish': 60 Pixabay, 0 Coverr
+  search 'nail polish sparkle manicure': 60 Pixabay, 0 Coverr
+  search 'glitter nails close up': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (0 Coverr)
+  search 'painting nails nail polish': 60 Pixabay, 3 Coverr
+  search 'manicure nail polish brush': 60 Pixabay, 0 Coverr
+  search 'woman painting nails': 60 Pixabay, 4 Coverr
+scene 2: 8 on-topic clips (4 Coverr)
+  search 'nail polish bottle hands': 60 Pixabay, 0 Coverr
+  search 'nail polish bottles': 60 Pixabay, 0 Coverr
+  search 'holding nail polish': 60 Pixabay, 1 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'applying nail polish close up': 60 Pixabay, 0 Coverr
+  search 'manicure brush nail': 60 Pixabay, 0 Coverr
+  search 'nail art brush': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'clear top coat nail polish': 60 Pixabay, 0 Coverr
+  search 'manicure finishing': 22 Pixabay, 0 Coverr
+  search 'glossy nails': 49 Pixabay, 0 Coverr
+scene 5: 8 on-topic clips (0 Coverr)
+  search 'nail polish application': 60 Pixabay, 0 Coverr
+  search 'woman manicure home': 60 Pixabay, 0 Coverr
+  search 'painting fingernails': 60 Pixabay, 0 Coverr
+scene 6: 8 on-topic clips (0 Coverr)
+  search 'sparkly nails hands': 60 Pixabay, 0 Coverr
+  search 'manicured hands glitter': 60 Pixabay, 0 Coverr
+  search 'festive manicure hands': 60 Pixabay, 0 Coverr
+scene 7: 0 on-topic clips (0 Coverr)
+candidates: 48 clips in 7 scenes -> out/vs/candidates.jpg
