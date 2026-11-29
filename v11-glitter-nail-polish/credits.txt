@@ -5,8 +5,7 @@ pb140928  Amina_Salim (Pixabay)  https://pixabay.com/videos/id-140928/
 pb121288  olenailinska (Pixabay)  https://pixabay.com/videos/id-121288/
 pb121289  olenailinska (Pixabay)  https://pixabay.com/videos/id-121289/
 pb256242  Krzysiek (Pixabay)  https://pixabay.com/videos/id-256242/
-pb113819  fabryflazio (Pixabay)  https://pixabay.com/videos/id-113819/
-pb121287  olenailinska (Pixabay)  https://pixabay.com/videos/id-121287/
+pb121297  olenailinska (Pixabay)  https://pixabay.com/videos/id-121297/
 
 Shot log:
    0.0s  scene 1  pb121299  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
@@ -15,6 +14,6 @@ Shot log:
   10.2s  scene 4  pb121288  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
   14.2s  scene 5  pb121289  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
   18.4s  scene 6  pb256242  manicure, nails, hand, lacquer, woman, beauty
-  20.8s  scene 6  pb113819  manicure, nails, woman, nail technician, hands, treatment, beautician, aesthetics
-  23.1s  scene 7  pb121287  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
-  25.4s  scene 7  pb121287  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
+  20.8s  scene 6  pb256242  manicure, nails, hand, lacquer, woman, beauty
+  23.1s  scene 7  pb121297  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
+  25.4s  scene 7  pb121297  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
