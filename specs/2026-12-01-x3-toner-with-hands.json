@@ -1,0 +1,15 @@
+{
+  "slug": "day62x3-toner-with-hands",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 2064,
+  "hangul": "토너 흡수",
+  "frames": [
+    {"type": "hook", "kicker": "Korean toner tip", "title": "Toner drying before it sinks in?", "sub": "Use your hands ↓", "dur": 2.5},
+    {"type": "step", "title": "Palms first", "line": "a coin-sized pour", "sub": "Warm it for a second.", "dur": 2.6},
+    {"type": "step", "title": "Press it on", "line": "cheeks, forehead, chin", "sub": "Hold, don't slap.", "dur": 2.6},
+    {"type": "step", "title": "Layer twice", "line": "a 2nd thin layer", "sub": "Only where it's dry.", "dur": 2.6},
+    {"type": "statement", "lines": ["Damp skin,", "then cream."], "sub": "Moisturizer within a minute.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

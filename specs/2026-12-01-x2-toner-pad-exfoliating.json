@@ -1,0 +1,15 @@
+{
+  "slug": "day62x2-toner-pad-exfoliating",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 1063,
+  "hangul": "닦토",
+  "frames": [
+    {"type": "hook", "kicker": "Toner pad mistake", "title": "Exfoliating pads every day?", "sub": "Read the label first ↓", "dur": 2.5},
+    {"type": "step", "title": "Check the label", "line": "AHA, BHA or PHA", "sub": "Those are exfoliating.", "dur": 2.6},
+    {"type": "step", "title": "A few nights", "line": "2 or 3 a week", "sub": "Or what the pack says.", "dur": 2.6},
+    {"type": "step", "title": "Swap days", "line": "a hydrating pad instead", "sub": "No scrub the same night.", "dur": 2.6},
+    {"type": "statement", "lines": ["Less often,", "more gently."], "sub": "Skin feels tight? Pause.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

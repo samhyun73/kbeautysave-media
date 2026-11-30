@@ -1,0 +1,114 @@
+{
+  "slug": "day62-toner-pads-how",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 62,
+  "hangul": "토너패드",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "토너패드 · Korean skincare",
+      "title": "Scrubbing with your toner pad?",
+      "sub": "Wipe once, then press ↓",
+      "dur": 2.5
+    },
+    {
+      "type": "step",
+      "title": "Wipe once",
+      "line": "textured side, outward",
+      "sub": "No back and forth.",
+      "tone": "cool",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Flip it",
+      "line": "smooth side, pressed on",
+      "sub": "Pat the rest in.",
+      "tone": "warm",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Mini mask",
+      "line": "2 minutes on dry cheeks",
+      "sub": "Then peel it off.",
+      "tone": "cool",
+      "dur": 2.6
+    },
+    {
+      "type": "list",
+      "title": "Which pad?",
+      "items": [
+        "Hydrating: daily",
+        "Exfoliating: less",
+        "Skip the eye area"
+      ],
+      "sub": "Check the label.",
+      "dur": 3.0
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Wipe once.",
+        "Then press."
+      ],
+      "sub": "Moisturizer next, then base.",
+      "dur": 2.5
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ],
+  "pin": {
+    "kicker": "Korean skincare",
+    "title": "Toner Pads 101",
+    "sub": "Smooth skin before makeup",
+    "steps": [
+      {
+        "title": "Wipe once",
+        "body": "Textured side, outward."
+      },
+      {
+        "title": "Press it in",
+        "body": "Smooth side, then pat."
+      }
+    ],
+    "avoid": [
+      "Scrubbing hard",
+      "Exfoliating pads daily"
+    ],
+    "note": "Find Korean toner pads at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Skin Prep Kit",
+      "dates": "29 Nov – 5 Dec",
+      "dates_label": "Awards week",
+      "sub": "On Olive Young Global · deals vary by country",
+      "items": [
+        {
+          "title": "Hydrating toner pads",
+          "body": "Fine for every day."
+        },
+        {
+          "title": "Exfoliating pads",
+          "body": "2 or 3 nights a week."
+        },
+        {
+          "title": "A light moisturizer",
+          "body": "Right after the pad."
+        },
+        {
+          "title": "Daily sunscreen",
+          "body": "Last step in the morning."
+        }
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

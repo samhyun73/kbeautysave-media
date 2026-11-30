@@ -1,0 +1,16 @@
+{
+  "slug": "day62-toner-pads-how-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 62,
+  "hangul": "토너패드",
+  "frames": [
+    {"type": "hook", "kicker": "토너패드 · 韩式护肤", "title": "棉片狂擦？", "sub": "擦一次就够 ↓", "dur": 2.5},
+    {"type": "step", "title": "轻擦一次", "line": "纹理面，向外擦", "sub": "不要来回搓", "dur": 2.6},
+    {"type": "step", "title": "翻面按压", "line": "光滑面轻轻按", "sub": "剩下的拍进去", "dur": 2.6},
+    {"type": "step", "title": "当小面膜", "line": "干的脸颊敷2分钟", "sub": "然后揭下来", "dur": 2.6},
+    {"type": "list", "title": "选哪种？", "items": ["补水款：每天", "去角质款：少用", "避开眼周"], "sub": "先看标签", "dur": 3.0},
+    {"type": "statement", "lines": ["擦一次，", "再按压。"], "sub": "接着乳霜，再上妆", "dur": 2.5},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}
