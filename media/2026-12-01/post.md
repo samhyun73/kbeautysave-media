@@ -1,6 +1,6 @@
 # 2026-12-01 (화) · 토너패드 사용법: 한 번 닦고, 눌러 주기 (스킨케어 → 메이크업 전 피부 정리)
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **슬라이드 릴** 19:00 KST 자동 게시 (Buffer) — BUFFER_IDS
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **슬라이드 릴** 19:00 KST 자동 게시 (Buffer) — IG 6b0e0a5972c127ea56feacac · FB 6b0e0a5a56eae3eece4ee713 · YT 6b0e0a5a28d82d57f69e92ab
 - 파일: [reel.mp4](reel.mp4) (영어, 16.7초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (중국어, 웨이보용) · [pin.png](pin.png) · [pin2.png](pin2.png) · [cover.png](cover.png)
 - 캡션 원문: [copy/](copy/)
 
