@@ -13,6 +13,7 @@ Markets: US=10, CA=20, UK=170, AU=30, JP=110, PH=1710. Use an event in copy only
 - [US/CA/UK/AU/JP/PH] OY SALE Essential WinterFace Masks Essential WinterFace Masks More Coupons,More Gifts ! More Coupons,More Gifts ! (id 3151)
 - [US/CA/UK/AU/JP/PH] O.Y Creators Program (id 3153)
 - [US/CA/UK/AU/JP/PH] Yves Yves - 5th EP[Cute & Anxiety] Yves - 5th EP[Cute & Anxiety] OLIVE YOUNG EXCLUSIVE OLIVE YOUNG EXCLUSIVE (id 3165)
+- [US/CA/UK/AU/JP/PH] CORTIS CORTIS - The 2nd EP[GREENGREEN playextended] CORTIS - The 2nd EP[GREENGREEN playextended] 'Blue Lips' Lip Mask ver. 'Blue Lips' Lip Mask ver. (id 3167)
 - [US/CA/UK/AU/JP/PH] OY SALE Trending Brand SpotlightLimited-Time Deals Trending Brand SpotlightLimited-Time Deals Shop theTrending Favorites Now Shop theTrending Favorites Now (id 3169)
 - [US/CA/UK/AU/JP/PH] OY WINTER SALE MD's PICKBEST ITEMS ONLY! MD's PICKBEST ITEMS ONLY! Don't Missthe Free Gift Offers Don't Missthe Free Gift Offers (id 3171)
 - [US/CA/UK/AU/JP/PH] HAIR • BODY Your Holiday Wish List🎄Up to~44% & 25 Free Gifts Your Holiday Wish List🎄Up to~44% & 25 Free Gifts All Your FavoritesWrapped Up All Your FavoritesWrapped Up (id 3173)
