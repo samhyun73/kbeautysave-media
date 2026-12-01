@@ -1,69 +1,69 @@
 # YouTube keyword check (autocomplete + top results, US English)
 
-## how to braid your own hair
+## how to make a high ponytail
 
-- Autocomplete: how to braid your own hair, how to braid your own hair men, how to braid your own hair for beginners, how to braid your own hair short hair, how to braid your own hair cornrows, how to braid your own hair from the scalp, how to braid your own hair black people, how to braid your own hair with weave, how to braid your own hair for beginners step by step, how to braid your own hair knotless
-- "how to": how to learn how to braid your own hair, how to braid your own hair, how to braid your own hair for beginners, how to braid your own hair men, how to braid your own hair black people, how to braid your own hair cornrows
-- Top 10: (no data)
+- Autocomplete: how to make a high ponytail, how to make a high ponytail with thick hair, how to make a high ponytail with thin hair, how to make a high ponytail with short hair, how to make a high ponytail with braids, how to make a high ponytail with a claw clip, how to make a high ponytail with two pigtails, how to make a high ponytail with curly hair, how to make a high ponytail on a wig, how to make a high ponytail for cheer
+- "how to": how to make a high ponytail, how to make a high ponytail with short hair, how to make a high ponytail with thick hair, how to make a high ponytail with thin hair, how to make a high ponytail with braids, how to make a high ponytail with clip in extensions
+- Top 10: 1 Shorts; median views 425,108
 
-  - How To Braid Your Own Hair (Hand Placement & Full talk through) [CC] | EverydayHairInspiration · 0 views · None
-  - How to Braid Your Own Hair into Perfect Classic Braid · 0 views · None
-  - How to French Braid Your Own Hair in 5 Minutes - Easy Step-by-Step Tutorial for Beginners · 0 views · None
-  - Learn How To Braid Your Hair For Beginners ⭐️ (IN LESS THAN 5 MINUTES) Handplacement & Step By Step! · 0 views · None
-  - BEGINNERS START HERE!! How To Braid Hair For Complete Beginners (With Hand Placement & More) · 0 views · None
-  - HOW TO DUTCH BRAID YOUR OWN HAIR FOR BEGINNERS · 0 views · None
-  - HOW TO: Braid Your Own Hair | For Beginners · 0 views · None
-  - How To Dutch Braid Your Own Hair Step By Step For Complete Beginners - FULL TALK THROUGH · 0 views · None
-  - How to do braids on yourself | Beginner friendly · 0 views · None
-  - HOW TO FRENCH BRAID YOUR OWN HAIR: STEP BY STEP · 0 views · None
+  - How to Do a High Ponytail | Long Hairstyles · 5,212,363 views · Howcast
+  - HOW TO: BARBIE VOLUMINOUS PONYTAIL. POPULAR TRICK · 9,617,969 views · Sinichka hairstyles
+  - 1 MINUTE PERFECT PONYTAIL HACK! Lots of Volume! · 1,376,694 views · Lainey Ostrom
+  - How To Do A Perfect High Ponytail | In 30 Seconds! · 109,694 views · CDA 18
+  - [S] How to tie your hair with a hair tie for Beginners | How to make a ponytail for beginners | Hair · 362,796 views · Hair Styles By J
+  - HIGH PONYTAIL TUTORIAL. WAY FOR THIN HAIR · 23,403 views · Sinichka hairstyles
+  - How To Tie Your Own Hair Into a Ponytail For COMPLETE BEGINNERS - For Guys & Girls - Easy Hairstyle · 425,108 views · EverydayHairInspiration
+  - Get That Big, Voluminous Ponytail With This One Simple Trick! · 223,966 views · SweetHearts Hair
+  - Quick Tips #4 How to get a lump-free ponytail · 236,678 views · Learn Do Teach Hairstyles “LDT Hairstyles”
+  - My 5 Minute Ponytail Routine - KayleyMelissa · 27,767,424 views · Kayley Melissa
 
-## braid falling out
+## ponytail falling down
 
-- Autocomplete: braids falling out, how to fix a braid that fell out
-- "how to": how to keep your bride from falling out, how to boil ends of braids, how to fix a braid that fell out, how to fix the ends of braids
-- Top 10: 0 Shorts; median views 64,948
+- Autocomplete: ponytails rescue
+- "how to": (none)
+- Top 10: 0 Shorts; median views 468,941
 
-  - “Braids Made My Hair FALL OUT...”| Protective Hair Style Horror Stories Pt.1 · 62,583 views · Thee Mademoiselle
-  - white lady hair falls out  from getting braids 😱 | HAIR CARE NOT RACE · 7,577 views · ITSMECC
-  - 5 Ways to Fix Frays 🙈 | Braid School Ep. 60 · 42,723 views · Vandy Vanity
-  - AFRICAN BRAIDING SHOP DISASTER! Tight Braids, Bald Spots, Bad Attitudes & Hair Trauma | REACTION  · 64,948 views · Jodi The Island Girl
-  - DROOPY BRAID HACK! STOP DOING YOUR BRAID THIS WAY. TRY THIS INSTEAD! Braided Hairstyle | Long Hair · 349,617 views · Lainey Ostrom
-  - MERCY!😱TIGHT BRAIDS ARE LEADING TO BALDNESS | TIGHT BRAIDS AND TRACTION ALOPECIA TIK TOK COMPILATION · 88,816 views · Jodi The Island Girl
-  - Going BALD  From Wigs, Weaves, Braids & Bonnets | Traction Alopecia Warning Signs & Tips · 117,064 views · KJ Nailzit
-  - WHEN HER HAIR FELL OUT WITH THE BRAIDS, SHE CAME TO ME IN TEARS😭 · 1,942 views · Ms Lola Scales
-  - MY EDGES FELL OUT! · 1,493,582 views · Deeper Than Hair TV
-  - STORY TIME | WORST Braid Experience EVER | She Made My Hair Fall Out!! · 13,342 views · Zhané 
+  - My 5 Minute Ponytail Routine - KayleyMelissa · 27,767,424 views · Kayley Melissa
+  - Ponytail Fall · 60 views · Sabrina Carbajal
+  - How To: Voluminous Easy Ponytail Hair Tutorial 👰‍♀️ Perfect Prom, Bridal, Wedding Hairstyle · 468,941 views · Alex Gaboury
+  - How to Do a High Ponytail | Long Hairstyles · 5,212,363 views · Howcast
+  - How To: Prevent Ponytail From Sagging | Keep your pony HIGH ALL DAY! · 95,184 views · MakeupAndArtFreak
+  - Create a high ponytail on long thick heavy hair that won't slip or fall down - AT ALL. · 21,910 views · Create Beautiful Hair
+  - Hu Di at Ltress - the SOUND of her long ponytail crashing on the ceiling ! (vs391) · 13,595 views · longhairaddiction
+  - lady ponytail falls off while flipping · 387 views · Shakira Foster
+  - Quick & Easy drawstring Wavy Ponytail Transformation · 666,013 views · Hair Are Us TV
+  - HALF UP PUFFY PONYTAIL | Easy Hairstyles for Medium Long Hair · 652,581 views · Missy Sue
 
-## easy braided hairstyles
+## how to make ponytail look fuller
 
-- Autocomplete: easy braided hairstyles, easy braided hairstyles for black women, easy braided hairstyles for black hair little girl, easy braided hairstyles for beginners, easy braided hairstyles black hair, easy braided hairstyles for short hair, easy braided hairstyles for long hair, easy braided hairstyles natural hair, easy braided hairstyles to do on yourself, easy braided hairstyles men
-- "how to": how to do easy plait hairstyles, easiest braids for beginners, how to easy braid, how to easy braid hair
-- Top 10: (no data)
+- Autocomplete: how to make ponytail look fuller, how to make ponytail look thicker, how to make ponytail look bigger natural hair, how to make your ponytail look fuller, how to make your ponytail look fuller black, how to make a high ponytail look fuller, how to make your ponytail look bigger, how to make your ponytail look bigger with short hair, how to make your ponytail look bigger natural hair
+- "how to": how to make ponytail look fuller, how to make your ponytail look fuller, how to make your ponytail look fuller black, how to make ponytail look thicker, how to make ponytail look bigger natural hair, how to make a high ponytail look fuller
+- Top 10: 0 Shorts; median views 346,203
 
-  - ‼️100+ QUICK & EASY BRAIDED HAIRSTYLES IDEAS🔥FOR BLACK WOMEN · 0 views · None
-  - Look & Learn Trending Stitch Braid Style · 0 views · None
-  - KNOTLESS BRAID TUTORIAL | for visual learners | beginner-friendly step by step · 0 views · None
-  - 10 SIMPLE and BEAUTIFUL hairstyles for every day! Easy braided hairstyles. · 0 views · None
-  - BEGINNERS START HERE!! How To Braid Hair For Complete Beginners (With Hand Placement & More) · 0 views · None
-  - 10 EASY Braids For Beginners - ALL THE BRAIDS YOU NEED! ⭐️ Cute & Easy Summer Hairstyles ⭐️ · 0 views · None
-  - THE 2 MINUTE ROPE BRAID HAIRSTYLE  HAIRSTYLE | THE FRECKLED FOX · 0 views · None
-  - How To French Braid for Beginners with ZERO Experience | Easy Step-by-Step Guide · 0 views · None
-  - How to French Braid Your Own Hair in 5 Minutes - Easy Step-by-Step Tutorial for Beginners · 0 views · None
-  - 10 EASY HEATLESS BACK TO SCHOOL BRAIDED HAIRSTYLES! · 0 views · None
+  - HOW TO: BARBIE VOLUMINOUS PONYTAIL. POPULAR TRICK · 9,617,969 views · Sinichka hairstyles
+  - 1 MINUTE PERFECT PONYTAIL HACK! Lots of Volume! · 1,376,697 views · Lainey Ostrom
+  - My 5 Minute Ponytail Routine - KayleyMelissa · 27,767,424 views · Kayley Melissa
+  - How to Make Thin Hair Look Fuller in a High Ponytail With Halo Hair Extensions · 207,250 views · Sitting Pretty Halo Hair Extensions
+  - High Ponytail Hack for LOTS of Volume | Chris Appleton · 52,988 views · Rachael Ray Show
+  - Thin Hair Ponytail Hack | Turn Flat Hair Into a Full Ponytail · 7,437 views · DIY Hairschool
+  - How To: Long Ponytail WITHOUT Extensions || Long Hair hack revisited || AccordingToChloeC · 20,967 views · HelloChloeC
+  - HOW TO: FULL PONYTAIL HAIR HACK YOU NEED TO TRY! MEDIUM & LONG HAIRSTYLE · 346,203 views · Lainey Ostrom
+  - How to Do a High Ponytail | Long Hairstyles · 5,212,377 views · Howcast
+  - A Perkier Ponytail for Thin/Flat Hair || PollyPocketBeauty · 291,495 views · It's_CaraLouise
 
-## korean braid hairstyle
+## easy hairstyles
 
-- Autocomplete: korean braid hairstyles, korean braid hairstyle tutorial, korean braid hairstyles short hair, korean braid hairstyles long hair, korean braid hairstyles for medium hair, korean braid hairstyles short hair for school, korean braid hairstyles easy, korean braid hairstyle for school, korean braid hairstyles one side, korean braid hairstyles short hair tutorial
-- "how to": how to make korean braid hairstyle, how to do korean hairstyle braids, how to make korean one braid hairstyle, how to do a korean braid, how to korean braid
-- Top 10: 0 Shorts; median views 89,140
+- Autocomplete: easy hairstyles, easy hairstyles for school, easy hairstyles for long hair, easy hairstyles for short hair, easy hairstyles for kids, easy hairstyles for curly hair, easy hairstyles for girls, easy hairstyles for black women, easy hairstyles to do, easy hairstyles to do on yourself
+- "how to": how to easy hairstyles, how to easy hairstyles for medium hair, how to easy hairstyles for long hair, easy hairstyle, how to do easy hairstyles, how to make easy hairstyles
+- Top 10: 0 Shorts; median views 751,631
 
-  - Voluminous Twin Braid Hairstyle ✨🫶🏻 · 238,108 views · Krista Hair Diary
-  - KOREAN HAIRSTYLE FOR SCHOOL GIRL ONE SIDE HAIRSTYLES  💖 · 57,959 views · dee_radiant
-  - Quick & Easy Cute Hairstyle Tutorial🌻Best braid*Korean Style for Girls · 450,996 views · Ruli Still
-  - 𝐊𝐨𝐫𝐞𝐚𝐧 𝐎𝐧𝐞 𝐬𝐢𝐝𝐞 𝐛𝐫𝐚𝐢𝐝 𝐡𝐚𝐢𝐫𝐬𝐭𝐲𝐥𝐞 🎀✨||𝐒𝐢𝐝𝐞 𝐛𝐫𝐚𝐢𝐝 𝐡𝐚𝐢𝐫𝐬𝐭𝐲𝐥𝐞|| · 6,825 views · 𝐒𝐞𝐥𝐟 𝐜𝐚𝐫𝐞 𝐇𝐚𝐜𝐤𝐬 ☾
-  - How to Do a Dragon Braid: Step by Step Tutorial for Beginners · 1,980,919 views · Elina Hair Story
-  - 𝐊𝐨𝐫𝐞𝐚𝐧 𝐜𝐮𝐭𝐞 𝐥𝐨𝐧𝐠 𝐡𝐚𝐢𝐫𝐬𝐭𝐲𝐥𝐞 𝐟𝐨𝐫 𝐠𝐢𝐫𝐥𝐬 🎀✨💗|| · 89,140 views · 𝐒𝐞𝐥𝐟 𝐜𝐚𝐫𝐞 𝐇𝐚𝐜𝐤𝐬 ☾
-  - Cute Korean Hairstyle For School And College 🌟| Every day Hairstyle|Quick & Easy Hairstyles Tutorial · 33,433 views · 𝗚𝘂𝗻𝗻𝘂'𝘀 𝗚𝗹𝗼𝘄 𝗨𝗽 🖤
-  - Super Easy & Cute Braid Hairstyle Tutorials Korean Style for Girls 💐💐 · 14,153 views · Ruli Still
-  - Super Easy & Cute Braid Hairstyles Tutorials Korean Style for Girls 🔥🌴 · 1,804,188 views · Ruli Still
-  - Cute Korean braid hairstyle#longhair#hairstyleforgirls#riyahairstyles  · 157 views · Riya hairstyles 
+  - BACK TO SCHOOL HAIRSTYLES!! *HEATLESS* *EASY* · 622,654 views · Emily Heal
+  - BAD AT HAIR? do these hairstyles for each day of the week *easy* · 141,873 views · jasmine le
+  - SUCK AT HAIR? TRY THESE SIMPLE HAIRSTYLES FOR BEGINNERS - SHORT, MEDIUM, LONG HAIR | EASY HAIRSTYLES · 751,631 views · Lainey Ostrom
+  - 6 easy hairstyles for school 𐙚₊˚⊹ my go-to hairstyles! · 573,624 views · anine 
+  - NOT GOOD AT HAIR? TRY THESE EASY HAIRSTYLES THAT ARE PERFECT FOR BEGINNERS- Short, Medium, Long Hair · 163,459 views · Lainey Ostrom
+  - EASY 2 Minute rolled chignon bun hair tutorial · 2,275,784 views · Hair Angels
+  - EASY UPDO HACK YOU NEED TO TRY! MEDIUM & LONG HAIRSTYLES · 6,023,617 views · Lainey Ostrom
+  - 6 Easy Hairstyles You Need to Learn · 48,905 views · Jam Damian
+  - Back To School Hairstyles *EASY* · 2,462,682 views · Leah Halton
+  - Easy Different Type Of Hairstyles | Beautiful & Simple Hairstyle Tutorial | New Hairstyle For Girls · 2,197,300 views · Cẩm Nang Sống
