@@ -1,7 +1,7 @@
 # 2026-12-02 (수) · 포니테일이 자꾸 내려갈 때: 하나 말고 두 개로 묶기 (K-헤어 · 보이스 쇼츠 날)
 
 - 수요일 · 보이스 쇼츠(IG + FB + YouTube, 19:00 KST, Buffer) + 직접 게시 키트 (X ×3 · Pinterest ×3 · 웨이보)
-- 파일: [short.mp4](short.mp4) (보이스 쇼츠, 19:00 예약분) · [reel.mp4](reel.mp4) (영어 슬라이드, 18.8초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [pin.png](pin.png) · [pin2.png](pin2.png) · [cover.png](cover.png)
+- 파일: [short.mp4](short.mp4) (보이스 쇼츠, 19:00 예약분) · [reel.mp4](reel.mp4) (영어 슬라이드, 16.7초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [pin.png](pin.png) · [pin2.png](pin2.png) · [cover.png](cover.png)
 
 ## 이벤트 (events 브랜치 2026-12-02/events.md)
 - 01:17 크론 결과가 08:3x에 없어서 events.yml 수동 실행 (~4분)
