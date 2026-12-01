@@ -14,39 +14,92 @@
   "scenes": [
     {
       "say": "Your ponytail keeps sliding down, no matter how tight you tie it?",
-      "query": ["woman ponytail hair", "high ponytail", "ponytail back view"]
+      "query": [
+        "woman ponytail hair",
+        "high ponytail",
+        "ponytail back view"
+      ],
+      "clips": [
+        "cvM1YtkmH7HL"
+      ]
     },
     {
       "say": "It's not your hair. It's one elastic holding all of it.",
-      "query": ["woman tying hair", "hair tie ponytail", "tying hair mirror"]
+      "query": [
+        "woman tying hair",
+        "hair tie ponytail",
+        "tying hair mirror"
+      ],
+      "clips": [
+        "cvcj87MotOwF"
+      ]
     },
     {
       "say": "Brush it up with your head tipped back a little, so the nape stays smooth.",
       "label": "Step 1",
-      "query": ["brushing hair woman", "woman brushing long hair", "hair brush"],
-      "check": "Head tipped back"
+      "query": [
+        "brushing hair woman",
+        "woman brushing long hair",
+        "hair brush"
+      ],
+      "check": "Head tipped back",
+      "clips": [
+        "pb131613",
+        "pb131603"
+      ]
     },
     {
       "say": "Split it into a top half and a bottom half, and tie each one on its own.",
       "label": "Step 2",
-      "query": ["woman tying ponytail", "hair elastic", "sectioning hair"],
-      "check": "Two small ponytails"
+      "query": [
+        "woman tying ponytail",
+        "hair elastic",
+        "sectioning hair"
+      ],
+      "check": "Two small ponytails",
+      "clips": [
+        "cvStyIWAb2yj"
+      ]
     },
     {
       "say": "Let the top tail fall over the bottom one, then loosen the crown with your fingers.",
       "label": "Step 3",
-      "query": ["woman touching hair", "fixing hair mirror", "ponytail hairstyle"],
-      "check": "Loosen the crown"
+      "query": [
+        "woman touching hair",
+        "fixing hair mirror",
+        "ponytail hairstyle"
+      ],
+      "check": "Loosen the crown",
+      "clips": [
+        "cvtzVdfYKB9r"
+      ]
     },
     {
       "say": "The common mistake is one tight elastic on heavy hair. It just slides down.",
       "label": "Common mistake",
-      "query": ["long hair woman", "woman hair back view", "hair ponytail"]
+      "query": [
+        "long hair woman",
+        "woman hair back view",
+        "hair ponytail"
+      ],
+      "clips": [
+        "pb43633"
+      ]
     },
     {
       "say": "Two small ponytails hold better than one big one. The shopping link is in my profile.",
-      "query": ["woman ponytail smile", "ponytail walking", "long ponytail"]
+      "query": [
+        "woman ponytail smile",
+        "ponytail walking",
+        "long ponytail"
+      ],
+      "clips": [
+        "pb45132"
+      ]
     }
   ],
-  "cta": {"line": "Shop the K-beauty picks", "main": "Link in my profile"}
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
 }
