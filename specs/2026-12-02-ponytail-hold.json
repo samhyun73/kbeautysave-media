@@ -1,0 +1,43 @@
+{
+  "slug": "day63-ponytail-hold",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 63,
+  "hangul": "포니테일",
+  "frames": [
+    {"type": "hook", "kicker": "포니테일 · Korean hairstyle", "title": "Ponytail sliding down?", "sub": "Tie two, not one ↓", "dur": 2.5},
+    {"type": "step", "title": "Tip back", "line": "brush it up, head tilted", "sub": "Smooth nape, no bumps.", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "Split it", "line": "top half, bottom half", "sub": "A small elastic on each.", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "Stack them", "line": "top tail over the bottom", "sub": "Looks higher and fuller.", "tone": "cool", "dur": 2.6},
+    {"type": "list", "title": "Make it hold", "items": ["Fully dry hair", "Loosen the crown", "Wrap one strand"], "sub": "Light spray last.", "dur": 3.0},
+    {"type": "statement", "lines": ["Two ties.", "Not one."], "sub": "Smaller ponytails hold better.", "dur": 2.5},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ],
+  "pin": {
+    "kicker": "Korean hairstyle",
+    "title": "Ponytail That Holds",
+    "sub": "Higher, fuller, all day",
+    "steps": [
+      {"title": "Split it", "body": "Top and bottom halves."},
+      {"title": "Stack them", "body": "Top tail over bottom."}
+    ],
+    "avoid": ["One tight elastic", "Tying damp hair"],
+    "note": "Find K-beauty hair care at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Party Hair Kit",
+      "dates": "29 Nov – 5 Dec",
+      "dates_label": "Awards week",
+      "sub": "On Olive Young Global · deals vary by country",
+      "items": [
+        {"title": "A light hair oil", "body": "1 drop on the ends."},
+        {"title": "Flexible hairspray", "body": "From arm's length."},
+        {"title": "A paddle brush", "body": "Smooth it up dry."}
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

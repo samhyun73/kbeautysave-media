@@ -1,0 +1,15 @@
+{
+  "slug": "day63x3-messy-bun",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 2065,
+  "hangul": "똥머리",
+  "frames": [
+    {"type": "hook", "kicker": "Messy bun hairstyle", "title": "Messy bun looks flat?", "sub": "Tie it, then loosen ↓", "dur": 2.5},
+    {"type": "step", "title": "Ponytail first", "line": "at the crown, loose", "sub": "Not too tight.", "dur": 2.6},
+    {"type": "step", "title": "Twist, wrap", "line": "around the base", "sub": "Tuck the ends in.", "dur": 2.6},
+    {"type": "step", "title": "Pull it out", "line": "pinch the edges wider", "sub": "Then two bobby pins.", "dur": 2.6},
+    {"type": "statement", "lines": ["Neat base,", "messy top."], "sub": "A few face strands out.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

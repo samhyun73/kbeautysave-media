@@ -1,0 +1,15 @@
+{
+  "slug": "day63x2-ponytail-one-elastic",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 1064,
+  "hangul": "머리끈",
+  "frames": [
+    {"type": "hook", "kicker": "Ponytail mistake", "title": "Pulling it tighter?", "sub": "Tight isn't the fix ↓", "dur": 2.5},
+    {"type": "step", "title": "Ease off", "line": "one firm wrap, not five", "sub": "Tight ones slip on heavy hair.", "dur": 2.6},
+    {"type": "step", "title": "Add a tie", "line": "split it, tie two", "sub": "Each holds half the weight.", "dur": 2.6},
+    {"type": "step", "title": "Add grip", "line": "a little texture spray", "sub": "On smooth, clean hair.", "dur": 2.6},
+    {"type": "statement", "lines": ["Less pull,", "more hold."], "sub": "Kinder to your scalp too.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

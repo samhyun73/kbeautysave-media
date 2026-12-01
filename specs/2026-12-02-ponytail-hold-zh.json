@@ -1,0 +1,16 @@
+{
+  "slug": "day63-ponytail-hold-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 63,
+  "hangul": "포니테일",
+  "frames": [
+    {"type": "hook", "kicker": "포니테일 · 韩系发型", "title": "马尾总掉？", "sub": "扎两个，不扎一个 ↓", "dur": 2.5},
+    {"type": "step", "title": "头微后仰", "line": "往上梳顺", "sub": "后颈更服帖。", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "分两层", "line": "上半、下半", "sub": "各用小皮筋扎。", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "叠起来", "line": "上马尾盖住下面", "sub": "更高更蓬松。", "tone": "cool", "dur": 2.6},
+    {"type": "list", "title": "更持久", "items": ["头发完全吹干", "头顶抓松一点", "一缕发绕皮筋"], "sub": "最后轻喷定型。", "dur": 3.0},
+    {"type": "statement", "lines": ["扎两个，", "不扎一个。"], "sub": "小马尾更稳。", "dur": 2.5},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}
