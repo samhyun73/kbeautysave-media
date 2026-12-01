@@ -1,0 +1,29 @@
+  search 'woman ponytail hair': 60 Pixabay, 25 Coverr
+  search 'high ponytail': 60 Pixabay, 0 Coverr
+  search 'ponytail back view': 60 Pixabay, 1 Coverr
+scene 1: 8 on-topic clips (3 Coverr)
+  search 'woman tying hair': 60 Pixabay, 30 Coverr
+  search 'hair tie ponytail': 60 Pixabay, 0 Coverr
+  search 'tying hair mirror': 60 Pixabay, 0 Coverr
+scene 2: 8 on-topic clips (2 Coverr)
+  search 'brushing hair woman': 60 Pixabay, 14 Coverr
+  search 'woman brushing long hair': 60 Pixabay, 5 Coverr
+  search 'hair brush': 60 Pixabay, 30 Coverr
+scene 3: 8 on-topic clips (5 Coverr)
+  search 'woman tying ponytail': 60 Pixabay, 8 Coverr
+  search 'hair elastic': 60 Pixabay, 7 Coverr
+  search 'sectioning hair': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'woman touching hair': 60 Pixabay, 3 Coverr
+  search 'fixing hair mirror': 60 Pixabay, 0 Coverr
+  search 'ponytail hairstyle': 46 Pixabay, 7 Coverr
+scene 5: 8 on-topic clips (4 Coverr)
+  search 'long hair woman': 60 Pixabay, 30 Coverr
+  search 'woman hair back view': 60 Pixabay, 30 Coverr
+  search 'hair ponytail': 60 Pixabay, 30 Coverr
+scene 6: 8 on-topic clips (5 Coverr)
+  search 'woman ponytail smile': 60 Pixabay, 7 Coverr
+  search 'ponytail walking': 60 Pixabay, 7 Coverr
+  search 'long ponytail': 60 Pixabay, 4 Coverr
+scene 7: 2 on-topic clips (0 Coverr)
+candidates: 50 clips in 7 scenes -> out/vs/candidates.jpg
