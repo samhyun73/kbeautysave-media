@@ -1,0 +1,43 @@
+{
+  "slug": "day64-mascara-no-clumps",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 64,
+  "hangul": "마스카라",
+  "frames": [
+    {"type": "hook", "kicker": "Korean makeup", "title": "Spider lashes after one coat?", "sub": "It's the wand ↓", "dur": 2.5},
+    {"type": "step", "title": "Wipe it", "line": "wand on the tube neck", "sub": "Less formula, fewer clumps.", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "Wiggle up", "line": "zigzag at the roots", "sub": "Then pull to the tips.", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "Coat two", "line": "before coat one dries", "sub": "Thin, not thick.", "tone": "cool", "dur": 2.6},
+    {"type": "list", "title": "Clean finish", "items": ["Clean spoolie", "Comb root to tip", "Let it set"], "sub": "Curl before, never after.", "dur": 3.0},
+    {"type": "statement", "lines": ["Thin coats.", "Clean comb."], "sub": "Never pump the wand.", "dur": 2.5},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ],
+  "pin": {
+    "kicker": "Korean makeup",
+    "title": "Clump-Free Mascara",
+    "sub": "Two moves before coat two",
+    "steps": [
+      {"title": "Wipe the wand", "body": "On the tube neck."},
+      {"title": "Wiggle, lift", "body": "Roots, then tips."}
+    ],
+    "avoid": ["Pumping the wand", "Coating dry lashes"],
+    "note": "Find K-beauty mascaras at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Lash Kit",
+      "dates": "29 Nov – 5 Dec",
+      "dates_label": "Awards week",
+      "sub": "On Olive Young Global · deals vary by country",
+      "items": [
+        {"title": "A lash curler", "body": "Curl before mascara."},
+        {"title": "A clean spoolie", "body": "Comb out any clumps."},
+        {"title": "An eye remover", "body": "Soak, then wipe down."}
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

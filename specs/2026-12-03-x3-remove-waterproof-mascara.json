@@ -1,0 +1,15 @@
+{
+  "slug": "day64x3-remove-waterproof-mascara",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 2066,
+  "hangul": "리무버",
+  "frames": [
+    {"type": "hook", "kicker": "Korean makeup", "title": "Rubbing off mascara?", "sub": "Soak it first ↓", "dur": 2.5},
+    {"type": "step", "title": "Soak a pad", "line": "oil-based eye remover", "sub": "Waterproof needs oil.", "dur": 2.6},
+    {"type": "step", "title": "Hold it", "line": "10 seconds, eyes closed", "sub": "Let it melt the formula.", "dur": 2.6},
+    {"type": "step", "title": "Wipe down", "line": "gently, toward the tips", "sub": "A cotton swab for the roots.", "dur": 2.6},
+    {"type": "statement", "lines": ["Soak,", "don't scrub."], "sub": "Then cleanse as usual.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

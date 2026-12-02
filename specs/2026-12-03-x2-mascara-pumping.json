@@ -1,0 +1,15 @@
+{
+  "slug": "day64x2-mascara-pumping",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 1065,
+  "hangul": "뭉침",
+  "frames": [
+    {"type": "hook", "kicker": "Mascara mistake", "title": "Pumping the wand?", "sub": "It dries it out ↓", "dur": 2.5},
+    {"type": "step", "title": "Stop pumping", "line": "it pushes air in", "sub": "The formula thickens faster.", "dur": 2.6},
+    {"type": "step", "title": "Twist it", "line": "swirl, then pull out", "sub": "Wipe the neck once.", "dur": 2.6},
+    {"type": "step", "title": "Check the date", "line": "about 3 months open", "sub": "Dry and clumpy? Replace it.", "dur": 2.6},
+    {"type": "statement", "lines": ["Twist,", "don't pump."], "sub": "Fresher formula, fewer clumps.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

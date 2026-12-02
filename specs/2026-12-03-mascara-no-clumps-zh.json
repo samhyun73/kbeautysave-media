@@ -1,0 +1,16 @@
+{
+  "slug": "day64-mascara-no-clumps-zh",
+  "lang": "zh",
+  "mood": "calm",
+  "seed": 64,
+  "hangul": "마스카라",
+  "frames": [
+    {"type": "hook", "kicker": "마스카라 · 韩系眼妆", "title": "睫毛结块？", "sub": "问题在刷头 ↓", "dur": 2.5},
+    {"type": "step", "title": "先刮刷头", "line": "在瓶口刮一下", "sub": "量少不结块。", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "根部轻抖", "line": "再慢慢往上刷", "sub": "刷到睫毛尖。", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "趁湿再刷", "line": "第一层未干时", "sub": "薄薄一层。", "tone": "cool", "dur": 2.6},
+    {"type": "list", "title": "最后梳开", "items": ["干净睫毛梳", "从根梳到尖", "等它定型"], "sub": "先夹睫毛再刷。", "dur": 3.0},
+    {"type": "statement", "lines": ["薄涂，", "再梳开。"], "sub": "别抽插刷头。", "dur": 2.5},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}
