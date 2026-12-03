@@ -1,0 +1,51 @@
+{
+ "slug": "day65x2-wet-base-snowflakes",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1066,
+ "hangul": "건조",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Nail art mistake",
+   "title": "Drawing on a wet base?",
+   "sub": "Lines drag and smear ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Go thin",
+   "line": "two thin base coats",
+   "sub": "Thick coats stay soft.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Wait 10 min",
+   "line": "touch-dry isn't enough",
+   "sub": "The tool digs into soft polish.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Float it",
+   "line": "a full brush of top coat",
+   "sub": "Glide over, don't press.",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Dry base,",
+    "clean lines."
+   ],
+   "sub": "Patience is the whole trick.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

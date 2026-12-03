@@ -1,0 +1,89 @@
+{
+ "slug": "day65-snowflake-nails-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 65,
+ "hangul": "눈꽃 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "눈꽃 네일 · 韩式美甲",
+   "title": "雪花成团？",
+   "sub": "问题在工具 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "冬日底色",
+   "swatches": [
+    {
+     "name": "藏青",
+     "color": "#1F2A4D",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "莓红",
+     "color": "#7A1F35",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "奶白",
+     "color": "#EDE3DC",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "冰蓝",
+     "color": "#A9C4D8",
+     "sheer": true,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "深色或奶白打底。",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "底色先干",
+   "line": "薄涂两层等10分钟",
+   "sub": "湿的会拖花。",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "用牙签",
+   "line": "白色甲油滴在锡纸上",
+   "sub": "别用瓶刷。",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "先十再叉",
+   "line": "每笔短短一下",
+   "sub": "末端点个点。",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "细线，",
+    "小点。"
+   ],
+   "sub": "亮油轻轻带过。",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

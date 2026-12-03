@@ -1,0 +1,83 @@
+{
+  "type": "voice_short",
+  "slug": "v13-snowflake-nails",
+  "lang": "en",
+  "hangul": "눈꽃 네일",
+  "headline": "Messy snowflake nails?",
+  "mood": "calm",
+  "seed": 65,
+  "voice_id": "tc_69f2e455ea79fd197aa0476f",
+  "tempo": 1.1,
+  "emotion": "relief",
+  "shareable_line": "Thin lines and tiny dots look like snow.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Your snowflake nails keep turning into little white blobs?",
+      "query": [
+        "nail art",
+        "manicure nail polish close up",
+        "painted nails winter"
+      ]
+    },
+    {
+      "say": "It's not your hand. It's the brush in the bottle.",
+      "query": [
+        "painting nails nail polish",
+        "nail polish brush",
+        "woman painting nails"
+      ]
+    },
+    {
+      "say": "Paint your base in two thin coats, and let it dry for ten minutes.",
+      "label": "Step 1",
+      "check": "Dry base, 10 min",
+      "query": [
+        "painting nails dark polish",
+        "manicure hands",
+        "nail polish drying"
+      ]
+    },
+    {
+      "say": "Put a drop of white polish on foil, and dip a toothpick in it.",
+      "label": "Step 2",
+      "check": "Toothpick, not the brush",
+      "query": [
+        "nail art detail",
+        "manicure close up",
+        "nail art tool"
+      ]
+    },
+    {
+      "say": "Draw a plus, then an X across it. One short stroke each, and dot every tip.",
+      "label": "Step 3",
+      "check": "Plus, then X",
+      "query": [
+        "nail art drawing",
+        "manicure detail brush",
+        "nail design"
+      ]
+    },
+    {
+      "say": "The common mistake is drawing with the bottle brush. It holds far too much polish.",
+      "label": "Common mistake",
+      "query": [
+        "nail polish bottle brush",
+        "applying nail polish",
+        "manicure"
+      ]
+    },
+    {
+      "say": "Thin lines and tiny dots look like snow. The shopping link is in my profile.",
+      "query": [
+        "manicured hands",
+        "painted nails hands",
+        "hands nails winter"
+      ]
+    }
+  ],
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
+}

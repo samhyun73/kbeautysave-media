@@ -1,0 +1,132 @@
+{
+ "slug": "day65-snowflake-nails-ja",
+ "lang": "ja",
+ "mood": "bright",
+ "seed": 65,
+ "hangul": "눈꽃 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "눈꽃 네일 · 韓国ネイル",
+   "title": "雪がにじむ？",
+   "sub": "道具を変えるだけ ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "冬のベース",
+   "swatches": [
+    {
+     "name": "ネイビー",
+     "color": "#1F2A4D",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "ベリー",
+     "color": "#7A1F35",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "ミルク",
+     "color": "#EDE3DC",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "アイス",
+     "color": "#A9C4D8",
+     "sheer": true,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "濃い色かミルク色に白",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "先に乾かす",
+   "line": "薄く2回、10分",
+   "sub": "ぬれていると線がよれる",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "つまようじ",
+   "line": "白をホイルに出す",
+   "sub": "ボトルのブラシはNG",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "十字＋X",
+   "line": "短く1本ずつ",
+   "sub": "先に小さな点を",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "細い線、",
+    "小さな点。"
+   ],
+   "sub": "トップはそっとのせる",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "雪の結晶ネイル",
+  "sub": "にじまない2つのコツ",
+  "swatches": [
+   {
+    "name": "ネイビー",
+    "color": "#1F2A4D",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "ベリー",
+    "color": "#7A1F35",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "ミルク",
+    "color": "#EDE3DC",
+    "sheer": true,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "つまようじで描く",
+    "body": "白をホイルに少し"
+   },
+   {
+    "title": "十字のあとにX",
+    "body": "先に小さな点"
+   }
+  ],
+  "avoid": [
+   "ボトルのブラシ",
+   "乾く前に描く"
+  ],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

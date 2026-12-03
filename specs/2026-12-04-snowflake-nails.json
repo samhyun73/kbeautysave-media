@@ -1,0 +1,155 @@
+{
+ "slug": "day65-snowflake-nails",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 65,
+ "hangul": "눈꽃 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "눈꽃 네일 · Korean nails",
+   "title": "Snowflakes turn into blobs?",
+   "sub": "It's the tool ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "Winter bases",
+   "swatches": [
+    {
+     "name": "Navy",
+     "color": "#1F2A4D",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Berry",
+     "color": "#7A1F35",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Milk",
+     "color": "#EDE3DC",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "Ice",
+     "color": "#A9C4D8",
+     "sheer": true,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "Dark or milky, then white.",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "Base first",
+   "line": "two thin coats, 10 min",
+   "sub": "Wet polish drags the lines.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Toothpick",
+   "line": "white polish on foil",
+   "sub": "Not the bottle brush.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Plus, then X",
+   "line": "one short stroke each",
+   "sub": "Then dot every tip.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Thin lines,",
+    "tiny dots."
+   ],
+   "sub": "Float the top coat on.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Snowflake Nails",
+  "sub": "Clean lines, no blobs",
+  "swatches": [
+   {
+    "name": "Navy",
+    "color": "#1F2A4D",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "Berry",
+    "color": "#7A1F35",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "Milk",
+    "color": "#EDE3DC",
+    "sheer": true,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Toothpick + foil",
+    "body": "A tiny drop of white."
+   },
+   {
+    "title": "Plus, then X",
+    "body": "Dot every tip."
+   }
+  ],
+  "avoid": [
+   "The bottle brush",
+   "A wet base"
+  ],
+  "note": "Find nail polish at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Snowflake Nail Kit",
+   "dates": "29 Nov – 5 Dec",
+   "dates_label": "Awards week",
+   "sub": "On Olive Young Global · deals vary by country",
+   "items": [
+    {
+     "title": "A dark base shade",
+     "body": "Navy or berry."
+    },
+    {
+     "title": "White polish",
+     "body": "For the snowflakes."
+    },
+    {
+     "title": "A dotting tool",
+     "body": "Or a toothpick."
+    },
+    {
+     "title": "A glossy top coat",
+     "body": "Float it on gently."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

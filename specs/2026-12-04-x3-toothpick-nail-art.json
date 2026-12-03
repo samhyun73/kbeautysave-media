@@ -1,0 +1,51 @@
+{
+ "slug": "day65x3-toothpick-nail-art",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2067,
+ "hangul": "이쑤시개",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Nail art at home",
+   "title": "No nail art tools?",
+   "sub": "Grab a toothpick ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Make a puddle",
+   "line": "a drop of polish on foil",
+   "sub": "The bottle neck is too thick.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Dip often",
+   "line": "fresh dip every 2 dots",
+   "sub": "Same size dots every time.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Touch and lift",
+   "line": "no dragging",
+   "sub": "Press longer for bigger dots.",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Small dip,",
+    "small dot."
+   ],
+   "sub": "Wipe the tip between colours.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}
