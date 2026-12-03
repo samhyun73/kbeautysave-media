@@ -28,7 +28,7 @@
   },
   {
    "type": "step",
-   "title": "Touch and lift",
+   "title": "Tap, lift",
    "line": "no dragging",
    "sub": "Press longer for bigger dots.",
    "dur": 2.6
