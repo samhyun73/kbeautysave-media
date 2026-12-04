@@ -1,0 +1,15 @@
+{
+  "slug": "day66x3-korean-foundation-shades",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 2068,
+  "hangul": "호수",
+  "frames": [
+    {"type": "hook", "kicker": "Korean base makeup", "title": "Shade 21 or 23?", "sub": "Korean shades, decoded ↓", "dur": 2.5},
+    {"type": "list", "title": "The numbers", "items": ["13: fair", "21: light", "23: medium"], "sub": "At most Korean brands.", "dur": 2.8},
+    {"type": "step", "title": "The letters", "line": "C cool, N neutral, W warm", "sub": "Not every brand uses them.", "dur": 2.6},
+    {"type": "step", "title": "Still unsure?", "line": "test both on the jaw", "sub": "In daylight, after a few minutes.", "dur": 2.6},
+    {"type": "statement", "lines": ["Number is depth,", "letter is tone."], "sub": "Check each brand's chart.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

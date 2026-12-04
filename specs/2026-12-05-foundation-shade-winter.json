@@ -1,0 +1,43 @@
+{
+  "slug": "day66-foundation-shade-winter",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 66,
+  "hangul": "호수",
+  "frames": [
+    {"type": "hook", "kicker": "Foundation shade myth", "title": "Same foundation shade all year?", "sub": "Myth. Check it now ↓", "dur": 2.5},
+    {"type": "step", "title": "Test the jaw", "line": "three stripes, side by side", "sub": "Not the back of your hand.", "dur": 2.5},
+    {"type": "step", "title": "Use daylight", "line": "step over to a window", "sub": "Indoor light can fool you.", "dur": 2.5},
+    {"type": "step", "title": "Mix two shades", "line": "blend in a lighter drop", "sub": "Easy between seasons.", "dur": 2.5},
+    {"type": "statement", "lines": ["Match the jaw,", "not the hand."], "sub": "Skin can look lighter in winter.", "dur": 2.5},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ],
+  "pin": {
+    "kicker": "Foundation shade",
+    "title": "Find Your Winter Shade",
+    "sub": "Two checks before you buy",
+    "steps": [
+      {"title": "Jaw stripes", "body": "Three shades, side by side."},
+      {"title": "Daylight", "body": "Pick the one that vanishes."}
+    ],
+    "avoid": ["Testing on your hand", "Bathroom light only"],
+    "note": "Find Korean cushions and foundations at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Winter Base Kit",
+      "dates": "29 Nov – 5 Dec",
+      "dates_label": "Awards week",
+      "sub": "On Olive Young Global · deals vary by country",
+      "items": [
+        {"title": "A cushion foundation", "body": "Check the shade in daylight."},
+        {"title": "A damp sponge", "body": "For thin, even layers."},
+        {"title": "A light powder", "body": "Nose and chin only."},
+        {"title": "A daily sunscreen", "body": "Under your base."}
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

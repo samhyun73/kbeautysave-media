@@ -1,0 +1,15 @@
+{
+  "slug": "day66x2-foundation-hand-test",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 1067,
+  "hangul": "턱선",
+  "frames": [
+    {"type": "hook", "kicker": "Foundation shade", "title": "Testing foundation on your hand?", "sub": "Try the jaw ↓", "dur": 2.5},
+    {"type": "step", "title": "Three stripes", "line": "on the jaw, side by side", "sub": "Bare skin is best.", "dur": 2.6},
+    {"type": "step", "title": "Wait a bit", "line": "a few minutes to set", "sub": "Some shades go darker.", "dur": 2.6},
+    {"type": "step", "title": "Daylight check", "line": "the one that disappears", "sub": "That's your match.", "dur": 2.6},
+    {"type": "statement", "lines": ["Your hand", "isn't your face."], "sub": "Match where you wear it.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "day66-foundation-shade-winter-zh",
+  "lang": "zh",
+  "mood": "calm",
+  "seed": 66,
+  "hangul": "호수",
+  "frames": [
+    {"type": "hook", "kicker": "호수 · 粉底色号", "title": "该换色号？", "sub": "冬天肤色会变 ↓", "dur": 2.5},
+    {"type": "step", "title": "测下颌线", "line": "并排画三条", "sub": "别在手背上试", "dur": 2.5},
+    {"type": "step", "title": "看自然光", "line": "走到窗边看", "sub": "室内灯光会骗人", "dur": 2.5},
+    {"type": "step", "title": "混两个色", "line": "加一滴浅色", "sub": "换季也好用", "dur": 2.5},
+    {"type": "statement", "lines": ["看下颌，", "不看手。"], "sub": "冬天肤色可能更浅", "dur": 2.5},
+    {"type": "cta", "title": "收藏备用", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}
