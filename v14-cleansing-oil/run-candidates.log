@@ -1,29 +1,29 @@
-  search 'woman washing face sink': 60 Pixabay, 0 Coverr
-  search 'face wash water splash': 59 Pixabay, 0 Coverr
-  search 'removing makeup face': 60 Pixabay, 0 Coverr
-scene 1: 8 on-topic clips (0 Coverr)
-  search 'woman looking mirror bathroom': 60 Pixabay, 0 Coverr
-  search 'skincare bathroom woman': 60 Pixabay, 3 Coverr
-  search 'woman touching face mirror': 60 Pixabay, 0 Coverr
+  search 'washing face': 60 Pixabay, 5 Coverr
+  search 'face wash bathroom': 60 Pixabay, 0 Coverr
+  search 'facial cleansing': 28 Pixabay, 5 Coverr
+scene 1: 8 on-topic clips (1 Coverr)
+  search 'skincare routine': 43 Pixabay, 0 Coverr
+  search 'woman skin care mirror': 60 Pixabay, 7 Coverr
+  search 'bathroom mirror morning': 60 Pixabay, 1 Coverr
 scene 2: 8 on-topic clips (2 Coverr)
-  search 'face massage oil': 60 Pixabay, 0 Coverr
-  search 'woman massaging face': 60 Pixabay, 0 Coverr
-  search 'cleansing oil face': 60 Pixabay, 0 Coverr
-scene 3: 8 on-topic clips (0 Coverr)
-  search 'washing face hands water': 60 Pixabay, 0 Coverr
-  search 'woman splashing water face': 59 Pixabay, 0 Coverr
-  search 'face cleansing hands': 60 Pixabay, 1 Coverr
-scene 4: 3 on-topic clips (0 Coverr)
-  search 'facial cleanser foam': 60 Pixabay, 0 Coverr
-  search 'woman rinsing face': 60 Pixabay, 0 Coverr
-  search 'foam face wash': 60 Pixabay, 0 Coverr
-scene 5: 8 on-topic clips (0 Coverr)
-  search 'woman washing face bathroom': 60 Pixabay, 0 Coverr
-  search 'face towel drying': 60 Pixabay, 0 Coverr
-  search 'rinsing face water': 59 Pixabay, 0 Coverr
-scene 6: 4 on-topic clips (0 Coverr)
-  search 'woman applying face cream': 60 Pixabay, 0 Coverr
-  search 'skincare glow woman': 60 Pixabay, 11 Coverr
-  search 'woman smiling mirror skincare': 60 Pixabay, 1 Coverr
-scene 7: 8 on-topic clips (6 Coverr)
-candidates: 47 clips in 7 scenes -> out/vs/candidates.jpg
+  search 'facial massage': 52 Pixabay, 0 Coverr
+  search 'face massage hands': 60 Pixabay, 0 Coverr
+  search 'skin care face hands': 60 Pixabay, 4 Coverr
+scene 3: 8 on-topic clips (2 Coverr)
+  search 'washing face water': 60 Pixabay, 0 Coverr
+  search 'water splash face': 59 Pixabay, 0 Coverr
+  search 'face cleansing water': 59 Pixabay, 1 Coverr
+scene 4: 1 on-topic clips (0 Coverr)
+  search 'foam cleanser': 60 Pixabay, 0 Coverr
+  search 'face foam': 60 Pixabay, 0 Coverr
+  search 'washing face foam': 60 Pixabay, 0 Coverr
+scene 5: 2 on-topic clips (0 Coverr)
+  search 'face towel': 60 Pixabay, 0 Coverr
+  search 'drying face towel': 60 Pixabay, 0 Coverr
+  search 'skin care bathroom': 60 Pixabay, 7 Coverr
+scene 6: 8 on-topic clips (3 Coverr)
+  search 'face cream': 60 Pixabay, 18 Coverr
+  search 'skincare cream face': 60 Pixabay, 0 Coverr
+  search 'skin care woman': 60 Pixabay, 30 Coverr
+scene 7: 8 on-topic clips (5 Coverr)
+candidates: 43 clips in 7 scenes -> out/vs/candidates.jpg
