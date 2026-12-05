@@ -1,0 +1,54 @@
+{
+  "slug": "day67-double-cleanse-oil-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 67,
+  "hangul": "이중세안",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "이중세안 · 双重清洁",
+      "title": "湿脸卸妆？",
+      "sub": "先用干脸 ↓",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "先干脸",
+      "line": "两泵按摩1分钟",
+      "sub": "手也要干",
+      "dur": 2.9
+    },
+    {
+      "type": "step",
+      "title": "乳化变白",
+      "line": "加点水继续揉",
+      "sub": "大约30秒",
+      "dur": 2.9
+    },
+    {
+      "type": "step",
+      "title": "温和洗面",
+      "line": "用低泡洁面",
+      "sub": "温水，不要烫",
+      "dur": 2.9
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "先乳化，",
+        "再冲洗。"
+      ],
+      "sub": "脸上不留油膜",
+      "dur": 2.9
+    },
+    {
+      "type": "cta",
+      "title": "收藏备用",
+      "code_label": "额外95折 优惠码",
+      "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+      "tags": "#广告",
+      "dur": 3.0
+    }
+  ]
+}

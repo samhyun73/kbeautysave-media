@@ -1,0 +1,15 @@
+{
+  "slug": "day67x3-cleansing-balm",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 2069,
+  "hangul": "클렌징밤",
+  "frames": [
+    {"type": "hook", "kicker": "Cleansing balm", "title": "Scooping balm with fingers?", "sub": "Use the spatula ↓", "dur": 2.5},
+    {"type": "step", "title": "Spatula scoop", "line": "an almond-sized amount", "sub": "Keeps the jar clean.", "dur": 2.6},
+    {"type": "step", "title": "Melt it", "line": "warm it between palms", "sub": "Then onto a dry face.", "dur": 2.6},
+    {"type": "step", "title": "Water, then rinse", "line": "rub until it turns milky", "sub": "Then a gentle cleanser.", "dur": 2.6},
+    {"type": "statement", "lines": ["Dry face,", "warm balm."], "sub": "Close the lid every time.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

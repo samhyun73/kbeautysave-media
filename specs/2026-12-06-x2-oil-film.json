@@ -1,0 +1,15 @@
+{
+  "slug": "day67x2-oil-film",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 1068,
+  "hangul": "유화",
+  "frames": [
+    {"type": "hook", "kicker": "Cleansing oil", "title": "Oily film after cleansing?", "sub": "One step got skipped ↓", "dur": 2.5},
+    {"type": "step", "title": "Wet fingertips", "line": "a small splash of water", "sub": "Not a full rinse yet.", "dur": 2.6},
+    {"type": "step", "title": "Keep rubbing", "line": "until it turns milky", "sub": "About 30 seconds.", "dur": 2.6},
+    {"type": "step", "title": "Now rinse", "line": "lukewarm, a few splashes", "sub": "Then your second cleanser.", "dur": 2.6},
+    {"type": "statement", "lines": ["Milky means", "it's working."], "sub": "Clear oil stays on skin.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

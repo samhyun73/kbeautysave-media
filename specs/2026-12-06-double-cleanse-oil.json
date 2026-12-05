@@ -1,0 +1,100 @@
+{
+  "slug": "day67-double-cleanse-oil",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 67,
+  "hangul": "이중세안",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "Double cleansing",
+      "title": "Cleansing oil on a wet face?",
+      "sub": "Start dry instead ↓",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Dry face first",
+      "line": "2 pumps, 1 minute",
+      "sub": "Dry hands too.",
+      "dur": 2.9
+    },
+    {
+      "type": "step",
+      "title": "Turn it milky",
+      "line": "add water, keep rubbing",
+      "sub": "About 30 seconds.",
+      "dur": 2.9
+    },
+    {
+      "type": "step",
+      "title": "Gentle wash",
+      "line": "a low-foam cleanser",
+      "sub": "Lukewarm, not hot.",
+      "dur": 2.9
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Milky first,",
+        "then rinse."
+      ],
+      "sub": "No oily film left behind.",
+      "dur": 2.9
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ],
+  "pin": {
+    "kicker": "Double cleansing",
+    "title": "Oil Cleanse Right",
+    "sub": "Two steps, no oily film",
+    "steps": [
+      {
+        "title": "Dry face first",
+        "body": "2 pumps, 1 minute."
+      },
+      {
+        "title": "Turn it milky",
+        "body": "Water, rub, rinse."
+      }
+    ],
+    "avoid": [
+      "Oil on a wet face",
+      "Hot water"
+    ],
+    "note": "Find Korean cleansing oils and balms at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Cleansing Kit",
+      "dates": "6 – 10 Dec",
+      "dates_label": "Skin care week",
+      "sub": "Canada · UK · Australia on Olive Young Global",
+      "items": [
+        {
+          "title": "A cleansing oil or balm",
+          "body": "Use it on a dry face."
+        },
+        {
+          "title": "A low-foam cleanser",
+          "body": "Gentle second step."
+        },
+        {
+          "title": "A soft face towel",
+          "body": "Pat, don't rub."
+        },
+        {
+          "title": "A simple moisturizer",
+          "body": "Within a minute."
+        }
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}
