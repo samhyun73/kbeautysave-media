@@ -14,39 +14,70 @@
   "scenes": [
     {
       "say": "Using cleansing oil on a wet face, and it still feels greasy after?",
-      "query": ["woman washing face sink", "face wash water splash", "removing makeup face"]
+      "query": [
+        "washing face",
+        "face wash bathroom",
+        "facial cleansing"
+      ]
     },
     {
       "say": "It's not the oil. It's one skipped step.",
-      "query": ["woman looking mirror bathroom", "skincare bathroom woman", "woman touching face mirror"]
+      "query": [
+        "skincare routine",
+        "woman skin care mirror",
+        "bathroom mirror morning"
+      ]
     },
     {
       "say": "Start with dry hands and a dry face. Massage two pumps in for about a minute.",
       "label": "Step 1",
       "check": "Dry face, 1 minute",
-      "query": ["face massage oil", "woman massaging face", "cleansing oil face"]
+      "query": [
+        "facial massage",
+        "face massage hands",
+        "skin care face hands"
+      ]
     },
     {
       "say": "Add a splash of water and keep rubbing until it turns milky.",
       "label": "Step 2",
       "check": "Rub until milky",
-      "query": ["washing face hands water", "woman splashing water face", "face cleansing hands"]
+      "query": [
+        "washing face water",
+        "water splash face",
+        "face cleansing water"
+      ]
     },
     {
       "say": "Rinse with lukewarm water, then wash with a gentle, low foam cleanser.",
       "label": "Step 3",
       "check": "Then a gentle cleanser",
-      "query": ["facial cleanser foam", "woman rinsing face", "foam face wash"]
+      "query": [
+        "foam cleanser",
+        "face foam",
+        "washing face foam"
+      ]
     },
     {
       "say": "The common mistake is rinsing before it turns milky. That's what leaves the oily film.",
       "label": "Common mistake",
-      "query": ["woman washing face bathroom", "face towel drying", "rinsing face water"]
+      "query": [
+        "face towel",
+        "drying face towel",
+        "skin care bathroom"
+      ]
     },
     {
       "say": "Milky first, then rinse. The shopping link is in my profile.",
-      "query": ["woman applying face cream", "skincare glow woman", "woman smiling mirror skincare"]
+      "query": [
+        "face cream",
+        "skincare cream face",
+        "skin care woman"
+      ]
     }
   ],
-  "cta": {"line": "Shop the K-beauty picks", "main": "Link in my profile"}
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
 }
