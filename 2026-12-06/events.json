@@ -1,0 +1,500 @@
+[
+ {
+  "id": "3063",
+  "texts": [
+   "First Order 30% Off Coupon!",
+   "1 Nov - 31 Dec First Order, 30% Off Perk Your One-Time Chance Sign Up and Start Saving",
+   "Get a 30% OFF Coupon For Your First Order!",
+   "1 Nov - 31 Dec First Order, 30% Off PerkYour One-Time Chance First Order, 30% Off PerkYour One-Time Chance Sign Up and Start Saving Sign Up and Start Saving"
+  ],
+  "markets": [
+   "PH"
+  ],
+  "dates": [
+   "1 Nov - 31 Dec"
+  ]
+ },
+ {
+  "id": "3188",
+  "texts": [
+   "Shop by Ingredients / 20% OFF Your Match",
+   "Shop by Ingredient",
+   "6 Dec - 10 Dec Skin Care by Ingredient Explore & Save 20% + Extra 30% OFF Your First Order",
+   "Shop by Ingredients",
+   "6 Dec - 10 Dec Skin Care by IngredientExplore & Save 20% Skin Care by IngredientExplore & Save 20% + Extra 30% OFF Your First Order + Extra 30% OFF Your First Order"
+  ],
+  "markets": [
+   "AU"
+  ],
+  "dates": [
+   "6 Dec - 10 Dec"
+  ]
+ },
+ {
+  "id": "3253",
+  "texts": [
+   "Shop by Ingredients / 20% OFF Your Match",
+   "Shop by Ingredient",
+   "6 Dec - 10 Dec Skin Care by Ingredient Explore & Save 20% + Extra 30% OFF Your First Order",
+   "Shop by Ingredients",
+   "6 Dec - 10 Dec Skin Care by IngredientExplore & Save 20% Skin Care by IngredientExplore & Save 20% + Extra 30% OFF Your First Order + Extra 30% OFF Your First Order"
+  ],
+  "markets": [
+   "UK"
+  ],
+  "dates": [
+   "6 Dec - 10 Dec"
+  ]
+ },
+ {
+  "id": "3254",
+  "texts": [
+   "Shop by Ingredients / 20% OFF Your Match",
+   "Shop by Ingredient",
+   "6 Dec - 10 Dec Skin Care by Ingredient Explore & Save 20% + Extra 30% OFF Your First Order",
+   "Shop by Ingredients",
+   "6 Dec - 10 Dec Skin Care by IngredientExplore & Save 20% Skin Care by IngredientExplore & Save 20% + Extra 30% OFF Your First Order + Extra 30% OFF Your First Order"
+  ],
+  "markets": [
+   "CA"
+  ],
+  "dates": [
+   "6 Dec - 10 Dec"
+  ]
+ },
+ {
+  "id": "/display/page/flash-deal",
+  "texts": [
+   "SALE",
+   "Sale"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "/event/main",
+  "texts": [
+   "Events"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3056",
+  "texts": [
+   "Mise-en-Scene🛸💥aespa Photocard Event"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3153",
+  "texts": [
+   "O.Y Creators Program"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3161",
+  "texts": [
+   "Winner of 2026 OY AWARDS beplain The No.1 Cleansing Foam",
+   "Winner of 2026 OY AWARDS beplainThe No.1 Cleansing Foam beplainThe No.1 Cleansing Foam"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3165",
+  "texts": [
+   "Yves Yves - 5th EP [Cute & Anxiety] OLIVE YOUNG EXCLUSIVE",
+   "Yves Yves - 5th EP[Cute & Anxiety] Yves - 5th EP[Cute & Anxiety] OLIVE YOUNG EXCLUSIVE OLIVE YOUNG EXCLUSIVE"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3190",
+  "texts": [
+   "MAKE UP BEST THE AWARDS EDIT🏆 Award-Winning Favorites",
+   "MAKE UP BEST THEAWARDS EDIT🏆 THEAWARDS EDIT🏆 Award-WinningFavorites Award-WinningFavorites"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3191",
+  "texts": [
+   "lilybyred 💗COLOR BLOOM Color Made to Love Exclusive Offer & Awards Limited Set",
+   "lilybyred 💗COLOR BLOOMColor Made to Love 💗COLOR BLOOMColor Made to Love Exclusive Offer& Awards Limited Set Exclusive Offer& Awards Limited Set"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3192",
+  "texts": [
+   "freshian I too cool for school COZY WINTER SHADES, AWARDED ICONS 🎁Limited-Edition Awards in Exclusive Sets · freshian I too cool for school"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3193",
+  "texts": [
+   "Sweet Holiday Mood🍭Special Offers & New Colors❤️"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3194",
+  "texts": [
+   "Pure Blur, Flawless Fit💙The Ultimate Duo"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3201",
+  "texts": [
+   "2026 Year-End Recap🏆Up to 40%🛒",
+   "HAIR · BODY 2026 Year End Recap💝 Last Call Up to 40%",
+   "HAIR · BODY 2026 Year EndRecap💝 2026 Year EndRecap💝 Last CallUp to 40% Last CallUp to 40%",
+   "HAIR · BODY Up to 40% 2026 Year-End Recap🏆✨ · 2026 Year End Recap"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3203",
+  "texts": [
+   "HAIR · BODY🧴🛁2026 AWARDS✨",
+   "HAIR · BODY 2026 AWARDS🏆✨ 2026 Olive Young Best-Selling Items",
+   "HAIR · BODY 2026AWARDS🏆✨ 2026AWARDS🏆✨ 2026 Olive YoungBest-Selling Items 2026 Olive YoungBest-Selling Items"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3206",
+  "texts": [
+   "Mark Lee Mark Lee [WINDMILL] LUCKY DRAW EVENT",
+   "Mark Lee Mark Lee[WINDMILL] Mark Lee[WINDMILL] LUCKY DRAW EVENT LUCKY DRAW EVENT"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3227",
+  "texts": [
+   "🏆GLOBAL BEAUTY AWARDS🏆The benefits are still waiting",
+   "NUMBUZIN I DALBA I BOH I ANUA I CENTELLIAN 2026 OLIVE YOUNG AWARDS GLOBAL beauty The benefits are still waiting",
+   "NUMBUZIN I DALBA I BOH I ANUA I CENTELLIAN 2026 OLIVE YOUNG AWARDSGLOBAL beauty 2026 OLIVE YOUNG AWARDSGLOBAL beauty The benefits are still waiting The benefits are still waiting"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3228",
+  "texts": [
+   "DR.ALTHEA I ROUND LAB I S.NATURE Beating Winter Skin Concerns Overcoming Dryness",
+   "DR.ALTHEA I ROUND LAB I S.NATURE BeatingWinter Skin Concerns BeatingWinter Skin Concerns Overcoming Dryness Overcoming Dryness",
+   "Beating Winter Skin Concerns Overcoming Dryness💧✨ · Beating Winter Skin Concerns"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3229",
+  "texts": [
+   "ROUND LAB ㅣ Dalba ㅣ SKIN1004 ㅣ CHASIN' RABBITS The Best Suncare of 2026 Olive Young Awards Best Picks Biggest Savings of the Year!",
+   "ROUND LAB ㅣ Dalba ㅣ SKIN1004 ㅣ CHASIN' RABBITS The Best Suncare of 2026Olive Young Awards The Best Suncare of 2026Olive Young Awards Best PicksBiggest Savings of the Year! Best PicksBiggest Savings of the Year!"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3230",
+  "texts": [
+   "🏆MASK Winners🏆Holiday glow starts",
+   "MEDIHEAL l Torridenㅣ NUMBUZIN l BIODANCE l REJURAN l MENOKIN l Abib 2026 MASK Winners Holiday glow starts More Coupons & Gifts",
+   "MEDIHEAL l Torridenㅣ NUMBUZIN l BIODANCE l REJURAN l MENOKIN l Abib 2026 MASK WinnersHoliday glow starts 2026 MASK WinnersHoliday glow starts More Coupons & Gifts More Coupons & Gifts",
+   "👑2026 MASK Winners👑 Holiday glow starts! · Mask Awards"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3231",
+  "texts": [
+   "💙Anua💙Holiday Glow Up to 64% OFF",
+   "Anua Anua Holiday Glow Up to 64% OFF Icons & Exclusive Gifts",
+   "Anua Anua Holiday GlowUp to 64% OFF Anua Holiday GlowUp to 64% OFF Icons & Exclusive Gifts Icons & Exclusive Gifts"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3243",
+  "texts": [
+   "💚 Rising Brand Week 💚4-Days Flash Sale!",
+   "Rising Brand Week 4-Days Flash Sale! VITAL BEAUTIE Deals Exclusive Offers & Free Gift",
+   "Rising Brand Week 4-Days Flash Sale!VITAL BEAUTIE Deals 4-Days Flash Sale!VITAL BEAUTIE Deals Exclusive Offers& Free Gift Exclusive Offers& Free Gift",
+   "💚 Rising Brand Week 💚 4-Days Flash Sale! · VITALBEAUTIE RBW"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3247",
+  "texts": [
+   "FOOD · SUPPLEMENTS 2026 AWARD WINNING PICKS Discover This Year's Best",
+   "FOOD · SUPPLEMENTS 2026 AWARDWINNING PICKS 2026 AWARDWINNING PICKS DiscoverThis Year's Best DiscoverThis Year's Best"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3248",
+  "texts": [
+   "FOOD · SUPPLEMENTS Best-Loved Brands of 2026 Discover Your Year-End Favorites",
+   "FOOD · SUPPLEMENTS Best-Loved Brandsof 2026 Best-Loved Brandsof 2026 Discover YourYear-End Favorites Discover YourYear-End Favorites"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3249",
+  "texts": [
+   "Your Cozy Spa Retreat at Home The Ultimate Winter Lock-in ♨️🛁 Max 40% off",
+   "Your Cozy Spa Retreat at Home The UltimateWinter Lock-in ♨️🛁 The UltimateWinter Lock-in ♨️🛁 Max 40% off Max 40% off",
+   "Your Cozy Spa Retreat at Home 🧖‍♀️✨ 2026 Final Exclusive Sale 🛍️ · ."
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "3250",
+  "texts": [
+   "Finally Revealed 2026 OLIVE YOUNG AWARDS Global Winner's Edit Max 40% off",
+   "Finally Revealed 2026 OLIVE YOUNG AWARDSGlobal Winner's Edit 2026 OLIVE YOUNG AWARDSGlobal Winner's Edit Max 40% off Max 40% off"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "EV230100112",
+  "texts": [
+   "App Only Turn on Notification Get US$15 Off Coupon sent via app in 5 days",
+   "App Only Turn on NotificationGet US$15 Off Turn on NotificationGet US$15 Off Coupon sent via app in 5 days Coupon sent via app in 5 days",
+   "Enjoy easy and convenient shopping experience In OLIVE YOUNG MOBILE APP"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "EV230100113",
+  "texts": [
+   "SAVE US$20 with OLIVE YOUNG APP !",
+   "App Only Download the App Unlock US$20 Benefit! Coupon + Point Benefits",
+   "App Only Download the AppUnlock US$20 Benefit! Download the AppUnlock US$20 Benefit! Coupon + Point Benefits Coupon + Point Benefits",
+   "SAVE ¥2,920 with OLIVE YOUNG APP !"
+  ],
+  "markets": [
+   "US",
+   "CA",
+   "UK",
+   "AU",
+   "JP",
+   "PH"
+  ],
+  "dates": []
+ },
+ {
+  "id": "961",
+  "texts": [
+   "For Our Global Customers What is OLIVE YOUNG We bring the best of K-beauty, wherever you are in the world!",
+   "For Our Global Customers What isOLIVE YOUNG What isOLIVE YOUNG We bring the best of K-beauty, wherever you are in the world! We bring the best of K-beauty, wherever you are in the world!"
+  ],
+  "markets": [
+   "UK"
+  ],
+  "dates": []
+ }
+]
