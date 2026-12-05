@@ -1,0 +1,52 @@
+{
+  "type": "voice_short",
+  "slug": "v14-cleansing-oil",
+  "lang": "en",
+  "hangul": "이중세안",
+  "headline": "Cleansing oil on a wet face?",
+  "mood": "bright",
+  "seed": 67,
+  "voice_id": "tc_692799c46508f6b9468c54c7",
+  "tempo": 1.1,
+  "emotion": "relief",
+  "shareable_line": "Milky first, then rinse.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Using cleansing oil on a wet face, and it still feels greasy after?",
+      "query": ["woman washing face sink", "face wash water splash", "removing makeup face"]
+    },
+    {
+      "say": "It's not the oil. It's one skipped step.",
+      "query": ["woman looking mirror bathroom", "skincare bathroom woman", "woman touching face mirror"]
+    },
+    {
+      "say": "Start with dry hands and a dry face. Massage two pumps in for about a minute.",
+      "label": "Step 1",
+      "check": "Dry face, 1 minute",
+      "query": ["face massage oil", "woman massaging face", "cleansing oil face"]
+    },
+    {
+      "say": "Add a splash of water and keep rubbing until it turns milky.",
+      "label": "Step 2",
+      "check": "Rub until milky",
+      "query": ["washing face hands water", "woman splashing water face", "face cleansing hands"]
+    },
+    {
+      "say": "Rinse with lukewarm water, then wash with a gentle, low foam cleanser.",
+      "label": "Step 3",
+      "check": "Then a gentle cleanser",
+      "query": ["facial cleanser foam", "woman rinsing face", "foam face wash"]
+    },
+    {
+      "say": "The common mistake is rinsing before it turns milky. That's what leaves the oily film.",
+      "label": "Common mistake",
+      "query": ["woman washing face bathroom", "face towel drying", "rinsing face water"]
+    },
+    {
+      "say": "Milky first, then rinse. The shopping link is in my profile.",
+      "query": ["woman applying face cream", "skincare glow woman", "woman smiling mirror skincare"]
+    }
+  ],
+  "cta": {"line": "Shop the K-beauty picks", "main": "Link in my profile"}
+}
