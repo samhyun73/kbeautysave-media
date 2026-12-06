@@ -1,0 +1,40 @@
+  search 'nail polish manicure close up': 60 Pixabay, 1 Coverr
+  search 'painted nails': 60 Pixabay, 5 Coverr
+  search 'manicure hands': 60 Pixabay, 2 Coverr
+scene 1: 8 on-topic clips (2 Coverr)
+Traceback (most recent call last):
+  File "/home/runner/work/kbeautysave-media/kbeautysave-media/tools/voice_short.py", line 722, in <module>
+    (candidates if args[0] == "candidates" else render)(s, Path(args[2]))
+  File "/home/runner/work/kbeautysave-media/kbeautysave-media/tools/voice_short.py", line 305, in candidates
+    got = [c for c in scene_pool(sc) if c["id"] not in seen][:8]
+                      ^^^^^^^^^^^^^^
+  File "/home/runner/work/kbeautysave-media/kbeautysave-media/tools/voice_short.py", line 242, in scene_pool
+    hits = [c for c in search(q) if MOCK or on_topic(c, q)]
+                       ^^^^^^^^^
+  File "/home/runner/work/kbeautysave-media/kbeautysave-media/tools/voice_short.py", line 255, in search
+    res = _cached("pixabay-" + query, "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kbeautysave-media/kbeautysave-media/tools/voice_short.py", line 151, in _cached
+    res = http_json(url, headers=headers, timeout=60)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kbeautysave-media/kbeautysave-media/tools/voice_short.py", line 67, in http_json
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
