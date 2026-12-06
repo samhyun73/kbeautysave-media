@@ -1,0 +1,83 @@
+{
+  "type": "voice_short",
+  "slug": "v15-ombre-nails",
+  "lang": "en",
+  "hangul": "그라데이션 네일",
+  "headline": "Blotchy ombre nails?",
+  "mood": "calm",
+  "seed": 68,
+  "voice_id": "tc_6aa23da1f9559d89ed550d7e",
+  "tempo": 1.1,
+  "emotion": "competence",
+  "shareable_line": "Light taps blend better than one hard press.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Ombre nails with a hard stripe in the middle?",
+      "query": [
+        "nail polish manicure close up",
+        "painted nails",
+        "manicure hands"
+      ]
+    },
+    {
+      "say": "You can blend it at home with a plain makeup sponge.",
+      "query": [
+        "makeup sponge",
+        "beauty sponge",
+        "woman painting nails"
+      ]
+    },
+    {
+      "say": "Put tape or a little balm around the nail, so cleanup is easy.",
+      "label": "Step 1",
+      "check": "Tape or balm around",
+      "query": [
+        "manicure preparation",
+        "nail care hands",
+        "cuticle"
+      ]
+    },
+    {
+      "say": "Paint a light and a dark stripe side by side on the sponge, overlapping a little.",
+      "label": "Step 2",
+      "check": "Two stripes, overlapped",
+      "query": [
+        "nail polish brush",
+        "makeup sponge close up",
+        "nail polish bottle"
+      ]
+    },
+    {
+      "say": "Dab it on the nail with light taps. Three thin layers, a minute apart.",
+      "label": "Step 3",
+      "check": "Light taps, 3 layers",
+      "query": [
+        "nail art",
+        "manicure detail",
+        "sponge dabbing"
+      ]
+    },
+    {
+      "say": "The common mistake is one hard press. It leaves bubbles and blotches.",
+      "label": "Common mistake",
+      "query": [
+        "applying nail polish",
+        "manicure close up",
+        "nail polish"
+      ]
+    },
+    {
+      "say": "Light taps blend better than one hard press. Top coat smooths it out. The shopping link is in my profile.",
+      "query": [
+        "manicured hands",
+        "painted nails hands",
+        "hands nails winter"
+      ]
+    }
+  ],
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
+}

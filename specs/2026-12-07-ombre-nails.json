@@ -1,0 +1,155 @@
+{
+ "slug": "day68-ombre-nails",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 68,
+ "hangul": "그라데이션 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "그라데이션 네일 · Korean nails",
+   "title": "Sponge ombre looks blotchy?",
+   "sub": "It's the sponge ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "Winter pairs",
+   "swatches": [
+    {
+     "name": "Milk",
+     "color": "#EDE3DC",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "Rose",
+     "color": "#C97A86",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "Berry",
+     "color": "#7A1F35",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Gold",
+     "color": "#C9A45C",
+     "sheer": true,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "Milky base, berry tips.",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "Tape around",
+   "line": "or balm on the skin",
+   "sub": "Cleanup takes seconds.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Two stripes",
+   "line": "on a makeup sponge",
+   "sub": "Light and dark, overlapped.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Dab lightly",
+   "line": "3 thin layers, 1 min apart",
+   "sub": "Blot the sponge on paper first.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Light dabs,",
+    "soft blend."
+   ],
+   "sub": "Top coat smooths it out.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Sponge Ombre Nails",
+  "sub": "Soft blend, no blotches",
+  "swatches": [
+   {
+    "name": "Milk",
+    "color": "#EDE3DC",
+    "sheer": true,
+    "finish": "gloss"
+   },
+   {
+    "name": "Rose",
+    "color": "#C97A86",
+    "sheer": true,
+    "finish": "gloss"
+   },
+   {
+    "name": "Berry",
+    "color": "#7A1F35",
+    "sheer": false,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Two stripes",
+    "body": "On a makeup sponge."
+   },
+   {
+    "title": "Light dabs",
+    "body": "3 thin layers."
+   }
+  ],
+  "avoid": [
+   "One hard press",
+   "A soaked sponge"
+  ],
+  "note": "Find nail polish at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Pick by Ingredient",
+   "dates": "6 – 10 Dec",
+   "dates_label": "Skin care week",
+   "sub": "Canada · UK · Australia on Olive Young Global",
+   "items": [
+    {
+     "title": "Ceramide cream",
+     "body": "For dry winter skin."
+    },
+    {
+     "title": "Hyaluronic serum",
+     "body": "Hydrating layers."
+    },
+    {
+     "title": "Centella toner",
+     "body": "A comforting feel."
+    },
+    {
+     "title": "Heartleaf toner",
+     "body": "Light, for oily days."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

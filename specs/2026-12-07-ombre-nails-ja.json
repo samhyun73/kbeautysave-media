@@ -1,0 +1,132 @@
+{
+ "slug": "day68-ombre-nails-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 68,
+ "hangul": "그라데이션 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "그라데이션 네일 · 韓国ネイル",
+   "title": "まだら？",
+   "sub": "スポンジの使い方 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "冬の配色",
+   "swatches": [
+    {
+     "name": "ミルク",
+     "color": "#EDE3DC",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "ローズ",
+     "color": "#C97A86",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "ベリー",
+     "color": "#7A1F35",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "ゴールド",
+     "color": "#C9A45C",
+     "sheer": true,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "ミルク地にベリー",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "先にテープ",
+   "line": "肌にバームでもOK",
+   "sub": "はみ出しがすぐ落ちる",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "2色並べる",
+   "line": "メイク用スポンジに",
+   "sub": "少し重ねて塗る",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "軽くたたく",
+   "line": "薄く3回、1分おき",
+   "sub": "先に紙でひと押し",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "軽く、",
+    "ぼかす。"
+   ],
+   "sub": "トップコートでなめらかに",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "グラデネイル",
+  "sub": "まだらにならないコツ",
+  "swatches": [
+   {
+    "name": "ミルク",
+    "color": "#EDE3DC",
+    "sheer": true,
+    "finish": "gloss"
+   },
+   {
+    "name": "ローズ",
+    "color": "#C97A86",
+    "sheer": true,
+    "finish": "gloss"
+   },
+   {
+    "name": "ベリー",
+    "color": "#7A1F35",
+    "sheer": false,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "スポンジに2色",
+    "body": "少し重ねて塗る"
+   },
+   {
+    "title": "軽くたたく",
+    "body": "薄く3回重ねる"
+   }
+  ],
+  "avoid": [
+   "強く押しつける",
+   "塗りすぎたスポンジ"
+  ],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

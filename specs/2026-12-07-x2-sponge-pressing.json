@@ -1,0 +1,51 @@
+{
+ "slug": "day68x2-sponge-pressing",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1069,
+ "hangul": "스펀지",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Nail art mistake",
+   "title": "Pressing the sponge hard?",
+   "sub": "That's the blotchy part ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Blot first",
+   "line": "one dab on paper",
+   "sub": "Extra polish makes bubbles.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Go light",
+   "line": "quick taps, a tiny roll",
+   "sub": "Let the sponge blend it.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Build it",
+   "line": "fresh polish each layer",
+   "sub": "Two or three is plenty.",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Tap,",
+    "don't press."
+   ],
+   "sub": "Top coat hides the texture.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

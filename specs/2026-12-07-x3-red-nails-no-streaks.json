@@ -1,0 +1,68 @@
+{
+ "slug": "day68x3-red-nails-no-streaks",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2070,
+ "hangul": "레드 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Christmas nails",
+   "title": "Streaky red nails?",
+   "sub": "Coat one is sheer ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "Holiday reds",
+   "swatches": [
+    {
+     "name": "Cherry",
+     "color": "#B3122E",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Brick",
+     "color": "#8E2B22",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Wine",
+     "color": "#5E1424",
+     "sheer": false,
+     "finish": "gloss"
+    }
+   ],
+   "sub": "Pick your red.",
+   "dur": 3.0
+  },
+  {
+   "type": "step",
+   "title": "Thin first",
+   "line": "streaks are normal here",
+   "sub": "Don't fix them yet.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "3 strokes",
+   "line": "center, then each side",
+   "sub": "A small bead on the brush.",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Wait 2 min",
+   "line": "then a flowing coat two",
+   "sub": "It evens the color out.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "day68-ombre-nails-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 68,
+ "hangul": "그라데이션 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "그라데이션 네일 · 韩系美甲",
+   "title": "渐变斑驳？",
+   "sub": "问题在海绵 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "冬季配色",
+   "swatches": [
+    {
+     "name": "奶白",
+     "color": "#EDE3DC",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "玫瑰",
+     "color": "#C97A86",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "莓果",
+     "color": "#7A1F35",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "金色",
+     "color": "#C9A45C",
+     "sheer": true,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "奶白底，莓果色指尖",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "先贴胶带",
+   "line": "或在皮肤涂润唇膏",
+   "sub": "清理只要几秒",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "两色并排",
+   "line": "涂在化妆海绵上",
+   "sub": "浅色深色稍微重叠",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "轻轻按压",
+   "line": "薄薄三层，隔1分钟",
+   "sub": "先在纸上按一下",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "轻轻按，",
+    "自然晕。"
+   ],
+   "sub": "亮油让表面更平滑",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}
