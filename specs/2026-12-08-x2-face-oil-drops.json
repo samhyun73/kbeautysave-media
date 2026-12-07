@@ -1,0 +1,51 @@
+{
+  "slug": "day69x2-face-oil-drops",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 1070,
+  "hangul": "오일 양",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "Face oil mistake",
+      "title": "A full dropper of face oil?",
+      "sub": "That's the shine ↓",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Two drops first",
+      "line": "warmed in your palms",
+      "sub": "Add one later if needed.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Dry spots first",
+      "line": "cheeks, beside the nose",
+      "sub": "The rest on the T-zone.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Still shiny?",
+      "line": "one tissue, one press",
+      "sub": "No wiping.",
+      "dur": 2.7
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Two drops.",
+        "Add one later."
+      ],
+      "sub": "Not the other way round.",
+      "dur": 2.5
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ]
+}

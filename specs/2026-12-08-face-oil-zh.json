@@ -1,0 +1,16 @@
+{
+  "slug": "day69-face-oil-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 69,
+  "hangul": "페이스 오일",
+  "frames": [
+    {"type": "hook", "kicker": "페이스 오일 · 韩式护肤", "title": "先涂精油？", "sub": "试试放最后 ↓", "dur": 2.6},
+    {"type": "step", "title": "先涂面霜", "line": "精油叠在上面", "sub": "晚上最后一步", "dur": 2.8},
+    {"type": "step", "title": "2到3滴", "line": "先在掌心捂热", "sub": "别直接滴在脸上", "dur": 2.8},
+    {"type": "step", "title": "按压上脸", "line": "干的脸颊先按", "sub": "T区少一点", "dur": 2.8},
+    {"type": "list", "title": "早上呢？", "items": ["1滴混进面霜", "再涂防晒", "等2分钟再上妆"], "sub": "太油？少一滴", "dur": 3.1},
+    {"type": "statement", "lines": ["少几滴，", "按压进去。"], "sub": "面霜在前，精油在后", "dur": 2.6},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}

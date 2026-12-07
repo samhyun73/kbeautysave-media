@@ -1,0 +1,51 @@
+{
+  "slug": "day69x3-serum-how",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 2071,
+  "hangul": "세럼",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "Serum basics",
+      "title": "Serum on dry skin?",
+      "sub": "Damp skin works better ↓",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "After toner",
+      "line": "skin still a bit damp",
+      "sub": "Don't wait for it to dry.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "3 or 4 dots",
+      "line": "cheeks, forehead, chin",
+      "sub": "About 2 drops in all.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Press it in",
+      "line": "palms, 2 or 3 seconds",
+      "sub": "No hard rubbing.",
+      "dur": 2.7
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Damp skin.",
+        "Then cream."
+      ],
+      "sub": "Within a minute.",
+      "dur": 2.5
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ]
+}

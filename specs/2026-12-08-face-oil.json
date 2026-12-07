@@ -1,0 +1,114 @@
+{
+  "slug": "day69-face-oil",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 69,
+  "hangul": "페이스 오일",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "페이스 오일 · Korean skincare",
+      "title": "Face oil before your cream?",
+      "sub": "Try it after ↓",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Cream first",
+      "line": "then the oil on top",
+      "sub": "Last step at night.",
+      "tone": "cool",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "2 or 3 drops",
+      "line": "warmed in your palms",
+      "sub": "Not straight from the dropper.",
+      "tone": "warm",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Press it on",
+      "line": "dry cheeks first",
+      "sub": "Just a touch on the T-zone.",
+      "tone": "cool",
+      "dur": 2.8
+    },
+    {
+      "type": "list",
+      "title": "In the morning?",
+      "items": [
+        "1 drop in your cream",
+        "Then sunscreen",
+        "2 min, then base"
+      ],
+      "sub": "Shiny? Use one drop less.",
+      "dur": 3.1
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Fewer drops,",
+        "pressed."
+      ],
+      "sub": "Cream first, oil last.",
+      "dur": 2.6
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ],
+  "pin": {
+    "kicker": "Korean skincare",
+    "title": "Face Oil Basics",
+    "sub": "For dry winter skin",
+    "steps": [
+      {
+        "title": "Cream first",
+        "body": "Oil goes on top at night."
+      },
+      {
+        "title": "2 or 3 drops",
+        "body": "Warmed, then pressed on."
+      }
+    ],
+    "avoid": [
+      "A full dropper",
+      "Rubbing it in hard"
+    ],
+    "note": "Find Korean face oils at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Dry Skin Picks",
+      "dates": "6 – 10 Dec",
+      "dates_label": "Skin care week",
+      "sub": "Canada · UK · Australia on Olive Young Global",
+      "items": [
+        {
+          "title": "Squalane face oil",
+          "body": "2 or 3 drops at night."
+        },
+        {
+          "title": "Ceramide cream",
+          "body": "Under the oil."
+        },
+        {
+          "title": "Hyaluronic serum",
+          "body": "On slightly damp skin."
+        },
+        {
+          "title": "Panthenol balm",
+          "body": "For dry spots."
+        }
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}
