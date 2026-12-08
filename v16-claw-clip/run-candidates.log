@@ -1,0 +1,29 @@
+  search 'hair claw clip': 60 Pixabay, 0 Coverr
+  search 'woman clipping hair up': 60 Pixabay, 13 Coverr
+  search 'hair clip updo': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (2 Coverr)
+  search 'woman putting hair up': 60 Pixabay, 30 Coverr
+  search 'woman tying hair mirror': 60 Pixabay, 0 Coverr
+  search 'woman fixing hair': 60 Pixabay, 3 Coverr
+scene 2: 8 on-topic clips (4 Coverr)
+  search 'woman twisting hair': 60 Pixabay, 3 Coverr
+  search 'twisting hair bun': 60 Pixabay, 0 Coverr
+  search 'woman putting hair up back view': 60 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'hair updo back view': 60 Pixabay, 0 Coverr
+  search 'woman hair bun': 60 Pixabay, 5 Coverr
+  search 'putting hair up': 60 Pixabay, 30 Coverr
+scene 4: 8 on-topic clips (5 Coverr)
+  search 'hair claw clip': 60 Pixabay, 0 Coverr
+  search 'hair clip back of head': 60 Pixabay, 0 Coverr
+  search 'woman hair clip': 60 Pixabay, 19 Coverr
+scene 5: 8 on-topic clips (4 Coverr)
+  search 'long hair woman back view': 60 Pixabay, 9 Coverr
+  search 'woman hair falling down': 59 Pixabay, 3 Coverr
+  search 'woman touching hair': 60 Pixabay, 3 Coverr
+scene 6: 8 on-topic clips (3 Coverr)
+  search 'woman hair updo smile': 60 Pixabay, 0 Coverr
+  search 'woman with hair clip': 60 Pixabay, 19 Coverr
+  search 'woman hair bun walking': 60 Pixabay, 0 Coverr
+scene 7: 8 on-topic clips (1 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
