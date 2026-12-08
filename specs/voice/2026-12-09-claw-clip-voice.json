@@ -1,0 +1,55 @@
+{
+  "type": "voice_short",
+  "slug": "v16-claw-clip",
+  "lang": "en",
+  "hangul": "집게핀",
+  "headline": "Claw clip keeps slipping?",
+  "mood": "bright",
+  "seed": 70,
+  "voice_id": "tc_6a7446c19f2d7dfed990a900",
+  "tempo": 1.1,
+  "emotion": "relief",
+  "shareable_line": "Twist, fold, clip it upright.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Your claw clip keeps slipping out of your hair?",
+      "query": ["hair claw clip", "woman clipping hair up", "hair clip updo"]
+    },
+    {
+      "say": "It's not your hair. It's how the clip sits.",
+      "query": ["woman putting hair up", "woman tying hair mirror", "woman fixing hair"]
+    },
+    {
+      "say": "Twist all your hair up from the nape, in one direction.",
+      "label": "Step 1",
+      "query": ["woman twisting hair", "twisting hair bun", "woman putting hair up back view"],
+      "check": "Twist one way"
+    },
+    {
+      "say": "Fold the end down over the twist, so it's tucked in.",
+      "label": "Step 2",
+      "query": ["hair updo back view", "woman hair bun", "putting hair up"],
+      "check": "Fold the end down"
+    },
+    {
+      "say": "Clip it upright, teeth facing your head, and catch the base too.",
+      "label": "Step 3",
+      "query": ["hair claw clip", "hair clip back of head", "woman hair clip"],
+      "check": "Clip upright"
+    },
+    {
+      "say": "The common mistake is clipping a loose twist sideways. It slides right out.",
+      "label": "Common mistake",
+      "query": ["long hair woman back view", "woman hair falling down", "woman touching hair"]
+    },
+    {
+      "say": "Twist, fold, clip it upright. The shopping link is in my profile.",
+      "query": ["woman hair updo smile", "woman with hair clip", "woman hair bun walking"]
+    }
+  ],
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
+}
