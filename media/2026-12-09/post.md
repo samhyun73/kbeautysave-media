@@ -1,6 +1,6 @@
 # 2026-12-09 (수) · 집게핀이 자꾸 흘러내릴 때: 꼬고, 접고, 세로로 집기
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v16** (Eunkyung, 32.2초) 19:00 KST 자동 게시 (Buffer) — BUFFER_IDS
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v16** (Eunkyung, 32.2초) 19:00 KST 자동 게시 (Buffer) — IG 6b1898deef56412b62a7393d · FB 6b1898e7a02a31f15ad1124d · YT 6b1898e8a02a31f15ad11294
 - 파일: [short.mp4](short.mp4) (보이스 쇼츠) · [reel.mp4](reel.mp4) (영어 슬라이드 릴, 17.9초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [reel_ja.mp4](reel_ja.mp4) · [pin.png](pin.png) · [pin2.png](pin2.png) · [pin_ja.png](pin_ja.png) · [cover.png](cover.png)
 - 보이스 쇼츠 캡션: [voice/](voice/) · 수동 게시 캡션 원문: [copy/](copy/)
 
