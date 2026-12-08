@@ -1,0 +1,80 @@
+{
+ "slug": "day70-claw-clip-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 70,
+ "hangul": "집게핀",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "집게핀 · 韓国ヘア",
+   "title": "落ちる？",
+   "sub": "バンスクリップのコツ ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "ねじる",
+   "line": "えりあしから一方向に",
+   "sub": "形が残るくらいに",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "毛先を折る",
+   "line": "ねじりの上にかぶせる",
+   "sub": "毛先はしまう",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "縦にとめる",
+   "line": "歯は頭に向けて",
+   "sub": "根元ごとはさむ",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "ねじって、",
+    "縦に。"
+   ],
+   "sub": "横向きはずれやすい",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.2
+  }
+ ],
+ "pin": {
+  "kicker": "韓国ヘア",
+  "title": "バンスの留め方",
+  "sub": "ずり落ちないコツ",
+  "steps": [
+   {
+    "title": "ねじって折る",
+    "body": "毛先は下にしまう"
+   },
+   {
+    "title": "縦にとめる",
+    "body": "歯は頭に向けて"
+   }
+  ],
+  "avoid": [
+   "ゆるいまま横にとめる",
+   "閉じきらないクリップ"
+  ],
+  "note": "ヘアアイテムは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

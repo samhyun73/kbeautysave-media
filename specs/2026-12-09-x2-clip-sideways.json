@@ -1,0 +1,15 @@
+{
+  "slug": "day70x2-clip-sideways",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 1071,
+  "hangul": "세로 집기",
+  "frames": [
+    {"type": "hook", "kicker": "Claw clip mistake", "title": "Clipping it sideways?", "sub": "That's why it slides ↓", "dur": 2.6},
+    {"type": "step", "title": "Twist first", "line": "all the hair, one way", "sub": "A loose bundle won't hold.", "dur": 2.8},
+    {"type": "step", "title": "Turn the clip", "line": "upright, along the twist", "sub": "Teeth facing your head.", "dur": 2.8},
+    {"type": "step", "title": "Bite the base", "line": "catch the roots too", "sub": "Not just the ends.", "dur": 2.8},
+    {"type": "statement", "lines": ["Upright", "holds."], "sub": "Sideways slides.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "day70x3-low-bun",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 2072,
+  "hangul": "로우 번",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "Party hair",
+      "title": "Low bun falling apart?",
+      "sub": "Pin it like this ↓",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Low ponytail",
+      "line": "at the nape, smooth",
+      "sub": "A small clear elastic.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Twist, wrap",
+      "line": "around the elastic",
+      "sub": "Tuck the ends under.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Two pins",
+      "line": "crossed in an X",
+      "sub": "Through the bun and the base.",
+      "dur": 2.8
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Cross",
+        "the pins."
+      ],
+      "sub": "One pin alone slides out.",
+      "dur": 2.4
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ]
+}

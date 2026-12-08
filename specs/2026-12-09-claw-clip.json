@@ -1,0 +1,114 @@
+{
+  "slug": "day70-claw-clip",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 70,
+  "hangul": "집게핀",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "집게핀 · Korean hairstyle",
+      "title": "Claw clip keeps slipping out?",
+      "sub": "Twist it first ↓",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Twist it up",
+      "line": "from the nape, one way",
+      "sub": "Firm enough to hold its shape.",
+      "tone": "cool",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Fold the end",
+      "line": "down over the twist",
+      "sub": "Ends tucked, not loose.",
+      "tone": "warm",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Clip upright",
+      "line": "teeth facing your head",
+      "sub": "Grab the twist and the base.",
+      "tone": "cool",
+      "dur": 2.8
+    },
+    {
+      "type": "list",
+      "title": "Still slipping?",
+      "items": [
+        "A bigger clip",
+        "Day-old hair",
+        "Texture spray"
+      ],
+      "sub": "It should close all the way.",
+      "dur": 3.1
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Twist, fold,",
+        "clip upright."
+      ],
+      "sub": "Never sideways on a loose twist.",
+      "dur": 2.6
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ],
+  "pin": {
+    "kicker": "Korean hairstyle",
+    "title": "Claw Clip Updo",
+    "sub": "Easy updo in 30 seconds",
+    "steps": [
+      {
+        "title": "Twist, then fold",
+        "body": "Ends tucked down."
+      },
+      {
+        "title": "Clip upright",
+        "body": "Teeth facing your head."
+      }
+    ],
+    "avoid": [
+      "Sideways on a loose twist",
+      "A clip that won't close"
+    ],
+    "note": "Find hair clips and styling sprays at Olive Young Global."
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Shop by Ingredient",
+      "dates": "6 – 10 Dec",
+      "dates_label": "Skin care week",
+      "sub": "Canada · UK · Australia on Olive Young Global",
+      "items": [
+        {
+          "title": "Heartleaf toner",
+          "body": "Pat in by hand."
+        },
+        {
+          "title": "Rice essence",
+          "body": "After toner, before cream."
+        },
+        {
+          "title": "Ceramide cream",
+          "body": "Seals in the layers."
+        },
+        {
+          "title": "Squalane oil",
+          "body": "2 drops, last step."
+        }
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

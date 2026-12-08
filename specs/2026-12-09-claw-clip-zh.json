@@ -1,0 +1,16 @@
+{
+  "slug": "day70-claw-clip-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 70,
+  "hangul": "집게핀",
+  "frames": [
+    {"type": "hook", "kicker": "집게핀 · 韩式发型", "title": "抓夹总滑？", "sub": "先拧一下 ↓", "dur": 2.6},
+    {"type": "step", "title": "往上拧", "line": "从后颈同一方向", "sub": "拧紧才不散", "dur": 2.8},
+    {"type": "step", "title": "发尾折下", "line": "压在拧好的上面", "sub": "发尾收好", "dur": 2.8},
+    {"type": "step", "title": "竖着夹", "line": "夹齿朝向头皮", "sub": "连同底部一起夹", "dur": 2.8},
+    {"type": "list", "title": "还是会滑？", "items": ["换大一号的夹子", "隔天的头发", "喷点蓬松喷雾"], "sub": "夹子要能完全合上", "dur": 3.1},
+    {"type": "statement", "lines": ["拧、折、", "竖着夹。"], "sub": "别横着夹松的发", "dur": 2.6},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}
