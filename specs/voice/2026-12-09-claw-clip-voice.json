@@ -14,38 +14,89 @@
   "scenes": [
     {
       "say": "Your claw clip keeps slipping out of your hair?",
-      "query": ["hair claw clip", "woman clipping hair up", "hair clip updo"]
+      "query": [
+        "hair claw clip",
+        "woman clipping hair up",
+        "hair clip updo"
+      ],
+      "clips": [
+        "pb45132"
+      ]
     },
     {
       "say": "It's not your hair. It's how the clip sits.",
-      "query": ["woman putting hair up", "woman tying hair mirror", "woman fixing hair"]
+      "query": [
+        "woman putting hair up",
+        "woman tying hair mirror",
+        "woman fixing hair"
+      ],
+      "clips": [
+        "cvB9zumiCY53"
+      ]
     },
     {
       "say": "Twist all your hair up from the nape, in one direction.",
       "label": "Step 1",
-      "query": ["woman twisting hair", "twisting hair bun", "woman putting hair up back view"],
-      "check": "Twist one way"
+      "query": [
+        "woman twisting hair",
+        "twisting hair bun",
+        "woman putting hair up back view"
+      ],
+      "check": "Twist one way",
+      "clips": [
+        "cvO3eALy68bQ"
+      ]
     },
     {
       "say": "Fold the end down over the twist, so it's tucked in.",
       "label": "Step 2",
-      "query": ["hair updo back view", "woman hair bun", "putting hair up"],
-      "check": "Fold the end down"
+      "query": [
+        "hair updo back view",
+        "woman hair bun",
+        "putting hair up"
+      ],
+      "check": "Fold the end down",
+      "clips": [
+        "cvcj87MotOwF",
+        "cvtzVdfYKB9r"
+      ]
     },
     {
       "say": "Clip it upright, teeth facing your head, and catch the base too.",
       "label": "Step 3",
-      "query": ["hair claw clip", "hair clip back of head", "woman hair clip"],
-      "check": "Clip upright"
+      "query": [
+        "hair claw clip",
+        "hair clip back of head",
+        "woman hair clip"
+      ],
+      "check": "Clip upright",
+      "clips": [
+        "pb61893",
+        "cvStyIWAb2yj"
+      ]
     },
     {
       "say": "The common mistake is clipping a loose twist sideways. It slides right out.",
       "label": "Common mistake",
-      "query": ["long hair woman back view", "woman hair falling down", "woman touching hair"]
+      "query": [
+        "long hair woman back view",
+        "woman hair falling down",
+        "woman touching hair"
+      ],
+      "clips": [
+        "pb31865"
+      ]
     },
     {
       "say": "Twist, fold, clip it upright. The shopping link is in my profile.",
-      "query": ["woman hair updo smile", "woman with hair clip", "woman hair bun walking"]
+      "query": [
+        "woman hair updo smile",
+        "woman with hair clip",
+        "woman hair bun walking"
+      ],
+      "clips": [
+        "cvM1YtkmH7HL"
+      ]
     }
   ],
   "cta": {
