@@ -1,5 +1,5 @@
 Stock footage (Pixabay: no attribution required; Coverr: attribution required):
-pb45132  8682001 (Pixabay)  https://pixabay.com/videos/id-45132/
+cvtzVdfYKB9r  Coverr  
 cvB9zumiCY53  Coverr  
 cvO3eALy68bQ  Coverr  
 cvcj87MotOwF  Coverr  
@@ -9,7 +9,7 @@ pb31865  loilamtan (Pixabay)  https://pixabay.com/videos/id-31865/
 cvM1YtkmH7HL  Coverr  
 
 Shot log:
-   0.0s  scene 1  pb45132  girl, young, woman, pose, face, model, female, person, beauty, portrait, smile
+   0.0s  scene 1  cvtzVdfYKB9r  Woman adjusting her hair, hills, sunset, nature, white, greenery, outdoors, outside, field, glade, people, girl, beautiful, brunette, blue sky, walking, t-shirt, female, meadow, amazing, landscape, beauty, natural, skyline, fresh air, grass
    3.1s  scene 2  cvB9zumiCY53  Woman fixing her hair as the sun sets , girl, woman, female, blonde, straightens, hair, sunset, sunlight, sun, hill, glade, trees, greenery, sky, skyline, blue sky, enjoy, peaceful, beautiful, landscape, outdoors, outside, fresh air, nature, people
    6.4s  scene 3  cvO3eALy68bQ  Woman putting her hair in a bun, woman, girl, blonde, bun, hairstyle, long hair, beautiful, stylish, peaceful, scenery, field, grass, greenery, plant, flower, white outfit, people, nature, background
   10.2s  scene 4  cvcj87MotOwF  Girl tying her hair up, ponytail, hair, girl, hairstyle, park, yoga, attractive, appearance, long hair, tying up, hair band, wellness, outdoors, outside, fresh air, people
