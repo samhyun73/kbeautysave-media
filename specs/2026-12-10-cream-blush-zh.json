@@ -1,0 +1,21 @@
+{
+  "slug": "day71-cream-blush-zh",
+  "lang": "zh",
+  "mood": "bright",
+  "seed": 71,
+  "hangul": "크림 블러셔",
+  "frames": [
+    {"type": "hook", "kicker": "크림 블러셔 · 韩系腮红", "title": "腮红斑驳？", "sub": "问题在顺序 ↓", "dur": 2.5},
+    {"type": "swatch", "title": "清透色", "swatches": [
+        {"name": "蜜桃", "color": "#F2A38A", "sheer": true, "finish": "gloss"},
+        {"name": "玫瑰", "color": "#E08A9A", "sheer": true, "finish": "gloss"},
+        {"name": "豆沙", "color": "#B9798A", "sheer": true, "finish": "gloss"},
+        {"name": "珊瑚", "color": "#F07F6E", "sheer": true, "finish": "gloss"}
+      ], "sub": "清透色好叠加。", "dur": 2.8},
+    {"type": "step", "title": "先上腮红", "line": "在散粉之前", "sub": "粉会让它卡住。", "tone": "cool", "dur": 2.6},
+    {"type": "step", "title": "点两下", "line": "每边脸颊两点", "sub": "指腹向外轻拍。", "tone": "warm", "dur": 2.6},
+    {"type": "step", "title": "位置偏高", "line": "眼下往外晕开", "sub": "韩系红晕位置。", "tone": "cool", "dur": 2.6},
+    {"type": "statement", "lines": ["轻拍，", "别抹开。"], "sub": "不够再补一点。", "dur": 2.5},
+    {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+  ]
+}

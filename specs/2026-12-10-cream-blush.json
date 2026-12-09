@@ -1,0 +1,161 @@
+{
+  "slug": "day71-cream-blush",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 71,
+  "hangul": "크림 블러셔",
+  "frames": [
+    {
+      "type": "hook",
+      "kicker": "Korean makeup",
+      "title": "Cream blush going patchy?",
+      "sub": "It's the order ↓",
+      "dur": 2.5
+    },
+    {
+      "type": "swatch",
+      "title": "Sheer shades",
+      "swatches": [
+        {
+          "name": "Peach",
+          "color": "#F2A38A",
+          "sheer": true,
+          "finish": "gloss"
+        },
+        {
+          "name": "Rose",
+          "color": "#E08A9A",
+          "sheer": true,
+          "finish": "gloss"
+        },
+        {
+          "name": "Mauve",
+          "color": "#B9798A",
+          "sheer": true,
+          "finish": "gloss"
+        },
+        {
+          "name": "Coral",
+          "color": "#F07F6E",
+          "sheer": true,
+          "finish": "gloss"
+        }
+      ],
+      "sub": "Sheer builds without patches.",
+      "dur": 2.8
+    },
+    {
+      "type": "step",
+      "title": "Base first",
+      "line": "blush before any powder",
+      "sub": "Powder makes it grab.",
+      "tone": "cool",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Dot it on",
+      "line": "two dots per cheek",
+      "sub": "Tap outward with a fingertip.",
+      "tone": "warm",
+      "dur": 2.6
+    },
+    {
+      "type": "step",
+      "title": "Sit it high",
+      "line": "under the eye, outward",
+      "sub": "The Korean flush spot.",
+      "tone": "cool",
+      "dur": 2.6
+    },
+    {
+      "type": "statement",
+      "lines": [
+        "Tap,",
+        "don't swipe."
+      ],
+      "sub": "Add a 2nd dab only if needed.",
+      "dur": 2.5
+    },
+    {
+      "type": "cta",
+      "title": "Save this one.",
+      "dur": 3.0
+    }
+  ],
+  "pin": {
+    "kicker": "Korean makeup",
+    "title": "Soft Cream Blush",
+    "sub": "Two moves for an even flush",
+    "steps": [
+      {
+        "title": "Before powder",
+        "body": "Right after base."
+      },
+      {
+        "title": "Dot and tap",
+        "body": "Outward, no rubbing."
+      }
+    ],
+    "avoid": [
+      "Swiping over powder",
+      "A big first scoop"
+    ],
+    "note": "Find K-beauty cream blushes at Olive Young Global.",
+    "swatches": [
+      {
+        "name": "Peach",
+        "color": "#F2A38A",
+        "sheer": true,
+        "finish": "gloss"
+      },
+      {
+        "name": "Rose",
+        "color": "#E08A9A",
+        "sheer": true,
+        "finish": "gloss"
+      },
+      {
+        "name": "Mauve",
+        "color": "#B9798A",
+        "sheer": true,
+        "finish": "gloss"
+      },
+      {
+        "name": "Coral",
+        "color": "#F07F6E",
+        "sheer": true,
+        "finish": "gloss"
+      }
+    ]
+  },
+  "pins": [
+    {
+      "layout": "deal",
+      "kicker": "K-beauty sale",
+      "title": "Glow Prep Picks",
+      "dates": "6 – 10 Dec",
+      "dates_label": "Last day",
+      "sub": "Canada · UK · Australia on Olive Young Global",
+      "items": [
+        {
+          "title": "Centella toner",
+          "body": "Pat in by hand."
+        },
+        {
+          "title": "Hyaluronic serum",
+          "body": "On damp skin."
+        },
+        {
+          "title": "Ceramide cream",
+          "body": "Thin, before base."
+        },
+        {
+          "title": "Squalane oil",
+          "body": "One drop in your cream."
+        }
+      ],
+      "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+    }
+  ]
+}

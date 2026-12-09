@@ -1,0 +1,15 @@
+{
+  "slug": "day71x2-cream-over-powder",
+  "lang": "en",
+  "mood": "calm",
+  "seed": 1072,
+  "hangul": "순서",
+  "frames": [
+    {"type": "hook", "kicker": "Blush mistake", "title": "Cream blush over powder?", "sub": "That's the patch ↓", "dur": 2.5},
+    {"type": "step", "title": "Swap the order", "line": "blush, then powder", "sub": "Cream melts into cream.", "dur": 2.6},
+    {"type": "step", "title": "Already set?", "line": "use powder blush instead", "sub": "Powder on powder blends.", "dur": 2.6},
+    {"type": "step", "title": "Use a sponge", "line": "damp, pressed on lightly", "sub": "It softens any edges.", "dur": 2.6},
+    {"type": "statement", "lines": ["Cream first,", "powder last."], "sub": "Then it stays soft.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}

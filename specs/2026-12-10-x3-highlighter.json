@@ -1,0 +1,15 @@
+{
+  "slug": "day71x3-highlighter",
+  "lang": "en",
+  "mood": "bright",
+  "seed": 2073,
+  "hangul": "하이라이터",
+  "frames": [
+    {"type": "hook", "kicker": "Korean makeup", "title": "Highlighter looks like a stripe?", "sub": "Place it smaller ↓", "dur": 2.5},
+    {"type": "step", "title": "Cheek tops", "line": "just above your blush", "sub": "Where light hits first.", "dur": 2.6},
+    {"type": "step", "title": "Tiny dots", "line": "nose bridge, cupid's bow", "sub": "One dot each is enough.", "dur": 2.6},
+    {"type": "step", "title": "Tap it in", "line": "ring finger, no rubbing", "sub": "Edges melt into skin.", "dur": 2.6},
+    {"type": "statement", "lines": ["Small spots,", "soft glow."], "sub": "Skip textured areas.", "dur": 2.4},
+    {"type": "cta", "title": "Save this one.", "dur": 3.0}
+  ]
+}
