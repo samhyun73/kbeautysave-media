@@ -428,11 +428,13 @@
   "dates": []
  },
  {
-  "id": "EV230100112",
+  "id": "EV230100113",
   "texts": [
-   "App Only Turn on Notification Get US$15 Off Coupon sent via app in 5 days",
-   "App Only Turn on NotificationGet US$15 Off Turn on NotificationGet US$15 Off Coupon sent via app in 5 days Coupon sent via app in 5 days",
-   "Enjoy easy and convenient shopping experience In OLIVE YOUNG MOBILE APP"
+   "SAVE US$20 with OLIVE YOUNG APP !",
+   "App Only Download the App Unlock US$20 Benefit! Coupon + Point Benefits",
+   "App Only Download the AppUnlock US$20 Benefit! Download the AppUnlock US$20 Benefit! Coupon + Point Benefits Coupon + Point Benefits",
+   "Enjoy easy and convenient shopping experience In OLIVE YOUNG MOBILE APP",
+   "SAVE ¥2,920 with OLIVE YOUNG APP !"
   ],
   "markets": [
    "US",
@@ -445,19 +447,16 @@
   "dates": []
  },
  {
-  "id": "EV230100113",
+  "id": "EV230100112",
   "texts": [
-   "SAVE US$20 with OLIVE YOUNG APP !",
-   "App Only Download the App Unlock US$20 Benefit! Coupon + Point Benefits",
-   "App Only Download the AppUnlock US$20 Benefit! Download the AppUnlock US$20 Benefit! Coupon + Point Benefits Coupon + Point Benefits",
-   "SAVE ¥2,920 with OLIVE YOUNG APP !"
+   "App Only Turn on Notification Get US$15 Off Coupon sent via app in 5 days",
+   "App Only Turn on NotificationGet US$15 Off Turn on NotificationGet US$15 Off Coupon sent via app in 5 days Coupon sent via app in 5 days"
   ],
   "markets": [
    "US",
    "CA",
    "UK",
    "AU",
-   "JP",
    "PH"
   ],
   "dates": []
