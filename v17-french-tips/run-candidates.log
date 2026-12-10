@@ -1,0 +1,29 @@
+  search 'french manicure': 60 Pixabay, 0 Coverr
+  search 'manicure nail polish close up': 60 Pixabay, 1 Coverr
+  search 'white nail tips': 60 Pixabay, 2 Coverr
+scene 1: 8 on-topic clips (2 Coverr)
+  search 'painting nails nail polish': 60 Pixabay, 3 Coverr
+  search 'woman painting nails': 60 Pixabay, 4 Coverr
+  search 'nail polish brush': 60 Pixabay, 0 Coverr
+scene 2: 8 on-topic clips (3 Coverr)
+  search 'manicure hands': 60 Pixabay, 2 Coverr
+  search 'nail polish bottle': 60 Pixabay, 0 Coverr
+  search 'applying base coat nails': 60 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (1 Coverr)
+  search 'nail art detail': 60 Pixabay, 0 Coverr
+  search 'manicure detail brush': 60 Pixabay, 0 Coverr
+  search 'painting nail tips': 60 Pixabay, 1 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'nail art brush': 60 Pixabay, 0 Coverr
+  search 'manicure close up': 60 Pixabay, 2 Coverr
+  search 'top coat nails': 60 Pixabay, 0 Coverr
+scene 5: 4 on-topic clips (0 Coverr)
+  search 'applying nail polish': 60 Pixabay, 0 Coverr
+  search 'manicure': 20 Pixabay, 5 Coverr
+  search 'nail polish close up': 60 Pixabay, 9 Coverr
+scene 6: 8 on-topic clips (1 Coverr)
+  search 'manicured hands': 60 Pixabay, 2 Coverr
+  search 'painted nails hands': 60 Pixabay, 3 Coverr
+  search 'hands nails': 60 Pixabay, 14 Coverr
+scene 7: 8 on-topic clips (5 Coverr)
+candidates: 52 clips in 7 scenes -> out/vs/candidates.jpg
