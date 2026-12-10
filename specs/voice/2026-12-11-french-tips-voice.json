@@ -1,0 +1,55 @@
+{
+  "type": "voice_short",
+  "slug": "v17-french-tips",
+  "lang": "en",
+  "hangul": "프렌치 네일",
+  "headline": "Wobbly French tips?",
+  "mood": "calm",
+  "seed": 72,
+  "voice_id": "tc_69f2e455ea79fd197aa0476f",
+  "tempo": 1.1,
+  "emotion": "relief",
+  "shareable_line": "Corner to center, twice.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Your French tip nails keep coming out wobbly?",
+      "query": ["french manicure", "manicure nail polish close up", "white nail tips"]
+    },
+    {
+      "say": "It's not your hand. It's that one stroke straight across.",
+      "query": ["painting nails nail polish", "woman painting nails", "nail polish brush"]
+    },
+    {
+      "say": "Start on a dry base coat, with only a little white left on the brush.",
+      "label": "Step 1",
+      "check": "Dry base, light brush",
+      "query": ["manicure hands", "nail polish bottle", "applying base coat nails"]
+    },
+    {
+      "say": "Set the brush at one corner and pull it to the center. Then do the other corner.",
+      "label": "Step 2",
+      "check": "Corner to center, twice",
+      "query": ["nail art detail", "manicure detail brush", "painting nail tips"]
+    },
+    {
+      "say": "Clean the edge with a small flat brush and remover, then add top coat.",
+      "label": "Step 3",
+      "check": "Clean edge, top coat",
+      "query": ["nail art brush", "manicure close up", "top coat nails"]
+    },
+    {
+      "say": "The common mistake is one stroke across the whole tip. It wobbles in the middle.",
+      "label": "Common mistake",
+      "query": ["applying nail polish", "manicure", "nail polish close up"]
+    },
+    {
+      "say": "Corner to center, twice. The shopping link is in my profile.",
+      "query": ["manicured hands", "painted nails hands", "hands nails"]
+    }
+  ],
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
+}
