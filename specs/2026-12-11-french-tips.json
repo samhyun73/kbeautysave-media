@@ -1,0 +1,51 @@
+{
+ "slug": "day72-french-tips",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 72,
+ "hangul": "프렌치 네일",
+ "frames": [
+  {"type": "hook", "kicker": "프렌치 네일 · Korean nails", "title": "French tips coming out wobbly?", "sub": "Try corner to center ↓", "dur": 2.5},
+  {"type": "swatch", "title": "Holiday tips", "swatches": [
+    {"name": "White", "color": "#F6F3EE", "sheer": false, "finish": "gloss"},
+    {"name": "Red", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+    {"name": "Gold", "color": "#C9A24A", "sheer": false, "finish": "shimmer"},
+    {"name": "Milk", "color": "#EFE2DA", "sheer": true, "finish": "gloss"}
+   ], "sub": "Sheer milky base, bold tip.", "dur": 3.2},
+  {"type": "step", "title": "Light brush", "line": "wipe one side on the neck", "sub": "A small bead, not a blob.", "tone": "cool", "dur": 2.6},
+  {"type": "step", "title": "Corner first", "line": "pull it to the center", "sub": "Then the other corner.", "tone": "warm", "dur": 2.6},
+  {"type": "step", "title": "Clean edge", "line": "flat brush + remover", "sub": "Then a glossy top coat.", "tone": "cool", "dur": 2.6},
+  {"type": "statement", "lines": ["Two short", "strokes."], "sub": "Never one swipe across.", "dur": 2.5},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "French Tip Nails",
+  "sub": "No more wobbly lines",
+  "swatches": [
+   {"name": "White", "color": "#F6F3EE", "sheer": false, "finish": "gloss"},
+   {"name": "Red", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+   {"name": "Gold", "color": "#C9A24A", "sheer": false, "finish": "shimmer"}
+  ],
+  "steps": [
+   {"title": "Corner to center", "body": "Twice, short strokes."},
+   {"title": "Clean the edge", "body": "Flat brush + remover."}
+  ],
+  "avoid": ["One stroke across", "A loaded brush"],
+  "note": "Find nail polish at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "Christmas nails",
+   "title": "Red French Tips",
+   "sub": "Easy at home, short nails too",
+   "items": [
+    {"title": "Milky base", "body": "One sheer coat."},
+    {"title": "Red or gold tip", "body": "Corner to center."},
+    {"title": "Thin smile line", "body": "Better on short nails."},
+    {"title": "Glossy top coat", "body": "Float it on."}
+   ]
+  }
+ ]
+}

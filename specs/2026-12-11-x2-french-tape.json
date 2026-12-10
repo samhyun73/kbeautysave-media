@@ -1,0 +1,54 @@
+{
+ "slug": "day72-x2-french-tape",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1073,
+ "hangul": "프렌치 라인",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "프렌치 라인 · Korean nails",
+   "title": "One swipe across the tip?",
+   "sub": "That's the wobble ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Dry base",
+   "line": "wait a full 5 min",
+   "sub": "A wet base drags the line.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Tape guide",
+   "line": "a strip below the tip",
+   "sub": "Or go corner to center.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Peel it wet",
+   "line": "pull the tape off slowly",
+   "sub": "Then a glossy top coat.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Guide it,",
+    "don't swipe."
+   ],
+   "sub": "Short nails work too.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

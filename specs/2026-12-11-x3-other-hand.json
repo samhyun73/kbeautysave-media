@@ -1,0 +1,54 @@
+{
+ "slug": "day72-x3-other-hand",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2074,
+ "hangul": "반대 손",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "반대 손 · Korean nails",
+   "title": "Messy nails on your other hand?",
+   "sub": "Move the finger ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Rest it flat",
+   "line": "elbow + hand down",
+   "sub": "No floating wrist.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Turn the nail",
+   "line": "keep the brush still",
+   "sub": "Roll the finger under it.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Clean up last",
+   "line": "remover on a flat brush",
+   "sub": "Skin first, edges after.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Still brush,",
+    "moving nail."
+   ],
+   "sub": "Thin coats, every time.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

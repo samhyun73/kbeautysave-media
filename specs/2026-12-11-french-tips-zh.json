@@ -1,0 +1,89 @@
+{
+ "slug": "day72-french-tips-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 72,
+ "hangul": "프렌치 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "프렌치 네일 · 韩式美甲",
+   "title": "法式歪了？",
+   "sub": "从角往中间画 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "节日法式",
+   "swatches": [
+    {
+     "name": "白",
+     "color": "#F6F3EE",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "红",
+     "color": "#B3122E",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "金",
+     "color": "#C9A24A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "奶白",
+     "color": "#EFE2DA",
+     "sheer": true,
+     "finish": "gloss"
+    }
+   ],
+   "sub": "奶白打底，指尖亮色。",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "刷子少蘸",
+   "line": "瓶口刮掉一面",
+   "sub": "一小滴就够。",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "先画一角",
+   "line": "拉到中间",
+   "sub": "再画另一角。",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "修干净",
+   "line": "平头刷蘸卸甲水",
+   "sub": "最后上亮油。",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "两笔短，",
+    "不会歪。"
+   ],
+   "sub": "别一笔横扫。",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

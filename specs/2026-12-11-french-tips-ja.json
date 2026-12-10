@@ -1,0 +1,132 @@
+{
+ "slug": "day72-french-tips-ja",
+ "lang": "ja",
+ "mood": "bright",
+ "seed": 72,
+ "hangul": "프렌치 네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "프렌치 네일 · 韓国ネイル",
+   "title": "ガタガタ？",
+   "sub": "フレンチは角から ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "冬のフレンチ",
+   "swatches": [
+    {
+     "name": "ホワイト",
+     "color": "#F6F3EE",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "レッド",
+     "color": "#B3122E",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "ゴールド",
+     "color": "#C9A24A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "ミルク",
+     "color": "#EFE2DA",
+     "sheer": true,
+     "finish": "gloss"
+    }
+   ],
+   "sub": "ミルク色ベースに先端カラー",
+   "dur": 3.2
+  },
+  {
+   "type": "step",
+   "title": "筆は少なめ",
+   "line": "ボトルの口でしごく",
+   "sub": "小さな玉くらいでOK",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "角から中央",
+   "line": "左右1回ずつ",
+   "sub": "横一本で引かない",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "ふちを整える",
+   "line": "平筆＋リムーバー",
+   "sub": "最後にトップコート",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "短く、",
+    "2回。"
+   ],
+   "sub": "一気に横に引かない",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "フレンチネイル",
+  "sub": "ガタつかない2つのコツ",
+  "swatches": [
+   {
+    "name": "ホワイト",
+    "color": "#F6F3EE",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "レッド",
+    "color": "#B3122E",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "ゴールド",
+    "color": "#C9A24A",
+    "sheer": false,
+    "finish": "shimmer"
+   }
+  ],
+  "steps": [
+   {
+    "title": "角から中央へ",
+    "body": "左右1回ずつ"
+   },
+   {
+    "title": "ふちを整える",
+    "body": "平筆＋リムーバー"
+   }
+  ],
+  "avoid": [
+   "横一本で引く",
+   "筆にたっぷり"
+  ],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}
