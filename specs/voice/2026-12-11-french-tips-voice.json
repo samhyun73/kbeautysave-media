@@ -14,38 +14,90 @@
   "scenes": [
     {
       "say": "Your French tip nails keep coming out wobbly?",
-      "query": ["french manicure", "manicure nail polish close up", "white nail tips"]
+      "query": [
+        "french manicure",
+        "manicure nail polish close up",
+        "white nail tips"
+      ],
+      "clips": [
+        "cvH0yI0f2fKq"
+      ]
     },
     {
       "say": "It's not your hand. It's that one stroke straight across.",
-      "query": ["painting nails nail polish", "woman painting nails", "nail polish brush"]
+      "query": [
+        "painting nails nail polish",
+        "woman painting nails",
+        "nail polish brush"
+      ],
+      "clips": [
+        "pb121299"
+      ]
     },
     {
       "say": "Start on a dry base coat, with only a little white left on the brush.",
       "label": "Step 1",
       "check": "Dry base, light brush",
-      "query": ["manicure hands", "nail polish bottle", "applying base coat nails"]
+      "query": [
+        "manicure hands",
+        "nail polish bottle",
+        "applying base coat nails"
+      ],
+      "clips": [
+        "pb121293",
+        "pb140928"
+      ]
     },
     {
       "say": "Set the brush at one corner and pull it to the center. Then do the other corner.",
       "label": "Step 2",
       "check": "Corner to center, twice",
-      "query": ["nail art detail", "manicure detail brush", "painting nail tips"]
+      "query": [
+        "nail art detail",
+        "manicure detail brush",
+        "painting nail tips"
+      ],
+      "clips": [
+        "pb121288",
+        "pb121292"
+      ]
     },
     {
       "say": "Clean the edge with a small flat brush and remover, then add top coat.",
       "label": "Step 3",
       "check": "Clean edge, top coat",
-      "query": ["nail art brush", "manicure close up", "top coat nails"]
+      "query": [
+        "nail art brush",
+        "manicure close up",
+        "top coat nails"
+      ],
+      "clips": [
+        "pb121297",
+        "pb121303"
+      ]
     },
     {
       "say": "The common mistake is one stroke across the whole tip. It wobbles in the middle.",
       "label": "Common mistake",
-      "query": ["applying nail polish", "manicure", "nail polish close up"]
+      "query": [
+        "applying nail polish",
+        "manicure",
+        "nail polish close up"
+      ],
+      "clips": [
+        "pb121289"
+      ]
     },
     {
       "say": "Corner to center, twice. The shopping link is in my profile.",
-      "query": ["manicured hands", "painted nails hands", "hands nails"]
+      "query": [
+        "manicured hands",
+        "painted nails hands",
+        "hands nails"
+      ],
+      "clips": [
+        "pb121298"
+      ]
     }
   ],
   "cta": {
