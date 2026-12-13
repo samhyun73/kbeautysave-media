@@ -1,6 +1,6 @@
 # 2026-12-14 (월) · 매니큐어 바르자마자 번질 때: 얇게, 2분 기다리기, 속건 탑코트
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v18** (Daeun) 19:00 KST 자동 게시 (Buffer) — BUFFER_IDS
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v18** (Daeun, 31.5초) 19:00 KST 자동 게시 (Buffer) — IG 6b1f2e1a5f81751efe38184f · FB 6b1f2e234e5641fbccf0e1b6 · YT 6b1f2e24bee0e9daae0e52c8
 - 파일: [short.mp4](short.mp4) (보이스 쇼츠) · [reel.mp4](reel.mp4) (영어 슬라이드 릴, 16.6초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [reel_ja.mp4](reel_ja.mp4) · [pin.png](pin.png) · [pin2.png](pin2.png) · [pin_ja.png](pin_ja.png) · [cover.png](cover.png)
 - 보이스 쇼츠 캡션: [voice/](voice/) · 수동 게시 캡션 원문: [copy/](copy/)
 
