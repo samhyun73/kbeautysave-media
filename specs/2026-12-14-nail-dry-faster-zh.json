@@ -1,0 +1,21 @@
+{
+ "slug": "day73-nail-dry-faster-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 73,
+ "hangul": "네일 말리기",
+ "frames": [
+  {"type": "hook", "kicker": "네일 말리기 · 韩式美甲", "title": "刚涂就花？", "sub": "问题在太厚 ↓", "dur": 2.5},
+  {"type": "swatch", "title": "派对色", "swatches": [
+    {"name": "红", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+    {"name": "莓", "color": "#6E1F3A", "sheer": false, "finish": "gloss"},
+    {"name": "金", "color": "#C9A24A", "sheer": false, "finish": "shimmer"},
+    {"name": "奶白", "color": "#EFE2DA", "sheer": true, "finish": "gloss"}
+   ], "sub": "薄涂干得更快。", "dur": 3.2},
+  {"type": "step", "title": "薄薄一层", "line": "每片一小滴", "sub": "太厚里面不干。", "tone": "cool", "dur": 2.6},
+  {"type": "step", "title": "等2分钟", "line": "每层之间", "sub": "表面干了再涂。", "tone": "warm", "dur": 2.6},
+  {"type": "step", "title": "速干亮油", "line": "轻轻带过指尖", "sub": "边缘也封住。", "tone": "cool", "dur": 2.6},
+  {"type": "statement", "lines": ["冷风，", "别热风。"], "sub": "别用吹风机热档。", "dur": 2.5},
+  {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+ ]
+}

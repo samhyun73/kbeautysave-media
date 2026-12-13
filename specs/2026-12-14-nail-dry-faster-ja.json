@@ -1,0 +1,40 @@
+{
+ "slug": "day73-nail-dry-faster-ja",
+ "lang": "ja",
+ "mood": "bright",
+ "seed": 73,
+ "hangul": "네일 말리기",
+ "frames": [
+  {"type": "hook", "kicker": "네일 말리기 · 韓国ネイル", "title": "ヨレる？", "sub": "原因は厚塗り ↓", "dur": 2.5},
+  {"type": "swatch", "title": "冬のカラー", "swatches": [
+    {"name": "レッド", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+    {"name": "ベリー", "color": "#6E1F3A", "sheer": false, "finish": "gloss"},
+    {"name": "ゴールド", "color": "#C9A24A", "sheer": false, "finish": "shimmer"},
+    {"name": "ミルク", "color": "#EFE2DA", "sheer": true, "finish": "gloss"}
+   ], "sub": "薄塗りほど早く乾く", "dur": 3.2},
+  {"type": "step", "title": "薄く塗る", "line": "1本に小さな1滴", "sub": "厚いと中が乾かない", "tone": "cool", "dur": 2.6},
+  {"type": "step", "title": "2分待つ", "line": "1層ごとに", "sub": "表面が乾いてから次", "tone": "warm", "dur": 2.6},
+  {"type": "step", "title": "速乾トップ", "line": "先端までのせる", "sub": "エッジも忘れずに", "tone": "cool", "dur": 2.6},
+  {"type": "statement", "lines": ["冷風で、", "温風なし。"], "sub": "ドライヤーの熱はNG", "dur": 2.5},
+  {"type": "cta", "title": "保存してね", "code_label": "ログイン後 クーポンコード", "where_html": "<b>Olive Young Global</b> で5%オフ", "tags": "#PR #oliveyoungaffiliate", "dur": 3.0}
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "速く乾かす",
+  "sub": "ヨレない2つのコツ",
+  "swatches": [
+   {"name": "レッド", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+   {"name": "ベリー", "color": "#6E1F3A", "sheer": false, "finish": "gloss"},
+   {"name": "ゴールド", "color": "#C9A24A", "sheer": false, "finish": "shimmer"}
+  ],
+  "steps": [
+   {"title": "薄く塗る", "body": "1本に小さな1滴"},
+   {"title": "2分待つ", "body": "1層ごとに"}
+  ],
+  "avoid": ["厚塗り", "ドライヤーの温風"],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

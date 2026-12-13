@@ -1,0 +1,15 @@
+{
+ "slug": "day73-x2-blowing-nails",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1074,
+ "hangul": "속건",
+ "frames": [
+  {"type": "hook", "kicker": "속건 · Korean nails", "title": "Blowing on wet nails?", "sub": "It barely helps ↓", "dur": 2.5},
+  {"type": "step", "title": "Go thin", "line": "wipe the brush first", "sub": "Less polish, less waiting.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Cool air", "line": "a fan or the cool setting", "sub": "Hot air can bubble it.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Hands still", "line": "flat on the table", "sub": "10 minutes, no bags.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Thin coats,", "then wait."], "sub": "No breath needed.", "dur": 2.5},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ]
+}

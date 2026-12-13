@@ -1,0 +1,51 @@
+{
+ "slug": "day73-nail-dry-faster",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 73,
+ "hangul": "네일 말리기",
+ "frames": [
+  {"type": "hook", "kicker": "네일 말리기 · Korean nails", "title": "Smudged nails right after painting?", "sub": "It's the thick coats ↓", "dur": 2.5},
+  {"type": "swatch", "title": "Party shades", "swatches": [
+    {"name": "Red", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+    {"name": "Berry", "color": "#6E1F3A", "sheer": false, "finish": "gloss"},
+    {"name": "Gold", "color": "#C9A24A", "sheer": false, "finish": "shimmer"},
+    {"name": "Milk", "color": "#EFE2DA", "sheer": true, "finish": "gloss"}
+   ], "sub": "Thin coats dry faster.", "dur": 3.2},
+  {"type": "step", "title": "Thin coats", "line": "one small bead per nail", "sub": "Thick coats stay soft inside.", "tone": "cool", "dur": 2.6},
+  {"type": "step", "title": "Wait 2 min", "line": "between every coat", "sub": "Touch-dry, then the next.", "tone": "warm", "dur": 2.6},
+  {"type": "step", "title": "Fast top coat", "line": "float it over the tip", "sub": "Seal the free edge too.", "tone": "cool", "dur": 2.6},
+  {"type": "statement", "lines": ["Cool air,", "not hot."], "sub": "Skip the hot dryer.", "dur": 2.5},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Nails That Dry Faster",
+  "sub": "No more smudges",
+  "swatches": [
+   {"name": "Red", "color": "#B3122E", "sheer": false, "finish": "gloss"},
+   {"name": "Berry", "color": "#6E1F3A", "sheer": false, "finish": "gloss"},
+   {"name": "Gold", "color": "#C9A24A", "sheer": false, "finish": "shimmer"}
+  ],
+  "steps": [
+   {"title": "Thin coats", "body": "One small bead."},
+   {"title": "Wait 2 min", "body": "Between coats."}
+  ],
+  "avoid": ["Thick coats", "Hot dryer air"],
+  "note": "Find nail polish at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "Christmas nails",
+   "title": "Party Nails, No Smudges",
+   "sub": "Easy at home, the night before",
+   "items": [
+    {"title": "Paint early", "body": "Not an hour before."},
+    {"title": "Two thin coats", "body": "Not one thick one."},
+    {"title": "Fast top coat", "body": "Seal the tip."},
+    {"title": "Go easy", "body": "No hot water for a bit."}
+   ]
+  }
+ ]
+}

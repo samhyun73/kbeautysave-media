@@ -1,0 +1,15 @@
+{
+ "slug": "day73-x3-fix-smudge",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2075,
+ "hangul": "네일 수선",
+ "frames": [
+  {"type": "hook", "kicker": "네일 수선 · Korean nails", "title": "Smudged one nail?", "sub": "No need to redo it ↓", "dur": 2.5},
+  {"type": "step", "title": "Damp finger", "line": "one tiny dab of remover", "sub": "Just a touch, not soaked.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Smooth it", "line": "tap the dent flat", "sub": "Light, quick taps.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Thin coat", "line": "color, then top coat", "sub": "Only on that nail.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Fix,", "don't redo."], "sub": "Works while it's soft.", "dur": 2.5},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ]
+}
