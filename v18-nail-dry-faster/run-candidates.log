@@ -1,0 +1,29 @@
+  search 'painting nails nail polish': 60 Pixabay, 3 Coverr
+  search 'manicure nail polish close up': 60 Pixabay, 1 Coverr
+  search 'woman painting nails': 60 Pixabay, 4 Coverr
+scene 1: 8 on-topic clips (3 Coverr)
+  search 'nail polish brush': 60 Pixabay, 0 Coverr
+  search 'applying nail polish': 60 Pixabay, 0 Coverr
+  search 'manicure hands': 60 Pixabay, 2 Coverr
+scene 2: 8 on-topic clips (1 Coverr)
+  search 'nail polish bottle brush': 60 Pixabay, 0 Coverr
+  search 'manicure detail brush': 60 Pixabay, 0 Coverr
+  search 'applying base coat nails': 60 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'painted nails drying': 60 Pixabay, 0 Coverr
+  search 'manicured hands resting': 60 Pixabay, 0 Coverr
+  search 'nail polish hands table': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'top coat nails': 60 Pixabay, 0 Coverr
+  search 'clear nail polish': 60 Pixabay, 0 Coverr
+  search 'manicure close up': 60 Pixabay, 2 Coverr
+scene 5: 8 on-topic clips (0 Coverr)
+  search 'red nails hands': 60 Pixabay, 3 Coverr
+  search 'manicure': 20 Pixabay, 5 Coverr
+  search 'nail polish close up': 60 Pixabay, 9 Coverr
+scene 6: 8 on-topic clips (1 Coverr)
+  search 'manicured hands': 60 Pixabay, 2 Coverr
+  search 'painted nails hands': 60 Pixabay, 3 Coverr
+  search 'hands nails': 60 Pixabay, 14 Coverr
+scene 7: 8 on-topic clips (7 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
