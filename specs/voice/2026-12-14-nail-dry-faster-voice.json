@@ -1,0 +1,55 @@
+{
+  "type": "voice_short",
+  "slug": "v18-nail-dry-faster",
+  "lang": "en",
+  "hangul": "네일 말리기",
+  "headline": "Nail polish smudging?",
+  "mood": "bright",
+  "seed": 73,
+  "voice_id": "tc_692799c46508f6b9468c54c7",
+  "tempo": 1.1,
+  "emotion": "relief",
+  "shareable_line": "Thin coats dry faster.",
+  "ai_generated": false,
+  "scenes": [
+    {
+      "say": "Smudging your nails right after you paint them?",
+      "query": ["painting nails nail polish", "manicure nail polish close up", "woman painting nails"]
+    },
+    {
+      "say": "It's not your polish. It's how thick the coats go on.",
+      "query": ["nail polish brush", "applying nail polish", "manicure hands"]
+    },
+    {
+      "say": "Wipe one side of the brush on the bottle, so each coat goes on thin.",
+      "label": "Step 1",
+      "check": "Thin coats only",
+      "query": ["nail polish bottle brush", "manicure detail brush", "applying base coat nails"]
+    },
+    {
+      "say": "Wait about two minutes between coats, until it's touch-dry.",
+      "label": "Step 2",
+      "check": "2 min between coats",
+      "query": ["painted nails drying", "manicured hands resting", "nail polish hands table"]
+    },
+    {
+      "say": "Finish with a quick-dry top coat, and run it over the tip.",
+      "label": "Step 3",
+      "check": "Quick-dry top coat",
+      "query": ["top coat nails", "clear nail polish", "manicure close up"]
+    },
+    {
+      "say": "The common mistake is hot air from a hair dryer. Use the cool setting, or just wait.",
+      "label": "Common mistake",
+      "query": ["red nails hands", "manicure", "nail polish close up"]
+    },
+    {
+      "say": "Thin coats dry faster. The shopping link is in my profile.",
+      "query": ["manicured hands", "painted nails hands", "hands nails"]
+    }
+  ],
+  "cta": {
+    "line": "Shop the K-beauty picks",
+    "main": "Link in my profile"
+  }
+}
