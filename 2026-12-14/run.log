@@ -2,10 +2,10 @@
 
 Markets: US=10, CA=20, UK=170, AU=30, JP=110, PH=1710. Use an event in copy only for the markets that see it; offers differ by shipping country.
 
-- [US/CA/UK/AU/JP/PH] SALE (id /display/page/flash-deal)
+- [US/CA/UK/AU/JP/PH] Sale (id /display/page/flash-deal)
 - [US/CA/UK/AU/JP/PH] Events (id /event/main)
 - [US/CA/UK/AU/JP/PH] Mise-en-Scene🛸💥aespa Photocard Event (id 3056)
-- [US/CA/UK/AU/JP/PH] Rising Brand Week Centellian24 4-DayYear-End Big Sale! Centellian24 4-DayYear-End Big Sale! Exclusive Offers,Free Gifts for 4 Days Only! Exclusive Offers,Free Gifts for 4 Days Only! (id 3090)
+- [US/CA/UK/AU/JP/PH] Rising Brand Week Centellian24 4-DayYear-End Sale · Last Day! Centellian24 4-DayYear-End Sale · Last Day! Exclusive Offers,Free Gifts for 4 Days Only! Exclusive Offers,Free Gifts for 4 Days Only! (id 3090)
 - [US/CA/UK/AU/JP/PH] O.Y Creators Program (id 3153)
 - [US/CA/UK/AU/JP/PH] CORTIS CORTIS - The 2nd EP[GREENGREEN playextended] CORTIS - The 2nd EP[GREENGREEN playextended] 'Blue Lips' Lip Mask ver. 'Blue Lips' Lip Mask ver. (id 3167)
 - [US/CA/UK/AU/JP/PH] MAKE UP BEST THEAWARDS EDIT🏆 THEAWARDS EDIT🏆 Award-WinningFavorites Award-WinningFavorites (id 3190)
