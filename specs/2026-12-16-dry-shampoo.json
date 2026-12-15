@@ -8,14 +8,14 @@
   {
    "type": "hook",
    "kicker": "드라이샴푸 · Korean hair care",
-   "title": "Dry shampoo leaving white patches?",
+   "title": "Dry shampoo white patches?",
    "sub": "You're spraying too close ↓",
    "dur": 2.6
   },
   {
    "type": "step",
    "title": "Lift and spray",
-   "line": "a hand's length from the roots",
+   "line": "a hand's length away",
    "sub": "Short bursts, section by section.",
    "tone": "cool",
    "dur": 2.8
@@ -31,7 +31,7 @@
   {
    "type": "step",
    "title": "Brush it out",
-   "line": "fingertips first, then a brush",
+   "line": "fingertips, then a brush",
    "sub": "Roots to ends, until it blends.",
    "tone": "cool",
    "dur": 2.8
@@ -86,7 +86,7 @@
   {
    "layout": "list",
    "kicker": "Day-two hair",
-   "title": "Second Day Hair Tips",
+   "title": "Fresh Second Day Hair",
    "sub": "Easy ways to freshen flat roots",
    "items": [
     {
