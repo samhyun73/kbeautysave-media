@@ -1,6 +1,6 @@
 # 2026-12-15 (화) · 컨실러가 눈 밑에 끼일 때: 아이크림은 쌀알만큼, 톡톡, 2분 기다리기
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **슬라이드 릴** 19:00 KST 자동 게시 (Buffer) — IDS_PLACEHOLDER
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **슬라이드 릴** 19:00 KST 자동 게시 (Buffer) — IG 6b20c0aa7590199976f145b4 · FB 6b20c0ab832793e4d40fd7a6 · YT 6b20c0ab861d5eba49fb0496
 - 파일: [reel.mp4](reel.mp4) (영어, 17.9초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (중국어, 웨이보용) · [pin.png](pin.png) · [pin2.png](pin2.png) · [cover.png](cover.png)
 - 캡션 원문: [copy/](copy/)
 
