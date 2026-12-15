@@ -1,0 +1,29 @@
+  search 'woman checking hair mirror': 60 Pixabay, 2 Coverr
+  search 'woman touching hair roots': 60 Pixabay, 1 Coverr
+  search 'dry shampoo': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (2 Coverr)
+  search 'hair spray can': 58 Pixabay, 12 Coverr
+  search 'spraying hair': 59 Pixabay, 30 Coverr
+  search 'hairspray salon': 60 Pixabay, 4 Coverr
+scene 2: 8 on-topic clips (5 Coverr)
+  search 'spraying hairspray hair': 59 Pixabay, 2 Coverr
+  search 'hair spray styling': 60 Pixabay, 0 Coverr
+  search 'hairdresser spray hair': 58 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'woman waiting bathroom mirror': 60 Pixabay, 0 Coverr
+  search 'woman bathrobe mirror': 60 Pixabay, 0 Coverr
+  search 'alarm clock table': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'brushing long hair': 60 Pixabay, 17 Coverr
+  search 'woman brushing hair': 60 Pixabay, 14 Coverr
+  search 'hair brush': 60 Pixabay, 30 Coverr
+scene 5: 8 on-topic clips (4 Coverr)
+  search 'woman hair back view': 60 Pixabay, 30 Coverr
+  search 'hands in hair': 60 Pixabay, 30 Coverr
+  search 'long hair close up': 60 Pixabay, 30 Coverr
+scene 6: 8 on-topic clips (5 Coverr)
+  search 'shiny long hair': 60 Pixabay, 2 Coverr
+  search 'woman hair movement': 60 Pixabay, 30 Coverr
+  search 'woman running hand through hair': 60 Pixabay, 6 Coverr
+scene 7: 8 on-topic clips (4 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
