@@ -1,0 +1,111 @@
+{
+ "slug": "day75-dry-shampoo",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 75,
+ "hangul": "드라이샴푸",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "드라이샴푸 · Korean hair care",
+   "title": "Dry shampoo leaving white patches?",
+   "sub": "You're spraying too close ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Lift and spray",
+   "line": "a hand's length from the roots",
+   "sub": "Short bursts, section by section.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Wait 2 minutes",
+   "line": "hands off for now",
+   "sub": "The powder needs time on the oil.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Brush it out",
+   "line": "fingertips first, then a brush",
+   "sub": "Roots to ends, until it blends.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "list",
+   "title": "Where to spray",
+   "items": [
+    "Along your part",
+    "At the crown",
+    "Around the hairline"
+   ],
+   "sub": "Roots only. Skip the ends.",
+   "dur": 3.1
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Spray, wait,",
+    "then brush."
+   ],
+   "sub": "Not one long blast on one spot.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean hair care",
+  "title": "Dry Shampoo Basics",
+  "sub": "No white patches at the roots",
+  "steps": [
+   {
+    "title": "Lift, then spray",
+    "body": "A hand's length away."
+   },
+   {
+    "title": "Wait, then brush",
+    "body": "2 minutes, hands off."
+   }
+  ],
+  "avoid": [
+   "One long blast on one spot",
+   "Spraying the ends"
+  ],
+  "note": "Find dry shampoo and hair brushes at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "Day-two hair",
+   "title": "Second Day Hair Tips",
+   "sub": "Easy ways to freshen flat roots",
+   "items": [
+    {
+     "title": "Flip your part",
+     "body": "Switch sides for quick lift."
+    },
+    {
+     "title": "Dry shampoo at the roots",
+     "body": "Short bursts, wait 2 minutes."
+    },
+    {
+     "title": "Brush from the roots",
+     "body": "Until no powder shows."
+    },
+    {
+     "title": "Low, sleek ponytail",
+     "body": "Works well with day-two hair."
+    }
+   ]
+  }
+ ]
+}

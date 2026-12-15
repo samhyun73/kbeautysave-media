@@ -1,0 +1,68 @@
+{
+ "slug": "day75-dry-shampoo-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 75,
+ "hangul": "드라이샴푸",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "드라이샴푸 · 韩式护发",
+   "title": "喷完发白？",
+   "sub": "其实是喷太近了 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "分层喷发根",
+   "line": "离头发约一手长",
+   "sub": "短喷几下，一层一层来",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "等2分钟",
+   "line": "先别用手碰",
+   "sub": "让粉末吸一吸油",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "再梳开",
+   "line": "先指腹揉，再用梳子",
+   "sub": "梳到看不见粉",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "list",
+   "title": "喷在哪里？",
+   "items": [
+    "头发分缝",
+    "头顶",
+    "发际线"
+   ],
+   "sub": "只喷发根，发尾不用",
+   "dur": 3.1
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "喷、等、",
+    "再梳开。"
+   ],
+   "sub": "别对着一处一直喷",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

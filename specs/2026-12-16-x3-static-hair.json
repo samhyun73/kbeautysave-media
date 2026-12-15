@@ -1,0 +1,54 @@
+{
+ "slug": "day75x3-static-hair",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2077,
+ "hangul": "정전기",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "정전기 · Winter hair",
+   "title": "Hair full of static?",
+   "sub": "Dry winter air does that ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Damp your palms",
+   "line": "then skim over the top",
+   "sub": "Barely wet, never soaked.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "One drop of oil",
+   "line": "warmed between your hands",
+   "sub": "Mid-lengths to ends only.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Swap the brush",
+   "line": "wood instead of plastic",
+   "sub": "Slow strokes, no rushing.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Add moisture,",
+    "less static."
+   ],
+   "sub": "Hat hair included.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

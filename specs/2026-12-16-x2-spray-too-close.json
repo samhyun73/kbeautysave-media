@@ -1,0 +1,54 @@
+{
+ "slug": "day75x2-spray-too-close",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1076,
+ "hangul": "하얀 가루",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Dry shampoo mistake",
+   "title": "Can right against your roots?",
+   "sub": "That's the white spot ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Back it up",
+   "line": "about 20 cm from your hair",
+   "sub": "Roughly one open hand.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Keep moving",
+   "line": "one-second bursts",
+   "sub": "Never parked on one spot.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Already white?",
+   "line": "press with a dry towel",
+   "sub": "Then brush from the roots.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Farther away,",
+    "shorter sprays."
+   ],
+   "sub": "You can always add more.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

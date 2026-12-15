@@ -1,0 +1,80 @@
+{
+ "slug": "day75-dry-shampoo-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 75,
+ "hangul": "드라이샴푸",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "드라이샴푸 · 韓国ヘア",
+   "title": "白く残る？",
+   "sub": "ドライシャンプーのコツ ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "根元に短く",
+   "line": "手のひら1つ分はなして",
+   "sub": "髪を分けて少しずつ",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "2分待つ",
+   "line": "まださわらない",
+   "sub": "粉が油分となじむまで",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "とかす",
+   "line": "指の腹、そのあとブラシ",
+   "sub": "粉が見えなくなるまで",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "待って、",
+    "とかす。"
+   ],
+   "sub": "一か所に長くかけない",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.2
+  }
+ ],
+ "pin": {
+  "kicker": "韓国ヘア",
+  "title": "白く残らない",
+  "sub": "ドライシャンプーの使い方",
+  "steps": [
+   {
+    "title": "はなして短く",
+    "body": "手のひら1つ分、根元だけ"
+   },
+   {
+    "title": "2分待って、とかす",
+    "body": "粉が見えなくなるまで"
+   }
+  ],
+  "avoid": [
+   "一か所に長くかける",
+   "毛先にかける"
+  ],
+  "note": "ヘアアイテムは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

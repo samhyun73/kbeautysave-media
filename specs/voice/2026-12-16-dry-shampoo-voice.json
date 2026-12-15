@@ -1,0 +1,90 @@
+{
+ "type": "voice_short",
+ "slug": "v19-dry-shampoo",
+ "lang": "en",
+ "hangul": "드라이샴푸",
+ "headline": "Dry shampoo patches?",
+ "mood": "calm",
+ "seed": 75,
+ "voice_id": "tc_6aa23da1f9559d89ed550d7e",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Spray, wait, then brush.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Your dry shampoo keeps leaving white patches?",
+   "query": [
+    "woman checking hair mirror",
+    "woman touching hair roots",
+    "dry shampoo"
+   ],
+   "clips": []
+  },
+  {
+   "say": "It's not your hair color. It's how close you spray.",
+   "query": [
+    "hair spray can",
+    "spraying hair",
+    "hairspray salon"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Lift a section and spray short bursts at the roots, a hand's length away.",
+   "label": "Step 1",
+   "check": "A hand's length away",
+   "query": [
+    "spraying hairspray hair",
+    "hair spray styling",
+    "hairdresser spray hair"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Now wait two minutes before you touch it, so the powder can soak up the oil.",
+   "label": "Step 2",
+   "check": "Wait 2 minutes",
+   "query": [
+    "woman waiting bathroom mirror",
+    "woman bathrobe mirror",
+    "alarm clock table"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Then massage with your fingertips, and brush it through.",
+   "label": "Step 3",
+   "check": "Massage, then brush",
+   "query": [
+    "brushing long hair",
+    "woman brushing hair",
+    "hair brush"
+   ],
+   "clips": []
+  },
+  {
+   "say": "The common mistake is one long spray on the same spot. That's where the white patch comes from.",
+   "label": "Common mistake",
+   "query": [
+    "woman hair back view",
+    "hands in hair",
+    "long hair close up"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Spray, wait, then brush. The shopping link is in my profile.",
+   "query": [
+    "shiny long hair",
+    "woman hair movement",
+    "woman running hand through hair"
+   ],
+   "clips": []
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}
