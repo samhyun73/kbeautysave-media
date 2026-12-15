@@ -1,6 +1,6 @@
 # 2026-12-16 (수) · 드라이샴푸 하얀 자국 없이 쓰는 법: 한 뼘 거리, 2분 기다리기, 빗질
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v19** (Krista, 27.4초) 19:00 KST 자동 게시 (Buffer) — IG @@IG · FB @@FB · YT @@YT
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v19** (Krista, 27.4초) 19:00 KST 자동 게시 (Buffer) — IG 6b21d29147f497f327619c80 · FB 6b21d2917c4af8f7e6af5038 · YT 6b21d292cb7ccd9377a04718
 - 파일: [short.mp4](short.mp4) (보이스 쇼츠) · [reel.mp4](reel.mp4) (영어 슬라이드 릴, 16.8초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [reel_ja.mp4](reel_ja.mp4) · [pin.png](pin.png) · [pin2.png](pin2.png) · [pin_ja.png](pin_ja.png) · [cover.png](cover.png)
 - 보이스 쇼츠 캡션: [voice/](voice/) · 수동 게시 캡션 원문: [copy/](copy/)
 
