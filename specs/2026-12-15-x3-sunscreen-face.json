@@ -1,0 +1,15 @@
+{
+ "slug": "day74-x3-sunscreen-face",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2076,
+ "hangul": "선크림",
+ "frames": [
+  {"type": "hook", "kicker": "선크림 · Korean skincare", "title": "How much sunscreen?", "sub": "Two finger lengths ↓", "dur": 2.5},
+  {"type": "step", "title": "Two fingers", "line": "for face and neck", "sub": "Squeeze it along both.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Dot, spread", "line": "five dots, then smooth", "sub": "Forehead, cheeks, nose, chin.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Edges too", "line": "ears and hairline", "sub": "The spots people skip.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Last step,", "every morning."], "sub": "Winter too.", "dur": 2.5},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ]
+}

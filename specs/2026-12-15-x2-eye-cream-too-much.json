@@ -1,0 +1,15 @@
+{
+ "slug": "day74-x2-eye-cream-too-much",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1075,
+ "hangul": "눈가",
+ "frames": [
+  {"type": "hook", "kicker": "눈가 · Korean skincare", "title": "Too much eye cream?", "sub": "Concealer slides ↓", "dur": 2.5},
+  {"type": "step", "title": "Rice grain", "line": "split between both eyes", "sub": "Dot, don't smear.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Wait 2 min", "line": "brush your brows", "sub": "Let it settle first.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Blot", "line": "a tissue, one press", "sub": "Off with the slick.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Thin prep,", "no crease."], "sub": "Then a thin concealer.", "dur": 2.5},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ]
+}

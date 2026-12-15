@@ -1,0 +1,16 @@
+{
+ "slug": "day74-eye-cream-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 74,
+ "hangul": "아이크림",
+ "frames": [
+  {"type": "hook", "kicker": "아이크림 · 韩式护肤", "title": "遮瑕卡纹？", "sub": "先看眼霜 ↓", "dur": 2.6},
+  {"type": "step", "title": "米粒大小", "line": "两只眼睛够用", "sub": "比你想的少", "dur": 2.8},
+  {"type": "step", "title": "点在眼骨", "line": "别贴着睫毛根", "sub": "它会自己推开", "dur": 2.8},
+  {"type": "step", "title": "无名指", "line": "由内向外轻拍", "sub": "不揉不拉", "dur": 2.8},
+  {"type": "list", "title": "上遮瑕前", "items": ["等2分钟", "纸巾轻按", "遮瑕薄薄拍"], "sub": "还油？再按一下", "dur": 3.1},
+  {"type": "statement", "lines": ["眼霜少，", "不卡纹。"], "sub": "再轻拍遮瑕", "dur": 2.6},
+  {"type": "cta", "title": "先收藏", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 3.0}
+ ]
+}

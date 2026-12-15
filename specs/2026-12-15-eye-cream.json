@@ -1,0 +1,41 @@
+{
+ "slug": "day74-eye-cream",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 74,
+ "hangul": "아이크림",
+ "frames": [
+  {"type": "hook", "kicker": "아이크림 · Korean skincare", "title": "Concealer creasing under your eyes?", "sub": "Check the eye cream ↓", "dur": 2.6},
+  {"type": "step", "title": "Rice grain", "line": "that's for both eyes", "sub": "Less than you think.", "tone": "cool", "dur": 2.8},
+  {"type": "step", "title": "Dot the bone", "line": "not the lash line", "sub": "It spreads up on its own.", "tone": "warm", "dur": 2.8},
+  {"type": "step", "title": "Ring finger", "line": "tap inner to outer", "sub": "No rubbing, no pulling.", "tone": "cool", "dur": 2.8},
+  {"type": "list", "title": "Before concealer", "items": ["Wait 2 minutes", "Blot the extra", "Thin layer, tapped"], "sub": "Still slick? Tissue press.", "dur": 3.1},
+  {"type": "statement", "lines": ["Less cream,", "less crease."], "sub": "Then tap the concealer.", "dur": 2.6},
+  {"type": "cta", "title": "Save this one.", "dur": 3.0}
+ ],
+ "pin": {
+  "kicker": "Korean skincare",
+  "title": "Eye Cream Basics",
+  "sub": "Smooth under concealer",
+  "steps": [
+   {"title": "Rice grain", "body": "For both eyes."},
+   {"title": "Tap, don't rub", "body": "Ring finger only."}
+  ],
+  "avoid": ["A thick layer", "Rubbing it in"],
+  "note": "Find Korean eye creams at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "Concealer tips",
+   "title": "No More Creases",
+   "sub": "Prep first, then conceal",
+   "items": [
+    {"title": "Eye cream", "body": "A tiny amount."},
+    {"title": "Wait 2 min", "body": "Let it sink in."},
+    {"title": "Blot", "body": "Tissue, light press."},
+    {"title": "Thin concealer", "body": "Tapped, not swiped."}
+   ]
+  }
+ ]
+}
