@@ -1,0 +1,54 @@
+{
+ "slug": "day76-x2-wet-lash-glue",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1077,
+ "hangul": "접착제",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "접착제 · Korean makeup",
+   "title": "Sticking lashes on wet glue?",
+   "sub": "They slide, then lift ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Thin line",
+   "line": "along the band only",
+   "sub": "Extra dot on each end.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Count to 30",
+   "line": "until it feels tacky",
+   "sub": "Too wet? Count again.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press, hold",
+   "line": "ten seconds per corner",
+   "sub": "Inner one first.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Less glue,",
+    "let it set."
+   ],
+   "sub": "That is the whole trick.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

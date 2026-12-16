@@ -1,0 +1,55 @@
+{
+ "slug": "day76-x3-remove-lashes",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2078,
+ "transition": "fade",
+ "hangul": "아이 리무버",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "아이 리무버 · Korean makeup",
+   "title": "Pulling false lashes off dry?",
+   "sub": "Soften the glue first ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Soak a swab",
+   "line": "oil-based eye remover",
+   "sub": "Eyes closed the whole time.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Hold 20 sec",
+   "line": "swab along the band",
+   "sub": "Let the glue soften.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Peel slowly",
+   "line": "outer corner inward",
+   "sub": "Stuck? Soak it again.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Soak first,",
+    "then peel."
+   ],
+   "sub": "Never tug.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

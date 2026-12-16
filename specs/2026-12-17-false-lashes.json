@@ -1,0 +1,112 @@
+{
+ "slug": "day76-false-lashes",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 76,
+ "transition": "smoothup",
+ "hangul": "속눈썹",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "속눈썹 · Korean makeup",
+   "title": "Your false lashes keep lifting?",
+   "sub": "Check the glue ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Trim to fit",
+   "line": "cut the outer end",
+   "sub": "Hold it on your lash line first.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Wait 30 sec",
+   "line": "thin glue, then tacky",
+   "sub": "Wet glue slides around.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Middle first",
+   "line": "then both corners",
+   "sub": "Look down into a mirror.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "list",
+   "title": "Lock it in",
+   "items": [
+    "Press the corners",
+    "Pinch lashes",
+    "Fill the gap"
+   ],
+   "sub": "Dark liner hides the band.",
+   "dur": 3.1
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Wait first,",
+    "no lifting."
+   ],
+   "sub": "Give it half a minute.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean makeup",
+  "title": "Lashes That Stay",
+  "sub": "Two small fixes",
+  "steps": [
+   {
+    "title": "Trim first",
+    "body": "From the outer end."
+   },
+   {
+    "title": "Wait 30 sec",
+    "body": "Until glue is tacky."
+   }
+  ],
+  "avoid": [
+   "Wet glue on the lid",
+   "A band that is too long"
+  ],
+  "note": "Find Korean lashes at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "Natural lash look",
+   "title": "Soft Korean Lashes",
+   "sub": "Four picks that look like yours",
+   "items": [
+    {
+     "title": "Clear band",
+     "body": "Hard to spot up close."
+    },
+    {
+     "title": "Short pieces",
+     "body": "Easier than a full strip."
+    },
+    {
+     "title": "Outer third",
+     "body": "A small lift, less work."
+    },
+    {
+     "title": "Wispy tips",
+     "body": "Uneven looks natural."
+    }
+   ]
+  }
+ ]
+}

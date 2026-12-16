@@ -1,0 +1,69 @@
+{
+ "slug": "day76-false-lashes-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 76,
+ "transition": "smoothup",
+ "hangul": "속눈썹",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "속눈썹 · 韩系妆容",
+   "title": "假睫毛翘？",
+   "sub": "先看胶水 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "先剪长度",
+   "line": "从眼尾那端剪",
+   "sub": "先贴着眼睛比一比",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "等30秒",
+   "line": "胶水薄薄一层",
+   "sub": "太湿会滑动",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "先贴中间",
+   "line": "再按眼头眼尾",
+   "sub": "眼睛向下看镜子",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "list",
+   "title": "贴牢一点",
+   "items": [
+    "按住两端",
+    "真假睫毛捏合",
+    "眼线补空隙"
+   ],
+   "sub": "深色眼线遮住梗",
+   "dur": 3.1
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "胶半干，",
+    "不翘边。"
+   ],
+   "sub": "多等半分钟",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}
