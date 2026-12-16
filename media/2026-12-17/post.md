@@ -77,7 +77,7 @@ how to apply lashes, false lashes, how to apply false lashes, false lashes for b
 
 **3/3**
 ```
-🤔 Why the corners go first: the band is stiff and wants to spring straight, so the ends pull hardest.
+🤔 Why hold the corners: the band is stiff and wants to spring straight, so the ends pull hardest.
 
 〰️ Bend the strip into a C shape for a few seconds before you glue it. A curved band sits better.
 
