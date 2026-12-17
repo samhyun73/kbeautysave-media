@@ -1,0 +1,54 @@
+{
+ "slug": "day77x2-cream-before-press-ons",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1078,
+ "hangul": "유분 제거",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Press on nail mistake",
+   "title": "Hand cream before press ons?",
+   "sub": "That's why they lift ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Wash, then wait",
+   "line": "dry hands, 10 minutes",
+   "sub": "Water hides around the cuticle.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Buff lightly",
+   "line": "just take off the shine",
+   "sub": "A few soft passes is plenty.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Wipe, hands off",
+   "line": "alcohol on every nail",
+   "sub": "Then don't touch the surface.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Glue now,",
+    "cream later."
+   ],
+   "sub": "Give the glue an hour first.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

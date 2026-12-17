@@ -1,0 +1,133 @@
+{
+ "slug": "day77-press-on-nails-ja",
+ "lang": "ja",
+ "mood": "bright",
+ "seed": 77,
+ "transition": "smoothup",
+ "hangul": "네일팁",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "네일팁 · 韓国ネイル",
+   "title": "取れる？",
+   "sub": "ネイルチップは下準備から ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "冬のチップ",
+   "swatches": [
+    {
+     "name": "チェリー",
+     "color": "#A3142E",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "ゴールド",
+     "color": "#C9A24A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "ミルク",
+     "color": "#EFE2DA",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "モカ",
+     "color": "#8A6552",
+     "sheer": false,
+     "finish": "cat eye"
+    }
+   ],
+   "sub": "年末に使いやすい4色",
+   "dur": 3.1
+  },
+  {
+   "type": "step",
+   "title": "サイズ選び",
+   "line": "爪の端から端まで",
+   "sub": "皮膚にはのせない",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "油分オフ",
+   "line": "コットン＋エタノール",
+   "sub": "ハンドクリームは後で",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "15秒キープ",
+   "line": "根元側からのせる",
+   "sub": "1本ずつしっかり押さえて",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "ふいて、",
+    "貼る。"
+   ],
+   "sub": "油分が残ると浮きやすい",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "ネイルチップ",
+  "sub": "取れにくくする2つのコツ",
+  "swatches": [
+   {
+    "name": "チェリー",
+    "color": "#A3142E",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "ゴールド",
+    "color": "#C9A24A",
+    "sheer": false,
+    "finish": "shimmer"
+   },
+   {
+    "name": "ミルク",
+    "color": "#EFE2DA",
+    "sheer": true,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "サイズを合わせる",
+    "body": "端から端まで、皮膚は避ける"
+   },
+   {
+    "title": "ふいてから貼る",
+    "body": "油分オフ、15秒キープ"
+   }
+  ],
+  "avoid": [
+   "直前のハンドクリーム",
+   "皮膚にグルー"
+  ],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

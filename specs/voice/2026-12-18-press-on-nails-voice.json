@@ -1,0 +1,83 @@
+{
+ "type": "voice_short",
+ "slug": "v20-press-on-nails",
+ "lang": "en",
+ "hangul": "네일팁",
+ "headline": "Press ons popping off?",
+ "mood": "bright",
+ "seed": 77,
+ "voice_id": "tc_6a7446c19f2d7dfed990a900",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Clean nail first, then glue.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Your press on nails keep popping off?",
+   "query": [
+    "press on nails",
+    "fake nails",
+    "artificial nails hand"
+   ]
+  },
+  {
+   "say": "It's not the glue. It's the oil left on your nails.",
+   "query": [
+    "applying hand cream",
+    "hand lotion",
+    "hands moisturizer"
+   ]
+  },
+  {
+   "say": "Find your size first. Each tip should cover your nail side to side, without sitting on the skin.",
+   "label": "Step 1",
+   "check": "Size it side to side",
+   "query": [
+    "nail tips set",
+    "false nails",
+    "press on nails box"
+   ]
+  },
+  {
+   "say": "Then wipe every nail with alcohol on a cotton pad, and let it dry.",
+   "label": "Step 2",
+   "check": "Wipe nails with alcohol",
+   "query": [
+    "cotton pad nails",
+    "removing nail polish cotton",
+    "cleaning nails manicure"
+   ]
+  },
+  {
+   "say": "Add a thin layer of glue, set the cuticle end down first, and press for fifteen seconds.",
+   "label": "Step 3",
+   "check": "Press for 15 seconds",
+   "query": [
+    "applying fake nail",
+    "nail glue",
+    "manicure hands close up"
+   ]
+  },
+  {
+   "say": "The common mistake is hand cream right before. Save it for after the glue sets.",
+   "label": "Common mistake",
+   "query": [
+    "hand cream",
+    "woman applying hand cream",
+    "cream hands close up"
+   ]
+  },
+  {
+   "say": "Clean nail first, then glue. The shopping link is in my profile.",
+   "query": [
+    "manicured hands",
+    "long nails hand",
+    "hands nails"
+   ]
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}

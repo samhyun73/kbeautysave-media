@@ -1,0 +1,58 @@
+{
+ "slug": "day77x3-remove-press-ons",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2079,
+ "transition": "fade",
+ "hangul": "네일 제거",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Press on nail care",
+   "title": "Pulling off your press ons?",
+   "sub": "Soak them first ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Warm soapy soak",
+   "line": "10 to 15 minutes",
+   "sub": "Plus a few drops of oil.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Slide, don't pull",
+   "line": "a wooden stick, side first",
+   "sub": "Stuck? Soak 5 more minutes.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "list",
+   "title": "Want to wear them again?",
+   "items": [
+    "Pick off the old glue",
+    "Wipe the inside",
+    "Back in the box"
+   ],
+   "sub": "Keep the sizes in order.",
+   "dur": 3.1
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Soak more,",
+    "pull less."
+   ],
+   "sub": "Finish with cuticle oil.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

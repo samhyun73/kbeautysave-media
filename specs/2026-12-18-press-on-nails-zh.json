@@ -1,0 +1,90 @@
+{
+ "slug": "day77-press-on-nails-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 77,
+ "transition": "smoothup",
+ "hangul": "네일팁",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "네일팁 · 韩式美甲",
+   "title": "甲片老掉？",
+   "sub": "问题不在胶水 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "派对穿戴甲",
+   "swatches": [
+    {
+     "name": "樱桃红",
+     "color": "#A3142E",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "香槟金",
+     "color": "#C9A24A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "牛奶白",
+     "color": "#EFE2DA",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "摩卡",
+     "color": "#8A6552",
+     "sheer": false,
+     "finish": "cat eye"
+    }
+   ],
+   "sub": "年末聚会好搭的四个颜色",
+   "dur": 3.1
+  },
+  {
+   "type": "step",
+   "title": "先选尺寸",
+   "line": "盖住甲面两侧",
+   "sub": "别压到皮肤",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "擦干净甲面",
+   "line": "化妆棉沾酒精",
+   "sub": "之前先别涂护手霜",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "按住不动",
+   "line": "每片按15秒",
+   "sub": "从甲根那头先贴",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "先擦净，",
+    "再上胶。"
+   ],
+   "sub": "有油就容易翘边",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

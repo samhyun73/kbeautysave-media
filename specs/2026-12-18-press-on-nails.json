@@ -1,0 +1,156 @@
+{
+ "slug": "day77-press-on-nails",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 77,
+ "transition": "smoothup",
+ "hangul": "네일팁",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "네일팁 · Korean nails",
+   "title": "Press on nails popping off?",
+   "sub": "Blame the prep, not the glue ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "Party press ons",
+   "swatches": [
+    {
+     "name": "Cherry",
+     "color": "#A3142E",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Gold",
+     "color": "#C9A24A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "Milk",
+     "color": "#EFE2DA",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "Mocha",
+     "color": "#8A6552",
+     "sheer": false,
+     "finish": "cat eye"
+    }
+   ],
+   "sub": "Easy shades for holiday week.",
+   "dur": 3.1
+  },
+  {
+   "type": "step",
+   "title": "Size first",
+   "line": "covers side to side",
+   "sub": "Off the skin all the way round.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Wipe them bare",
+   "line": "alcohol on a cotton pad",
+   "sub": "No hand cream before this.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press and hold",
+   "line": "15 seconds per nail",
+   "sub": "Cuticle end down first.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Clean nail,",
+    "then glue."
+   ],
+   "sub": "Oil underneath makes them lift.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Press On Nails",
+  "sub": "Two steps before the glue",
+  "swatches": [
+   {
+    "name": "Cherry",
+    "color": "#A3142E",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "Gold",
+    "color": "#C9A24A",
+    "sheer": false,
+    "finish": "shimmer"
+   },
+   {
+    "name": "Milk",
+    "color": "#EFE2DA",
+    "sheer": true,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Find your size",
+    "body": "Side to side, off the skin."
+   },
+   {
+    "title": "Wipe, then press",
+    "body": "Alcohol first, hold 15 sec."
+   }
+  ],
+  "avoid": [
+   "Hand cream before gluing",
+   "Glue on the skin"
+  ],
+  "note": "Find nail tips and nail care at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Press On Nail Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "Press on nail set",
+     "body": "Check the sizes in the box."
+    },
+    {
+     "title": "Nail file",
+     "body": "Trim the sides to fit."
+    },
+    {
+     "title": "Cotton pads",
+     "body": "Wipe each nail bare."
+    },
+    {
+     "title": "Cuticle oil",
+     "body": "Only after the glue sets."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}
