@@ -1,0 +1,29 @@
+  search 'press on nails': 60 Pixabay, 0 Coverr
+  search 'fake nails': 57 Pixabay, 2 Coverr
+  search 'artificial nails hand': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (1 Coverr)
+  search 'applying hand cream': 60 Pixabay, 1 Coverr
+  search 'hand lotion': 60 Pixabay, 30 Coverr
+  search 'hands moisturizer': 60 Pixabay, 1 Coverr
+scene 2: 8 on-topic clips (2 Coverr)
+  search 'nail tips set': 60 Pixabay, 0 Coverr
+  search 'false nails': 60 Pixabay, 0 Coverr
+  search 'press on nails box': 60 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'cotton pad nails': 60 Pixabay, 0 Coverr
+  search 'removing nail polish cotton': 60 Pixabay, 0 Coverr
+  search 'cleaning nails manicure': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'applying fake nail': 60 Pixabay, 0 Coverr
+  search 'nail glue': 60 Pixabay, 11 Coverr
+  search 'manicure hands close up': 60 Pixabay, 2 Coverr
+scene 5: 8 on-topic clips (6 Coverr)
+  search 'hand cream': 60 Pixabay, 30 Coverr
+  search 'woman applying hand cream': 60 Pixabay, 1 Coverr
+  search 'cream hands close up': 60 Pixabay, 13 Coverr
+scene 6: 8 on-topic clips (0 Coverr)
+  search 'manicured hands': 60 Pixabay, 2 Coverr
+  search 'long nails hand': 60 Pixabay, 1 Coverr
+  search 'hands nails': 60 Pixabay, 14 Coverr
+scene 7: 8 on-topic clips (2 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
