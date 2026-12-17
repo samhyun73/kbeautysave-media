@@ -1,24 +1,24 @@
 Stock footage (Pixabay: no attribution required; Coverr: attribution required):
-pb219228  jw079170 (Pixabay)  https://pixabay.com/videos/id-219228/
+pb12794  berealistic7 (Pixabay)  https://pixabay.com/videos/id-12794/
 pb117113  Lucfier (Pixabay)  https://pixabay.com/videos/id-117113/
 cvyarADVowqe  Coverr  
 pb121287  olenailinska (Pixabay)  https://pixabay.com/videos/id-121287/
 pb121303  olenailinska (Pixabay)  https://pixabay.com/videos/id-121303/
 pb121293  olenailinska (Pixabay)  https://pixabay.com/videos/id-121293/
-pb38080  mephala1980 (Pixabay)  https://pixabay.com/videos/id-38080/
-cvlVg41x5Ow6  Coverr  
+pb121288  olenailinska (Pixabay)  https://pixabay.com/videos/id-121288/
+pb34326  josecr1920 (Pixabay)  https://pixabay.com/videos/id-34326/
 pb121298  olenailinska (Pixabay)  https://pixabay.com/videos/id-121298/
 
 Shot log:
-   0.0s  scene 1  pb219228  jewelry, ring, bracelet, woman, hand, finger, manicure, nail polish, gold, silver, gemstone, fashion, accessory, elegance, close-up, beauty, posing, wrist, chain, lifestyle, kitchen
+   0.0s  scene 1  pb12794  computer keyboard, typing, hand, woman, finger, black nail polish, ring, computer, technology, office, work, close-up, white, writing, communication, desk, key, fingernail, jewelry, productivity, digital, professional
    4.0s  scene 2  pb117113  hand, cream, skincare, spa, hand cream
    8.0s  scene 3  cvyarADVowqe  Using a nail file, hands, nails, nail file, woman, manicure, grooming, file, beauty, salon, relaxing, appointment, beautiful, shorten, shape, filing, green screen, customer, working, artist, skill, close up, people, background
   11.1s  scene 3  pb121287  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
   14.1s  scene 4  pb121303  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa, flock, fluffy, soft
   16.5s  scene 4  pb121303  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa, flock, fluffy, soft
   18.9s  scene 5  pb121293  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
-  21.9s  scene 5  pb38080  hands, hand cream, cream, health, skin, care, skincare, wellness, lotion, cosmetics, treatment, woman
-  25.0s  scene 6  cvlVg41x5Ow6  Close-Up: Hands After Applying Hand Cream — Beauty Demo, hands, hand cream, skincare, moisturizer, beauty tutorial, product demo, close-up, vertical video, personal care, woman, smiling, cosmetics tube, tabletop, skin texture
-  27.7s  scene 6  cvlVg41x5Ow6  Close-Up: Hands After Applying Hand Cream — Beauty Demo, hands, hand cream, skincare, moisturizer, beauty tutorial, product demo, close-up, vertical video, personal care, woman, smiling, cosmetics tube, tabletop, skin texture
+  21.9s  scene 5  pb121288  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
+  25.0s  scene 6  pb34326  hand, soap, handwashing, hygiene, rubbing, lather, foam, skin, cleanliness, sanitation, personal-care, hand-care, finger, palm, bathroom, sink, close-up, moisturizing, lotion, germ-prevention
+  27.7s  scene 6  pb34326  hand, soap, handwashing, hygiene, rubbing, lather, foam, skin, cleanliness, sanitation, personal-care, hand-care, finger, palm, bathroom, sink, close-up, moisturizing, lotion, germ-prevention
   30.4s  scene 7  pb121298  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
   33.4s  scene 7  pb121298  nails, fingernail, manicure, beauty, fashion, home, healthcare, treatment, spa
