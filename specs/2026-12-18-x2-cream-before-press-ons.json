@@ -14,7 +14,7 @@
   },
   {
    "type": "step",
-   "title": "Wash, then wait",
+   "title": "Wash early",
    "line": "dry hands, 10 minutes",
    "sub": "Water hides around the cuticle.",
    "tone": "cool",
@@ -30,7 +30,7 @@
   },
   {
    "type": "step",
-   "title": "Wipe, hands off",
+   "title": "Wipe last",
    "line": "alcohol on every nail",
    "sub": "Then don't touch the surface.",
    "tone": "cool",
@@ -39,8 +39,8 @@
   {
    "type": "statement",
    "lines": [
-    "Glue now,",
-    "cream later."
+    "Glue, then",
+    "cream."
    ],
    "sub": "Give the glue an hour first.",
    "dur": 2.6

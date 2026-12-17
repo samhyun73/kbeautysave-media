@@ -9,21 +9,21 @@
   {
    "type": "hook",
    "kicker": "Press on nail care",
-   "title": "Pulling off your press ons?",
+   "title": "Pulling your press ons off?",
    "sub": "Soak them first ↓",
    "dur": 2.6
   },
   {
    "type": "step",
-   "title": "Warm soapy soak",
-   "line": "10 to 15 minutes",
+   "title": "Soapy soak",
+   "line": "warm water, 10–15 min",
    "sub": "Plus a few drops of oil.",
    "tone": "cool",
    "dur": 2.8
   },
   {
    "type": "step",
-   "title": "Slide, don't pull",
+   "title": "Slide it off",
    "line": "a wooden stick, side first",
    "sub": "Stuck? Soak 5 more minutes.",
    "tone": "warm",
@@ -33,7 +33,7 @@
    "type": "list",
    "title": "Want to wear them again?",
    "items": [
-    "Pick off the old glue",
+    "Pick off glue",
     "Wipe the inside",
     "Back in the box"
    ],
@@ -43,8 +43,8 @@
   {
    "type": "statement",
    "lines": [
-    "Soak more,",
-    "pull less."
+    "Soak it,",
+    "slide it."
    ],
    "sub": "Finish with cuticle oil.",
    "dur": 2.6
