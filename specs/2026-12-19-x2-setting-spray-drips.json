@@ -1,0 +1,54 @@
+{
+ "slug": "day78x2-setting-spray-drips",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1079,
+ "hangul": "안개분사",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Setting spray mistake",
+   "title": "Setting spray leaving drips?",
+   "sub": "You're too close ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Shake it",
+   "line": "a good shake every time",
+   "sub": "Some formulas separate.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Test spray",
+   "line": "one puff into the sink",
+   "sub": "Check that it's a fine mist.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Step back",
+   "line": "bottle at arm's length",
+   "sub": "Let the mist fall on you.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Fine mist,",
+    "no drips."
+   ],
+   "sub": "Got a drop? Press a tissue on it.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

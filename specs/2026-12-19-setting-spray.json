@@ -1,0 +1,112 @@
+{
+ "slug": "day78-setting-spray",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 78,
+ "transition": "smoothleft",
+ "hangul": "픽서",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "픽서 · Myth vs fact",
+   "title": "More setting spray is better?",
+   "sub": "Myth. It can run ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Powder first",
+   "line": "spray goes on last",
+   "sub": "All your makeup, then the mist.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Arm's length",
+   "line": "fine mist, eyes closed",
+   "sub": "Too close makes big drops.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "X, then T",
+   "line": "a few light sprays",
+   "sub": "Damp, never dripping.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Hands off",
+   "line": "let it air dry",
+   "sub": "That's when it sets.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Mist it,",
+    "then wait."
+   ],
+   "sub": "One light layer is enough.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean makeup tips",
+  "title": "How to Use Setting Spray",
+  "sub": "Two steps for party makeup",
+  "steps": [
+   {
+    "title": "X, then T",
+    "body": "Arm's length, light mist."
+   },
+   {
+    "title": "Air dry",
+    "body": "Hands off until it sets."
+   }
+  ],
+  "avoid": [
+   "Spraying up close",
+   "Soaking your face"
+  ],
+  "note": "Find setting sprays at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Party Makeup Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "A face primer",
+     "body": "A pea-sized bit on the nose."
+    },
+    {
+     "title": "A fine powder",
+     "body": "Nose, chin and forehead."
+    },
+    {
+     "title": "A setting spray",
+     "body": "Look for a fine mist."
+    },
+    {
+     "title": "Blotting paper",
+     "body": "Small enough for a clutch."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

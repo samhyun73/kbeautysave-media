@@ -1,0 +1,54 @@
+{
+ "slug": "day78x3-primer-sunscreen-order",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2080,
+ "hangul": "프라이머",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "프라이머 · Makeup base",
+   "title": "Primer or sunscreen first?",
+   "sub": "Sunscreen. Here's why ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "SPF first",
+   "line": "then a few minutes",
+   "sub": "Let it settle on your skin.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Pea-sized",
+   "line": "warm it in your fingers",
+   "sub": "One thin layer.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press it in",
+   "line": "nose, chin, forehead",
+   "sub": "Where makeup fades first.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Press,",
+    "don't rub."
+   ],
+   "sub": "Rubbing can make SPF pill.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

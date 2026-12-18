@@ -1,0 +1,66 @@
+{
+ "slug": "day78-setting-spray-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 78,
+ "transition": "smoothleft",
+ "hangul": "픽서",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "픽서 · 误区与真相",
+   "title": "越喷越牢？",
+   "sub": "定妆喷雾会花妆 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "先扑散粉",
+   "line": "喷雾放最后",
+   "sub": "全妆画完再喷",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "一臂距离",
+   "line": "闭眼喷细雾",
+   "sub": "太近会变大水珠",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "先X后T",
+   "line": "轻轻喷几下",
+   "sub": "微湿，不滴水",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "别用手碰",
+   "line": "等它自然干",
+   "sub": "干了才算定妆",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "薄喷，",
+    "别喷湿。"
+   ],
+   "sub": "薄薄一层就够",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "收藏备用",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}
