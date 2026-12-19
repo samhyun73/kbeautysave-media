@@ -15,18 +15,18 @@
   {
    "say": "Your sleeping mask keeps ending up on your pillow?",
    "query": [
-    "woman lying on pillow",
-    "white pillow bed",
-    "woman bed sleeping"
+    "sleeping",
+    "pillow",
+    "woman bedroom"
    ],
    "clips": []
   },
   {
    "say": "It's not the mask. It's a layer that's too thick, too close to bedtime.",
    "query": [
-    "cream jar",
-    "face cream jar open",
-    "moisturizer cream texture"
+    "cosmetic cream",
+    "skincare products",
+    "lotion"
    ],
    "clips": []
   },
@@ -67,18 +67,18 @@
    "say": "The common mistake is a thick layer every night. Two or three nights a week is usually plenty.",
    "label": "Common mistake",
    "query": [
-    "bedroom night lamp",
-    "bedside lamp",
-    "alarm clock bedside"
+    "candle night",
+    "bathroom mirror woman",
+    "clock"
    ],
    "clips": []
   },
   {
    "say": "Thin layer, then wait. The shopping link is in my profile.",
    "query": [
-    "woman waking up stretching bed",
-    "morning bedroom sunlight",
-    "woman smiling bed morning"
+    "woman waking up",
+    "bedroom window morning",
+    "curtains sunlight"
    ],
    "clips": []
   }
