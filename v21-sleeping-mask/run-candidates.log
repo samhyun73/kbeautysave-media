@@ -1,0 +1,29 @@
+  search 'woman lying on pillow': 60 Pixabay, 1 Coverr
+  search 'white pillow bed': 60 Pixabay, 3 Coverr
+  search 'woman bed sleeping': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (0 Coverr)
+  search 'cream jar': 60 Pixabay, 0 Coverr
+  search 'face cream jar open': 60 Pixabay, 0 Coverr
+  search 'moisturizer cream texture': 60 Pixabay, 1 Coverr
+scene 2: 8 on-topic clips (1 Coverr)
+  search 'woman applying face cream mirror': 60 Pixabay, 0 Coverr
+  search 'skincare routine mirror': 60 Pixabay, 0 Coverr
+  search 'woman moisturizer face': 60 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'cream on finger': 60 Pixabay, 1 Coverr
+  search 'cream on hand': 60 Pixabay, 30 Coverr
+  search 'woman applying cream cheek': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'woman touching face skincare': 60 Pixabay, 0 Coverr
+  search 'hands on face skin care': 60 Pixabay, 4 Coverr
+  search 'woman reading in bed': 60 Pixabay, 5 Coverr
+scene 5: 8 on-topic clips (2 Coverr)
+  search 'bedroom night lamp': 59 Pixabay, 0 Coverr
+  search 'bedside lamp': 60 Pixabay, 3 Coverr
+  search 'alarm clock bedside': 60 Pixabay, 0 Coverr
+scene 6: 0 on-topic clips (0 Coverr)
+  search 'woman waking up stretching bed': 60 Pixabay, 0 Coverr
+  search 'morning bedroom sunlight': 60 Pixabay, 0 Coverr
+  search 'woman smiling bed morning': 60 Pixabay, 0 Coverr
+scene 7: 7 on-topic clips (0 Coverr)
+candidates: 47 clips in 7 scenes -> out/vs/candidates.jpg
