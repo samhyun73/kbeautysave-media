@@ -1,0 +1,112 @@
+{
+ "slug": "day79-sleeping-mask-thin",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 79,
+ "transition": "smoothup",
+ "hangul": "슬리핑팩",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "슬리핑팩 · Sunday reset",
+   "title": "Sleeping mask on your pillow?",
+   "sub": "Blame the thick layer ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Last step",
+   "line": "after your moisturizer",
+   "sub": "Some replace it. Check the label.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Go thin",
+   "line": "one almond-sized scoop",
+   "sub": "Smooth outward, skip the eyes.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press it in",
+   "line": "palms flat, 5 seconds",
+   "sub": "Cheeks first, then forehead.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Wait 15 min",
+   "line": "then go to bed",
+   "sub": "Less ends up on the pillow.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Thin layer,",
+    "then wait."
+   ],
+   "sub": "Rinse it off in the morning.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save it for tonight.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Sunday reset",
+  "title": "Sleeping Mask Basics",
+  "sub": "Two steps before lights out",
+  "steps": [
+   {
+    "title": "Thin last layer",
+    "body": "One almond-sized scoop."
+   },
+   {
+    "title": "Wait 15 minutes",
+    "body": "Then lie down."
+   }
+  ],
+  "avoid": [
+   "A thick layer every night",
+   "Rubbing it near the eyes"
+  ],
+  "note": "Find sleeping masks at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Sunday Night Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "A gentle cleanser",
+     "body": "Start with clean, calm skin."
+    },
+    {
+     "title": "A light moisturizer",
+     "body": "Goes on before the mask."
+    },
+    {
+     "title": "A sleeping mask",
+     "body": "Thin, two or three nights a week."
+    },
+    {
+     "title": "A lip mask",
+     "body": "A thicker layer is fine here."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

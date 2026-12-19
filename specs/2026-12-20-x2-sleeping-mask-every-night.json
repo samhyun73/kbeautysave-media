@@ -1,0 +1,54 @@
+{
+ "slug": "day79x2-sleeping-mask-every-night",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1080,
+ "hangul": "주 2-3회",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Sleeping mask mistake",
+   "title": "Thick mask every night?",
+   "sub": "Your skin can skip it ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Pick nights",
+   "line": "2 or 3 a week",
+   "sub": "Or what the jar says.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Clean hands",
+   "line": "or a small spatula",
+   "sub": "Keeps the jar fresh.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Thin it out",
+   "line": "see skin through it",
+   "sub": "Still white? That's too much.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Less mask,",
+    "fewer nights."
+   ],
+   "sub": "Plain moisturizer on the others.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

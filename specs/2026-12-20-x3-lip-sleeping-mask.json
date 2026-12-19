@@ -1,0 +1,54 @@
+{
+ "slug": "day79x3-lip-sleeping-mask",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2081,
+ "hangul": "립 마스크",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Lip care at night",
+   "title": "Lip mask on flaky lips?",
+   "sub": "Soften them first ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Warm cloth",
+   "line": "damp, 30 seconds",
+   "sub": "Press it on. No scrubbing.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Go generous",
+   "line": "a glossy, even coat",
+   "sub": "Lips can take a thicker layer.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Morning wipe",
+   "line": "tissue, then balm",
+   "sub": "Wait a bit before lipstick.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Soften,",
+    "then coat."
+   ],
+   "sub": "Make it the last thing at night.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

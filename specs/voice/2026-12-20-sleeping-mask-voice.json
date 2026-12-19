@@ -1,0 +1,90 @@
+{
+ "type": "voice_short",
+ "slug": "v21-sleeping-mask",
+ "lang": "en",
+ "hangul": "슬리핑팩",
+ "headline": "Mask on your pillow?",
+ "mood": "calm",
+ "seed": 79,
+ "voice_id": "tc_69f2e455ea79fd197aa0476f",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Thin layer, then wait.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Your sleeping mask keeps ending up on your pillow?",
+   "query": [
+    "woman lying on pillow",
+    "white pillow bed",
+    "woman bed sleeping"
+   ],
+   "clips": []
+  },
+  {
+   "say": "It's not the mask. It's a layer that's too thick, too close to bedtime.",
+   "query": [
+    "cream jar",
+    "face cream jar open",
+    "moisturizer cream texture"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Make it your last step, after moisturizer. Some replace the cream, so check the label.",
+   "label": "Step 1",
+   "check": "Last step of the night",
+   "query": [
+    "woman applying face cream mirror",
+    "skincare routine mirror",
+    "woman moisturizer face"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Take an almond-sized scoop and smooth on one thin layer. Skip the eye area.",
+   "label": "Step 2",
+   "check": "One thin layer",
+   "query": [
+    "cream on finger",
+    "cream on hand",
+    "woman applying cream cheek"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Press it in with your palms, then wait fifteen minutes before you lie down.",
+   "label": "Step 3",
+   "check": "Wait 15 minutes",
+   "query": [
+    "woman touching face skincare",
+    "hands on face skin care",
+    "woman reading in bed"
+   ],
+   "clips": []
+  },
+  {
+   "say": "The common mistake is a thick layer every night. Two or three nights a week is usually plenty.",
+   "label": "Common mistake",
+   "query": [
+    "bedroom night lamp",
+    "bedside lamp",
+    "alarm clock bedside"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Thin layer, then wait. The shopping link is in my profile.",
+   "query": [
+    "woman waking up stretching bed",
+    "morning bedroom sunlight",
+    "woman smiling bed morning"
+   ],
+   "clips": []
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}

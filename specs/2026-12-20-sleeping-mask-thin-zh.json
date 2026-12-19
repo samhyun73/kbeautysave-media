@@ -1,0 +1,66 @@
+{
+ "slug": "day79-sleeping-mask-thin-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 79,
+ "transition": "smoothup",
+ "hangul": "슬리핑팩",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "슬리핑팩 · 周日护肤",
+   "title": "面膜蹭枕头？",
+   "sub": "多半是涂太厚 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "最后一步",
+   "line": "涂在面霜之后",
+   "sub": "有的可代替面霜，看说明",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "薄薄一层",
+   "line": "一颗杏仁大小",
+   "sub": "向外抹开，避开眼周",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "掌心按压",
+   "line": "每处按5秒",
+   "sub": "先脸颊，再额头",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "等15分钟",
+   "line": "再去睡觉",
+   "sub": "枕头上少沾一点",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "薄薄涂，",
+    "等一等。"
+   ],
+   "sub": "早上用温水洗掉",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}
