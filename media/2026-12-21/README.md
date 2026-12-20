@@ -5,3 +5,4 @@
 - Clips: cvH0yI0f2fKq, cvGg5RlLSxNp, cva8sQG8EAoW (Coverr), pb121293, pb117113, pb140928, pb219228 (Pixabay)
 - Attribution: 🎥 Stock footage: Coverr (in every caption) · ai_generated false
 - Spec: specs/voice/2026-12-21-cuticle-oil-voice.json
+- Buffer: IG 6b2868b8f2c012c1b78d6265 · FB 6b2868b90a2e7b2b42a6bce5 · YT 6b2868b9e5e3a1422b364e04 (asset 6b2868aa543423896f2162f6)
