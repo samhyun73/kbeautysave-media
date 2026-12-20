@@ -1,0 +1,29 @@
+  search 'manicure hands': 60 Pixabay, 2 Coverr
+  search 'nail polish hands': 60 Pixabay, 7 Coverr
+  search 'woman hands close up': 60 Pixabay, 30 Coverr
+scene 1: 8 on-topic clips (2 Coverr)
+  search 'cosmetic oil dropper': 60 Pixabay, 1 Coverr
+  search 'serum dropper': 8 Pixabay, 1 Coverr
+  search 'oil bottle': 60 Pixabay, 1 Coverr
+scene 2: 8 on-topic clips (1 Coverr)
+  search 'washing hands': 60 Pixabay, 16 Coverr
+  search 'drying hands towel': 60 Pixabay, 0 Coverr
+  search 'hands sink': 60 Pixabay, 24 Coverr
+scene 3: 8 on-topic clips (2 Coverr)
+  search 'oil dropper hand': 60 Pixabay, 1 Coverr
+  search 'manicure oil': 60 Pixabay, 0 Coverr
+  search 'nail care hands': 60 Pixabay, 2 Coverr
+scene 4: 8 on-topic clips (2 Coverr)
+  search 'applying hand cream': 60 Pixabay, 1 Coverr
+  search 'hand cream': 60 Pixabay, 30 Coverr
+  search 'massaging hands': 60 Pixabay, 6 Coverr
+scene 5: 8 on-topic clips (0 Coverr)
+  search 'manicure': 20 Pixabay, 5 Coverr
+  search 'nail polish': 60 Pixabay, 12 Coverr
+  search 'hands close up': 60 Pixabay, 30 Coverr
+scene 6: 8 on-topic clips (4 Coverr)
+  search 'woman hands nails': 60 Pixabay, 12 Coverr
+  search 'manicure finished': 47 Pixabay, 0 Coverr
+  search 'cozy sweater hands': 60 Pixabay, 1 Coverr
+scene 7: 8 on-topic clips (2 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
