@@ -1,0 +1,65 @@
+{
+ "slug": "day80-cuticle-oil-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 80,
+ "hangul": "큐티클",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "큐티클 · 韩式美甲",
+   "title": "倒刺翘皮？",
+   "sub": "问题在时机 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "晚上涂",
+   "line": "洗完手擦干后",
+   "sub": "这时更好吸收",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "一滴就够",
+   "line": "滴在甲根处",
+   "sub": "皮肤和指甲交界",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "揉10秒",
+   "line": "左右来回揉开",
+   "sub": "用另一只手拇指",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "护手霜",
+   "line": "最后涂一层",
+   "sub": "特别干就戴棉手套",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "每天",
+    "一滴。"
+   ],
+   "sub": "冬天早晚各一次",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

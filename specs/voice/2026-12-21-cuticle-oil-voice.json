@@ -1,0 +1,83 @@
+{
+ "type": "voice_short",
+ "slug": "v22-cuticle-oil",
+ "lang": "en",
+ "hangul": "큐티클",
+ "headline": "Cuticles still peeling?",
+ "mood": "bright",
+ "seed": 80,
+ "voice_id": "tc_692799c46508f6b9468c54c7",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Daily drops beat big dabs.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Using cuticle oil, but your cuticles still peel?",
+   "query": [
+    "manicure hands",
+    "nail polish hands",
+    "woman hands close up"
+   ]
+  },
+  {
+   "say": "It's usually not the oil. It's when you use it, and how much.",
+   "query": [
+    "cosmetic oil dropper",
+    "serum dropper",
+    "oil bottle"
+   ]
+  },
+  {
+   "say": "Put it on at night, after washing, once your hands are fully dry.",
+   "label": "Step 1",
+   "check": "At night, hands dry",
+   "query": [
+    "washing hands",
+    "drying hands towel",
+    "hands sink"
+   ]
+  },
+  {
+   "say": "One drop at the base of each nail, right where the skin meets the nail.",
+   "label": "Step 2",
+   "check": "One drop per nail",
+   "query": [
+    "oil dropper hand",
+    "manicure oil",
+    "nail care hands"
+   ]
+  },
+  {
+   "say": "Rub it in for ten seconds, side to side, then put hand cream on top.",
+   "label": "Step 3",
+   "check": "Rub 10 s, then cream",
+   "query": [
+    "applying hand cream",
+    "hand cream",
+    "massaging hands"
+   ]
+  },
+  {
+   "say": "The common mistake is a big dab once a week. A drop every day, twice in winter, works better.",
+   "label": "Common mistake",
+   "query": [
+    "manicure",
+    "nail polish",
+    "hands close up"
+   ]
+  },
+  {
+   "say": "Daily drops beat big dabs. The shopping link is in my profile.",
+   "query": [
+    "woman hands nails",
+    "manicure finished",
+    "cozy sweater hands"
+   ]
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}

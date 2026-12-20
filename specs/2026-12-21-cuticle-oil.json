@@ -1,0 +1,111 @@
+{
+ "slug": "day80-cuticle-oil",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 80,
+ "hangul": "큐티클",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "큐티클 · Korean nails",
+   "title": "Cuticles peeling again?",
+   "sub": "It's the timing ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "At night",
+   "line": "after washing, hands dry",
+   "sub": "Skin takes it in better.",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "One drop",
+   "line": "at the base of each nail",
+   "sub": "Where skin meets nail.",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Rub it in",
+   "line": "10 seconds per nail",
+   "sub": "Side to side with a thumb.",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Seal it",
+   "line": "hand cream on top",
+   "sub": "Cotton gloves if very dry.",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Daily drops,",
+    "not big dabs."
+   ],
+   "sub": "Twice a day in winter.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nail care",
+  "title": "Cuticle Oil Basics",
+  "sub": "Two steps, every night",
+  "steps": [
+   {
+    "title": "One drop per nail",
+    "body": "At the base, hands dry."
+   },
+   {
+    "title": "Rub 10 seconds",
+    "body": "Then hand cream on top."
+   }
+  ],
+  "avoid": [
+   "Cutting dry skin",
+   "Oil right before polish"
+  ],
+  "note": "Find cuticle oil at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Nail Care Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "Cuticle oil",
+     "body": "One drop per nail at night."
+    },
+    {
+     "title": "Hand cream",
+     "body": "Goes on over the oil."
+    },
+    {
+     "title": "A soft nail file",
+     "body": "File in one direction."
+    },
+    {
+     "title": "Polish remover",
+     "body": "Wipe nails bare before painting."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

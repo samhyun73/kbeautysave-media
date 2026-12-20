@@ -1,0 +1,54 @@
+{
+ "slug": "day80x3-file-your-nails",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2082,
+ "hangul": "손톱 다듬기",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Nail filing",
+   "title": "Sawing your nails?",
+   "sub": "File like a salon ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Dry nails",
+   "line": "file before you wash",
+   "sub": "Wet nails bend and peel.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "One way",
+   "line": "side to center",
+   "sub": "Lift, then repeat.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Tilt it",
+   "line": "file a bit underneath",
+   "sub": "Keeps the edge smooth.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Short strokes,",
+    "one way."
+   ],
+   "sub": "Soft square suits short nails.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ]
+}

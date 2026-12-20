@@ -1,0 +1,88 @@
+{
+ "slug": "day80-cuticle-oil-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 80,
+ "hangul": "큐티클",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "큐티클 · 韓国ネイル",
+   "title": "ささくれ？",
+   "sub": "オイルはタイミング ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "夜に塗る",
+   "line": "手を洗って乾かしたら",
+   "sub": "なじみやすい",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "1滴でOK",
+   "line": "爪の根元に",
+   "sub": "皮膚と爪の境目",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "10秒もむ",
+   "line": "親指で左右に",
+   "sub": "1本ずつ",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "クリーム",
+   "line": "上からふたをする",
+   "sub": "乾燥がひどい日は手袋も",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "毎日",
+    "1滴。"
+   ],
+   "sub": "冬は朝晩2回",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "キューティクル",
+  "sub": "夜の2ステップ",
+  "steps": [
+   {
+    "title": "1本に1滴",
+    "body": "根元に、手は乾かして"
+   },
+   {
+    "title": "10秒もむ",
+    "body": "最後にハンドクリーム"
+   }
+  ],
+  "avoid": [
+   "乾いた皮を切る",
+   "塗る直前のオイル"
+  ],
+  "note": "ネイルケアは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

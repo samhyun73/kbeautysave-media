@@ -1,0 +1,54 @@
+{
+ "slug": "day80x2-oil-before-polish",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1081,
+ "hangul": "네일 준비",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Cuticle oil mistake",
+   "title": "Cuticle oil, then polish?",
+   "sub": "That's why it chips ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Night before",
+   "line": "oil, then sleep",
+   "sub": "Let it sink in overnight.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Wipe first",
+   "line": "remover on every nail",
+   "sub": "Even if they look clean.",
+   "tone": "warm",
+   "dur": 2.8
+  },
+  {
+   "type": "step",
+   "title": "Oil after",
+   "line": "once polish is dry",
+   "sub": "About an hour later.",
+   "tone": "cool",
+   "dur": 2.8
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Wipe, paint,",
+    "then oil."
+   ],
+   "sub": "Polish won't grip an oily nail.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ]
+}
