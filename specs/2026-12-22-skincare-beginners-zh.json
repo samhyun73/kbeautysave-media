@@ -1,0 +1,61 @@
+{
+ "slug": "day81-skincare-beginners-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 81,
+ "hangul": "기초",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "기초 · 韩式护肤",
+   "title": "一次十步？",
+   "sub": "先从四步开始 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "温和洁面",
+   "line": "温水洗就好",
+   "sub": "不要紧绷感",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "化妆水",
+   "line": "用手掌轻拍",
+   "sub": "薄薄一层",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "一瓶精华",
+   "line": "3到4滴按压",
+   "sub": "只选一个需求",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "面霜",
+   "line": "锁住水分",
+   "sub": "早上再加防晒",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "先薄后厚，",
+    "一次一样。"
+   ],
+   "sub": "每两周加一样新品",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

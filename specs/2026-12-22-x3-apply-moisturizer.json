@@ -1,0 +1,54 @@
+{
+ "slug": "day81-x3-apply-moisturizer",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2083,
+ "hangul": "보습",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "보습 · Korean skincare",
+   "title": "Rubbing in your cream?",
+   "sub": "Try the press ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Pea-sized",
+   "line": "warm it on fingertips",
+   "sub": "A bit more on dry spots.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Five dots",
+   "line": "then spread outward",
+   "sub": "Forehead, cheeks, nose, chin.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press it in",
+   "line": "flat palms, 5 seconds",
+   "sub": "Down the neck too.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Warm, dot,",
+    "press."
+   ],
+   "sub": "No hard rubbing.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

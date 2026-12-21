@@ -1,0 +1,111 @@
+{
+ "slug": "day81-skincare-beginners",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 81,
+ "hangul": "기초",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "기초 · Korean skincare",
+   "title": "Ten steps on day one?",
+   "sub": "Start with four ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Cleanse",
+   "line": "gentle, lukewarm water",
+   "sub": "No squeaky feeling.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Toner",
+   "line": "pat it in with palms",
+   "sub": "One thin layer.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "One serum",
+   "line": "3 to 4 drops, pressed",
+   "sub": "Pick one main concern.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Moisturizer",
+   "line": "seals it all in",
+   "sub": "Mornings: SPF on top.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Thin to thick,",
+    "one by one."
+   ],
+   "sub": "New product every 2 weeks.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ],
+ "pin": {
+  "kicker": "Korean skincare",
+  "title": "Keep It Simple",
+  "sub": "A beginner routine, night and morning",
+  "steps": [
+   {
+    "title": "After washing",
+    "body": "Toner, serum, cream."
+   },
+   {
+    "title": "Morning",
+    "body": "Rinse, cream, sunscreen."
+   }
+  ],
+  "avoid": [
+   "Ten new products at once",
+   "Cream before serum"
+  ],
+  "note": "Find gentle basics at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Beginner Skin Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "Gentle cleanser",
+     "body": "Low foam, no tight feeling."
+    },
+    {
+     "title": "Hydrating toner",
+     "body": "Patted in with your palms."
+    },
+    {
+     "title": "Moisturizer",
+     "body": "Gel for oily, cream for dry."
+    },
+    {
+     "title": "Daily sunscreen",
+     "body": "The last morning step."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

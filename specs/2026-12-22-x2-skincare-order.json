@@ -1,0 +1,54 @@
+{
+ "slug": "day81-x2-skincare-order",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1082,
+ "hangul": "순서",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "순서 · Korean skincare",
+   "title": "Cream before serum?",
+   "sub": "Order matters ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Thinnest first",
+   "line": "toner, then serum",
+   "sub": "Watery goes on first.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press, then wait",
+   "line": "a few seconds each",
+   "sub": "Less pilling later.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Thickest last",
+   "line": "cream seals it in",
+   "sub": "Oil after, if you use one.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Thin first,",
+    "thick last."
+   ],
+   "sub": "Sunscreen on top by day.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}
