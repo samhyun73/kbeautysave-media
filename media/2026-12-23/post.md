@@ -1,6 +1,6 @@
 # 2026-12-23 (수) · 반묶음(하프업) 안 흘러내리게 하는 법: 관자놀이~관자놀이 작은 섹션, 텍스처 스프레이, 투명 고무줄, 실핀 X자
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v23** (Krista, 27.7초) 19:00 KST 자동 게시 (Buffer) — (예약 후 기입)
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v23** (Krista, 27.7초) 19:00 KST 자동 게시 (Buffer) — IG 6b2b0c44a7f3c17585a011af · FB 6b2b0c450e2d6912ecb7b710 · YT 6b2b0c45c966e5f43cefffd9
 - 파일: [short.mp4](short.mp4) (보이스 쇼츠) · [reel.mp4](reel.mp4) (영어 슬라이드 릴, 16.6초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [reel_ja.mp4](reel_ja.mp4) · [pin.png](pin.png) · [pin2.png](pin2.png) · [pin_ja.png](pin_ja.png) · [cover.png](cover.png)
 - 보이스 쇼츠 캡션: [voice/](voice/) · 수동 게시 캡션 원문: [copy/](copy/)
 
