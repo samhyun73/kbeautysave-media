@@ -1,0 +1,15 @@
+{
+ "slug": "day82-x3-texture-spray",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2084,
+ "hangul": "볼륨",
+ "frames": [
+  {"type": "hook", "kicker": "볼륨 · Korean hair", "title": "Texture spray, stiff hair?", "sub": "Spray it like this ↓", "dur": 2.5},
+  {"type": "step", "title": "Dry hair only", "line": "after styling", "sub": "Not on wet hair.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Lift a section", "line": "spray the roots", "sub": "A hand's length away.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Scrunch", "line": "fingers, no brush", "sub": "Brushing flattens it.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Short bursts,", "then scrunch."], "sub": "Build it slowly.", "dur": 2.4},
+  {"type": "cta", "title": "Save this one.", "dur": 2.8}
+ ]
+}

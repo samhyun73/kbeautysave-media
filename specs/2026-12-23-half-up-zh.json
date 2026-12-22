@@ -1,0 +1,65 @@
+{
+ "slug": "day82-half-up-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 82,
+ "hangul": "반묶음",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "반묶음 · 韩式发型",
+   "title": "半扎发总掉？",
+   "sub": "问题在发量 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "少取一点",
+   "line": "从太阳穴到太阳穴",
+   "sub": "不是从耳朵开始",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "增加抓力",
+   "line": "发根喷纹理喷雾",
+   "sub": "隔天的头发也行",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "透明皮筋",
+   "line": "小号，绕紧",
+   "sub": "绕两到三圈",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "X形发夹",
+   "line": "皮筋下交叉两根",
+   "sub": "交叉才卡得住",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "少取发量，",
+    "发夹交叉。"
+   ],
+   "sub": "不用换更大的夹子",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "day82-half-up-ja",
+ "lang": "ja",
+ "mood": "bright",
+ "seed": 82,
+ "hangul": "반묶음",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "반묶음 · 韓国ヘア",
+   "title": "ハーフアップ崩れる？",
+   "sub": "原因は毛束の量 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "少なめに",
+   "line": "こめかみからこめかみ",
+   "sub": "耳からは取らない",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "根元に吹く",
+   "line": "テクスチャースプレーを",
+   "sub": "前日の髪でもOK",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "透明ゴム",
+   "line": "小さめを2〜3周",
+   "sub": "きつめに結ぶ",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "ピンはX字",
+   "line": "ゴムの下に2本",
+   "sub": "交差させて固定",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "少なめに、",
+    "X字ピン。"
+   ],
+   "sub": "大きいクリップより確実",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ヘア",
+  "title": "ハーフアップのコツ",
+  "sub": "パーティーの日の2ステップ",
+  "steps": [
+   {
+    "title": "毛束は少なめ",
+    "body": "こめかみからこめかみ"
+   },
+   {
+    "title": "ピンはX字",
+    "body": "透明ゴムの下に2本"
+   }
+  ],
+  "avoid": [
+   "毛束を多く取る",
+   "洗いたてのツルツル髪"
+  ],
+  "note": "テクスチャースプレーは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

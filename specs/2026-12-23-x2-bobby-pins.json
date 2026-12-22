@@ -1,0 +1,15 @@
+{
+ "slug": "day82-x2-bobby-pins",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1083,
+ "hangul": "실핀",
+ "frames": [
+  {"type": "hook", "kicker": "실핀 · Korean hair", "title": "Bobby pins sliding out?", "sub": "Flip them over ↓", "dur": 2.5},
+  {"type": "step", "title": "Wavy side down", "line": "ridges face your scalp", "sub": "They grip the hair.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Spray the pin", "line": "a quick mist first", "sub": "A little grit helps.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Cross two", "line": "make an X", "sub": "One pin alone slides.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Ridges down,", "pins crossed."], "sub": "Hold for the whole night.", "dur": 2.4},
+  {"type": "cta", "title": "Save this one.", "dur": 2.8}
+ ]
+}

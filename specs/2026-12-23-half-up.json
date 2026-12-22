@@ -1,0 +1,111 @@
+{
+ "slug": "day82-half-up",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 82,
+ "hangul": "반묶음",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "반묶음 · Korean hair",
+   "title": "Half up keeps slipping?",
+   "sub": "It's the section size ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Small section",
+   "line": "temple to temple, not ears",
+   "sub": "Less weight to hold up.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Add grip",
+   "line": "texture spray at the base",
+   "sub": "Day-old hair works too.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Clear elastic",
+   "line": "small and tight",
+   "sub": "Wrap it twice or three times.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Pins in an X",
+   "line": "two bobby pins under it",
+   "sub": "Cross them so they lock.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Small section,",
+    "crossed pins."
+   ],
+   "sub": "Not a bigger clip.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ],
+ "pin": {
+  "kicker": "Korean hairstyle",
+  "title": "Half Up That Holds",
+  "sub": "Two steps for party nights",
+  "steps": [
+   {
+    "title": "Temple to temple",
+    "body": "A smaller top section."
+   },
+   {
+    "title": "Two pins in an X",
+    "body": "Under a clear elastic."
+   }
+  ],
+  "avoid": [
+   "A big heavy section",
+   "Freshly washed, slippery hair"
+  ],
+  "note": "Find texture spray at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Party Hair Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "Texture spray",
+     "body": "A light mist at the roots."
+    },
+    {
+     "title": "Hair wax stick",
+     "body": "Smooths flyaways at the part."
+    },
+    {
+     "title": "Hair oil",
+     "body": "A few drops on the ends."
+    },
+    {
+     "title": "Heat protectant",
+     "body": "Before curling the lengths."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}
