@@ -1,20 +1,20 @@
 Stock footage (Pixabay: no attribution required; Coverr: attribution required):
 cvlyVH4Yedxw  Coverr  
 cvZWnMNYrzlj  Coverr  
-pb131617  nataliemukundu (Pixabay)  https://pixabay.com/videos/id-131617/
-pb51906  chuduyen215 (Pixabay)  https://pixabay.com/videos/id-51906/
 pb131628  nataliemukundu (Pixabay)  https://pixabay.com/videos/id-131628/
+pb51906  chuduyen215 (Pixabay)  https://pixabay.com/videos/id-51906/
 pb79386  Engin_Akyurt (Pixabay)  https://pixabay.com/videos/id-79386/
-pb156423  Marsel_beijing (Pixabay)  https://pixabay.com/videos/id-156423/
+pb45284  Engin_Akyurt (Pixabay)  https://pixabay.com/videos/id-45284/
+pb80817  RuslanSikunov (Pixabay)  https://pixabay.com/videos/id-80817/
 pb240659  u_bz9cn6vat4 (Pixabay)  https://pixabay.com/videos/id-240659/
 
 Shot log:
    0.0s  scene 1  cvlyVH4Yedxw  Trying on earrings , girl, woman, try on, trying on, earrings, accessory, cute, beautiful, clear skin, skincare, modern, hoola hoop, hoola hoop earrings, silver, gold, eyelashes, long, elongate, effect, people, artsy, background
    3.3s  scene 2  cvZWnMNYrzlj  Brushing hair, girl, woman, brush, brushing, hair brush, hair flip, hairstyle, styling, style, long hair, beautiful, accessory, hoola hoop, hoola hoop earrings, clear skin, skincare, pampering, long, eyelashes, people, background
-   6.6s  scene 3  pb131617  woman, makeup, makeup brush, applying makeup, beauty, cosmetic, face, powder, beauty routine, portrait, studio, white background, gray tank top, hair bun, hairstyle, self care, grooming, cheek, eye makeup, makeup tutorial, face makeup
+   6.6s  scene 3  pb131628  woman, hair, braiding, hairstyle, natural hair, curly hair, hair care, grooming, beauty, hand, braid, hair sectioning, twist, protective hairstyle, sitting, indoors, gray top, white backdrop, self care, tutorial
   10.2s  scene 4  pb51906  hair, hairdresser, woman, salon, wet hair, hair care, spray bottle, hair spray, conditioner, hairstyling, beauty, close-up, application, hair treatment, cosmetology, professional, long hair, brunette, personal care, cosmetic product
-  13.3s  scene 5  pb131628  woman, hair, braiding, hairstyle, natural hair, curly hair, hair care, grooming, beauty, hand, braid, hair sectioning, twist, protective hairstyle, sitting, indoors, gray top, white backdrop, self care, tutorial
-  15.6s  scene 5  pb79386  woman, portrait, close-up, brunette, short-hair, face, eye, hair, hair-strand, touch, gaze, pensive, melancholy, bare-shoulder, natural-beauty, skin, fashion, studio, dark-green, soft-light, hand-movement
-  17.9s  scene 6  pb156423  woman, mountain, snow, landscape, nature, outdoors, travel, scenery, hair, hair-flip, sunglasses, red-shirt, green-hill, blue-sky, valley, countryside, spring, turning, panorama, snow-capped
+  13.3s  scene 5  pb79386  woman, portrait, close-up, brunette, short-hair, face, eye, hair, hair-strand, touch, gaze, pensive, melancholy, bare-shoulder, natural-beauty, skin, fashion, studio, dark-green, soft-light, hand-movement
+  15.6s  scene 5  pb45284  portrait, woman, model, face, beauty, expression, gesture, hair, curly hair, wet hair, hand, touching hair, eyes, white background, studio, swimsuit top, striped pattern, head and shoulders, natural light
+  17.9s  scene 6  pb80817  hair, wind, girl, person, young, portrait
   22.3s  scene 7  pb240659  woman, wheat, wheat field, walking, smiling, white dress, brunette, short hair, nature, outdoors, freedom, relaxation, rural, agriculture, crop, breeze, summer, golden hour, back view, sunlight
   24.8s  scene 7  pb240659  woman, wheat, wheat field, walking, smiling, white dress, brunette, short hair, nature, outdoors, freedom, relaxation, rural, agriculture, crop, breeze, summer, golden hour, back view, sunlight
