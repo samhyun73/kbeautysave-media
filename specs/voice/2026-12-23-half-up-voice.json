@@ -1,0 +1,52 @@
+{
+ "type": "voice_short",
+ "slug": "v23-half-up",
+ "lang": "en",
+ "hangul": "반묶음",
+ "headline": "Half up hair sliding down?",
+ "mood": "calm",
+ "seed": 82,
+ "voice_id": "tc_6aa23da1f9559d89ed550d7e",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Smaller section, crossed pins.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Your half up hairstyle slides down before lunch?",
+   "query": ["woman tying hair", "hair tie long hair", "woman fixing hair mirror"]
+  },
+  {
+   "say": "It's usually not your hair. It's how big the section is.",
+   "query": ["woman brushing long hair", "hair brush long hair", "combing hair"]
+  },
+  {
+   "say": "Take the top part from temple to temple, not from your ears.",
+   "label": "Step 1",
+   "check": "Temple to temple",
+   "query": ["sectioning hair", "hairstyle tutorial", "woman parting hair"]
+  },
+  {
+   "say": "Spray a little texture spray at the base so it grips.",
+   "label": "Step 2",
+   "check": "Texture spray at base",
+   "query": ["hair spray woman", "spraying hair", "hairspray bottle"]
+  },
+  {
+   "say": "Tie it with a small clear elastic, then slide two bobby pins in an X under it.",
+   "label": "Step 3",
+   "check": "Elastic + 2 pins in X",
+   "query": ["bobby pins hair", "hair elastic tying", "hair clip pins"]
+  },
+  {
+   "say": "The common mistake is a big, heavy section on freshly washed, slippery hair.",
+   "label": "Common mistake",
+   "query": ["woman long hair back view", "silky long hair", "hair flip"]
+  },
+  {
+   "say": "Smaller section, crossed pins. The shopping link is in my profile.",
+   "query": ["half up hairstyle", "woman hairstyle back", "woman smiling hair"]
+  }
+ ],
+ "cta": {"line": "Shop the K-beauty picks", "main": "Link in my profile"}
+}
