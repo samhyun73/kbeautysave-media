@@ -1,0 +1,15 @@
+{
+ "slug": "day83-x3-eyeshadow-liner",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2085,
+ "hangul": "섀도",
+ "frames": [
+  {"type": "hook", "kicker": "섀도 · Korean makeup", "title": "Out of eyeliner?", "sub": "Eyeshadow works ↓", "dur": 2.5},
+  {"type": "step", "title": "Angled brush", "line": "dip, tap off extra", "sub": "Dark brown is softest.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Press it on", "line": "taps along the lashes", "sub": "Outer half first.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Damp it", "line": "mist the brush once", "sub": "Dry for a smoky look.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Tap,", "don't drag."], "sub": "A soft line in seconds.", "dur": 2.6},
+  {"type": "cta", "title": "Save this one.", "dur": 2.8}
+ ]
+}

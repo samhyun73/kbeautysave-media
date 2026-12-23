@@ -1,0 +1,16 @@
+{
+ "slug": "day83-x2-eyes-closed-wing",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1084,
+ "transition": "smoothup",
+ "hangul": "눈꼬리",
+ "frames": [
+  {"type": "hook", "kicker": "눈꼬리 · Korean makeup", "title": "Drawing your wing eyes closed?", "sub": "That's the kink ↓", "dur": 2.5},
+  {"type": "step", "title": "Mirror up", "line": "at eye level", "sub": "Chin level, look ahead.", "tone": "cool", "dur": 2.7},
+  {"type": "step", "title": "Tip first", "line": "a dot, eyes open", "sub": "Then connect inward.", "tone": "warm", "dur": 2.7},
+  {"type": "step", "title": "Check both", "line": "open, then closed", "sub": "Open is what people see.", "tone": "cool", "dur": 2.7},
+  {"type": "statement", "lines": ["Open eyes,", "clean wing."], "sub": "Fix edges with a swab.", "dur": 2.6},
+  {"type": "cta", "title": "Save this one.", "dur": 2.8}
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "day83-hooded-eyeliner",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 83,
+ "hangul": "아이라인",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "아이라인 · Korean makeup",
+   "title": "Wing vanishes on hooded eyes?",
+   "sub": "Draw it eyes open ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Eyes open",
+   "line": "look straight ahead",
+   "sub": "Not closed, not down.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Dot the tip",
+   "line": "follow the lower lashes",
+   "sub": "Aim at the brow tail.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Wing up high",
+   "line": "shows with eyes open",
+   "sub": "A kink when closed is fine.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Connect thin",
+   "line": "tip back to the lashes",
+   "sub": "Short strokes, outer half.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Eyes open,",
+    "thin line."
+   ],
+   "sub": "Clean edges with a swab.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ],
+ "pin": {
+  "kicker": "Korean eyeliner",
+  "title": "Hooded Eye Wing",
+  "sub": "A party wing that shows with eyes open",
+  "steps": [
+   {
+    "title": "Eyes open",
+    "body": "Dot the tip first."
+   },
+   {
+    "title": "Connect",
+    "body": "Thin strokes inward."
+   }
+  ],
+  "avoid": [
+   "Drawing with eyes closed",
+   "A thick inner line"
+  ],
+  "note": "Find liners at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Party Eye Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "Liquid liner",
+     "body": "A thin felt tip is easiest."
+    },
+    {
+     "title": "Brown pencil",
+     "body": "Softer for daytime."
+    },
+    {
+     "title": "Eye primer",
+     "body": "Helps the wing stay put."
+    },
+    {
+     "title": "Micellar water",
+     "body": "On a swab for clean edges."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

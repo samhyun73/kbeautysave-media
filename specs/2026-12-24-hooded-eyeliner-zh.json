@@ -1,0 +1,16 @@
+{
+ "slug": "day83-hooded-eyeliner-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 83,
+ "hangul": "아이라인",
+ "frames": [
+  {"type": "hook", "kicker": "아이라인 · 韩式眼妆", "title": "眼线消失？", "sub": "肿眼泡睁眼画 ↓", "dur": 2.6},
+  {"type": "step", "title": "睁眼画", "line": "眼睛看正前方", "sub": "不要闭眼或低头", "dur": 2.6},
+  {"type": "step", "title": "先点尾点", "line": "顺着下睫毛延长", "sub": "朝眉尾方向", "dur": 2.6},
+  {"type": "step", "title": "画在褶上", "line": "睁眼也看得见", "sub": "闭眼有折角正常", "dur": 2.6},
+  {"type": "step", "title": "细线连回", "line": "从尾点连到睫毛", "sub": "短短几笔就好", "dur": 2.6},
+  {"type": "statement", "lines": ["睁眼画，", "尾上翘。"], "sub": "棉签修干净边缘", "dur": 2.6},
+  {"type": "cta", "title": "收藏备用", "code_label": "额外95折 优惠码", "where_html": "在 <b>Olive Young Global</b><br>结账时输入", "tags": "#广告", "dur": 2.8}
+ ]
+}
