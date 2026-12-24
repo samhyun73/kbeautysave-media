@@ -1,0 +1,86 @@
+{
+ "slug": "day84-polish-last-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 84,
+ "hangul": "매니큐어",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "매니큐어 · 韩式美甲",
+   "title": "掉色太快？",
+   "sub": "问题在涂之前 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "先擦干净",
+   "line": "卸甲水擦每片指甲",
+   "sub": "不留油、不涂护手霜",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "薄涂",
+   "line": "底油＋两层颜色",
+   "sub": "每层等2分钟",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "包边",
+   "line": "刷子扫过甲尖",
+   "sub": "每一层都要",
+   "dur": 2.6
+  },
+  {
+   "type": "swatch",
+   "title": "跨年色",
+   "swatches": [
+    {
+     "name": "香槟金",
+     "color": "#D8B56A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "酒红",
+     "color": "#8E1426",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "奶油粉",
+     "color": "#F1D6D3",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "午夜蓝",
+     "color": "#1F2A4A",
+     "sheer": false,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "闪粉更显耐看",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "指甲干净，",
+    "甲尖包好。"
+   ],
+   "sub": "2–3天补一层亮油",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "收藏备用",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 2.8
+  }
+ ]
+}

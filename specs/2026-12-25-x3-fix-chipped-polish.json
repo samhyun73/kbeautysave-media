@@ -1,0 +1,54 @@
+{
+ "slug": "day84-x3-fix-chipped-polish",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2086,
+ "hangul": "네일 보수",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "네일 보수 · Korean nails",
+   "title": "Chipped right before a party?",
+   "sub": "Fix it in minutes ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Smooth it",
+   "line": "remover on a small brush",
+   "sub": "Just the flaky rim.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Fill thin",
+   "line": "a dab of polish in the chip",
+   "sub": "Let it dry 2 min.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Top coat",
+   "line": "over the whole nail",
+   "sub": "Cap the tip again.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Fill thin,",
+    "seal it all."
+   ],
+   "sub": "Shimmer hides patches best.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ]
+}

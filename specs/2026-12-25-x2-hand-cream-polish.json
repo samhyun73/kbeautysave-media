@@ -1,0 +1,55 @@
+{
+ "slug": "day84-x2-hand-cream-polish",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1085,
+ "transition": "smoothup",
+ "hangul": "핸드크림",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "핸드크림 · Korean nails",
+   "title": "Hand cream, then polish?",
+   "sub": "That's the chip ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Wash, dry",
+   "line": "hands, before you paint",
+   "sub": "Soap lifts the oil.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Wipe nails",
+   "line": "remover, edges too",
+   "sub": "Let it dry 1 min.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Cream later",
+   "line": "once top coat is dry",
+   "sub": "Cuticle oil too.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Paint first,",
+    "cream after."
+   ],
+   "sub": "Oil under polish lifts it.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "day84-polish-last-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 84,
+ "hangul": "매니큐어",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "매니큐어 · 韓国風ネイル",
+   "title": "欠ける？",
+   "sub": "原因は塗る前 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "油分オフ",
+   "line": "リムーバーで拭く",
+   "sub": "ハンドクリームは後で",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "薄く塗る",
+   "line": "ベース＋カラー2回",
+   "sub": "1回ごとに2分",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "先端を包む",
+   "line": "爪の先にもひと塗り",
+   "sub": "毎回のコートで",
+   "dur": 2.6
+  },
+  {
+   "type": "swatch",
+   "title": "年末ネイル",
+   "swatches": [
+    {
+     "name": "ゴールド",
+     "color": "#D8B56A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "レッド",
+     "color": "#8E1426",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "ミルク",
+     "color": "#F1D6D3",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "ネイビー",
+     "color": "#1F2A4A",
+     "sheer": false,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "ラメは欠けが目立たない",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "清潔な爪、",
+    "先端まで。"
+   ],
+   "sub": "トップは2〜3日ごと",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "欠けないネイル",
+  "sub": "長持ちのコツ",
+  "swatches": [
+   {
+    "name": "ゴールド",
+    "color": "#D8B56A",
+    "sheer": false,
+    "finish": "shimmer"
+   },
+   {
+    "name": "レッド",
+    "color": "#8E1426",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "ミルク",
+    "color": "#F1D6D3",
+    "sheer": true,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "油分オフ",
+    "body": "リムーバーで1本ずつ"
+   },
+   {
+    "title": "先端を包む",
+    "body": "毎回、爪の先にも"
+   }
+  ],
+  "avoid": [
+   "塗る直前のハンドクリーム",
+   "厚塗り"
+  ],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

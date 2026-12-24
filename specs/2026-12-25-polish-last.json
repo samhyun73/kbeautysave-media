@@ -1,0 +1,155 @@
+{
+ "slug": "day84-polish-last",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 84,
+ "hangul": "매니큐어",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "매니큐어 · Korean nails",
+   "title": "Polish chips in two days?",
+   "sub": "Usually it's the prep ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Wipe it clean",
+   "line": "remover on every nail",
+   "sub": "No oil, no cream.",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Thin coats",
+   "line": "base, then two colors",
+   "sub": "Wait 2 min between.",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Cap the tip",
+   "line": "brush along the edge",
+   "sub": "On every coat.",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "swatch",
+   "title": "New Year's Eve shades",
+   "swatches": [
+    {
+     "name": "Champagne",
+     "color": "#D8B56A",
+     "sheer": false,
+     "finish": "shimmer"
+    },
+    {
+     "name": "Deep red",
+     "color": "#8E1426",
+     "sheer": false,
+     "finish": "gloss"
+    },
+    {
+     "name": "Milky pink",
+     "color": "#F1D6D3",
+     "sheer": true,
+     "finish": "gloss"
+    },
+    {
+     "name": "Midnight",
+     "color": "#1F2A4A",
+     "sheer": false,
+     "finish": "shimmer"
+    }
+   ],
+   "sub": "Shimmer hides tiny chips.",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Clean it,",
+    "cap it."
+   ],
+   "sub": "Top coat every 2–3 days.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.7
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Chip-Free Polish",
+  "sub": "Make nail polish last longer",
+  "swatches": [
+   {
+    "name": "Champagne",
+    "color": "#D8B56A",
+    "sheer": false,
+    "finish": "shimmer"
+   },
+   {
+    "name": "Deep red",
+    "color": "#8E1426",
+    "sheer": false,
+    "finish": "gloss"
+   },
+   {
+    "name": "Milky pink",
+    "color": "#F1D6D3",
+    "sheer": true,
+    "finish": "gloss"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Wipe clean",
+    "body": "Remover on every nail."
+   },
+   {
+    "title": "Cap the tip",
+    "body": "Brush along the edge."
+   }
+  ],
+  "avoid": [
+   "Hand cream before painting",
+   "Thick, gloopy coats"
+  ],
+  "note": "Find nail polish and nail care at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "NYE Nail Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "Base coat",
+     "body": "Helps color grip the nail."
+    },
+    {
+     "title": "Shimmer polish",
+     "body": "Gold or champagne for NYE."
+    },
+    {
+     "title": "Quick-dry top coat",
+     "body": "Seals the tip, adds shine."
+    },
+    {
+     "title": "Polish remover",
+     "body": "For the oil-free wipe first."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}
