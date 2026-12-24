@@ -5,4 +5,4 @@
 - Clips: cvH0yI0f2fKq (Coverr), pb43630, pb121303, pb121288, pb121292, pb121293, pb117113, pb140928 (Pixabay)
 - Attribution: 🎥 Stock footage: Coverr (in every caption) · ai_generated false
 - Spec: specs/voice/2026-12-25-polish-last-voice.json
-- Buffer: (filled after scheduling)
+- Buffer: IG 6b2daf7220526577bb1fc2bd · FB 6b2daf732b0a87107498c3c0 · YT 6b2daf73b153ef714df2358b (asset 6b2daf61dc762bca54f0b0aa)
