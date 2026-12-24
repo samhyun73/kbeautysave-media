@@ -1,0 +1,55 @@
+{
+ "type": "voice_short",
+ "slug": "v24-polish-last",
+ "lang": "en",
+ "hangul": "매니큐어",
+ "headline": "Polish chipping in 2 days?",
+ "mood": "bright",
+ "seed": 84,
+ "voice_id": "tc_6a7446c19f2d7dfed990a900",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Clean nail, capped tip.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Two days in, and your nail polish is already chipping?",
+   "query": ["painting nails close up", "nail polish manicure", "woman painting fingernails"]
+  },
+  {
+   "say": "It's usually not the polish. It's what's left on the nail.",
+   "query": ["nail polish bottle", "hands nails close up", "manicure hands"]
+  },
+  {
+   "say": "Wipe each nail with polish remover first, so no oil is left.",
+   "label": "Step 1",
+   "check": "Wipe off the oil",
+   "query": ["cotton pad nails", "nail polish remover", "cleaning fingernails"]
+  },
+  {
+   "say": "Paint one thin base coat, then two thin coats of color.",
+   "label": "Step 2",
+   "check": "Base + 2 thin coats",
+   "query": ["applying nail polish", "nail polish brush", "painting nails"]
+  },
+  {
+   "say": "Run the brush along the tip to cap the edge. Add top coat again every two or three days.",
+   "label": "Step 3",
+   "check": "Cap the tip + top coat",
+   "query": ["clear nail polish", "top coat nails", "nail polish application close up"]
+  },
+  {
+   "say": "The common mistake is hand cream right before you paint.",
+   "label": "Common mistake",
+   "query": ["hand cream", "applying lotion hands", "moisturizing hands"]
+  },
+  {
+   "say": "Clean nail, capped tip. The shopping link is in my profile.",
+   "query": ["manicure finished nails", "woman hands nails", "red nail polish hands"]
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}
