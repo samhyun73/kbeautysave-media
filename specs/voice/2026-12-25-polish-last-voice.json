@@ -14,38 +14,90 @@
  "scenes": [
   {
    "say": "Two days in, and your nail polish is already chipping?",
-   "query": ["painting nails close up", "nail polish manicure", "woman painting fingernails"]
+   "query": [
+    "painting nails close up",
+    "nail polish manicure",
+    "woman painting fingernails"
+   ],
+   "clips": [
+    "cvH0yI0f2fKq",
+    "cvK6wiEpfjka"
+   ]
   },
   {
    "say": "It's usually not the polish. It's what's left on the nail.",
-   "query": ["nail polish bottle", "hands nails close up", "manicure hands"]
+   "query": [
+    "nail polish bottle",
+    "hands nails close up",
+    "manicure hands"
+   ],
+   "clips": [
+    "pb43630",
+    "pb219228"
+   ]
   },
   {
    "say": "Wipe each nail with polish remover first, so no oil is left.",
    "label": "Step 1",
    "check": "Wipe off the oil",
-   "query": ["cotton pad nails", "nail polish remover", "cleaning fingernails"]
+   "query": [
+    "cotton pad nails",
+    "nail polish remover",
+    "cleaning fingernails"
+   ],
+   "clips": [
+    "pb121303"
+   ]
   },
   {
    "say": "Paint one thin base coat, then two thin coats of color.",
    "label": "Step 2",
    "check": "Base + 2 thin coats",
-   "query": ["applying nail polish", "nail polish brush", "painting nails"]
+   "query": [
+    "applying nail polish",
+    "nail polish brush",
+    "painting nails"
+   ],
+   "clips": [
+    "pb121288"
+   ]
   },
   {
    "say": "Run the brush along the tip to cap the edge. Add top coat again every two or three days.",
    "label": "Step 3",
    "check": "Cap the tip + top coat",
-   "query": ["clear nail polish", "top coat nails", "nail polish application close up"]
+   "query": [
+    "clear nail polish",
+    "top coat nails",
+    "nail polish application close up"
+   ],
+   "clips": [
+    "pb121292",
+    "pb121293"
+   ]
   },
   {
    "say": "The common mistake is hand cream right before you paint.",
    "label": "Common mistake",
-   "query": ["hand cream", "applying lotion hands", "moisturizing hands"]
+   "query": [
+    "hand cream",
+    "applying lotion hands",
+    "moisturizing hands"
+   ],
+   "clips": [
+    "pb117113"
+   ]
   },
   {
    "say": "Clean nail, capped tip. The shopping link is in my profile.",
-   "query": ["manicure finished nails", "woman hands nails", "red nail polish hands"]
+   "query": [
+    "manicure finished nails",
+    "woman hands nails",
+    "red nail polish hands"
+   ],
+   "clips": [
+    "pb140928"
+   ]
   }
  ],
  "cta": {
