@@ -1,0 +1,54 @@
+{
+ "slug": "day85x3-morning-face-wash",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2087,
+ "hangul": "아침세안",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "아침세안 · Morning routine",
+   "title": "Cleanser every morning?",
+   "sub": "It depends on your skin ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Dry skin",
+   "line": "just lukewarm water",
+   "sub": "Last night's cream is still on.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Oily skin",
+   "line": "a little gentle cleanser",
+   "sub": "Mostly on the T-zone.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Every night",
+   "line": "a full, gentle cleanse",
+   "sub": "Sunscreen and makeup come off.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Light morning,",
+    "full night."
+   ],
+   "sub": "Then moisturizer and sunscreen.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

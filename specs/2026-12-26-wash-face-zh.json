@@ -1,0 +1,65 @@
+{
+ "slug": "day85-wash-face-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 85,
+ "hangul": "세안",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "세안 · 误区与真相",
+   "title": "热水洗脸？",
+   "sub": "误区！毛孔不会开合 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "温水洗脸",
+   "line": "温温的，别烫",
+   "sub": "先在手腕试水温",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "按摩60秒",
+   "line": "轻轻打小圈",
+   "sub": "洁面豌豆大就够",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "冲洗干净",
+   "line": "不再滑滑的",
+   "sub": "发际线和下巴别漏",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "轻按擦干",
+   "line": "一分钟内涂面霜",
+   "sub": "干净毛巾，不要搓",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "温水洗，",
+    "轻轻按。"
+   ],
+   "sub": "热水会让皮肤发紧",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "收藏备用",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

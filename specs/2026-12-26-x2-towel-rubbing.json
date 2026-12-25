@@ -1,0 +1,55 @@
+{
+ "slug": "day85x2-towel-rubbing",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1086,
+ "transition": "smoothleft",
+ "hangul": "수건",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Face washing mistake",
+   "title": "Rubbing your face dry?",
+   "sub": "Pat it instead ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Own towel",
+   "line": "just for your face",
+   "sub": "Swap it every few days.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Just pat",
+   "line": "press it on, lift it off",
+   "sub": "Leave skin a little damp.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Cream next",
+   "line": "within about a minute",
+   "sub": "Damp skin spreads it easily.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Pat it,",
+    "then cream."
+   ],
+   "sub": "A minute is all it takes.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

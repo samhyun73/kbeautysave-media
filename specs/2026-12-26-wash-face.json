@@ -1,0 +1,111 @@
+{
+ "slug": "day85-wash-face",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 85,
+ "hangul": "세안",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "세안 · Myth vs fact",
+   "title": "Hot water opens your pores?",
+   "sub": "Myth. Pores aren't doors ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Lukewarm",
+   "line": "warm, never hot",
+   "sub": "Test the water on your wrist.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "60 seconds",
+   "line": "small circles, light hands",
+   "sub": "A pea-sized cleanser is enough.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Rinse well",
+   "line": "no slippery film left",
+   "sub": "Hairline and jaw are easy to miss.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Pat dry",
+   "line": "cream within a minute",
+   "sub": "Clean towel, no rubbing.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Lukewarm,",
+    "then pat."
+   ],
+   "sub": "Hot water can leave skin tight.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean skincare basics",
+  "title": "The Lukewarm Face Wash",
+  "sub": "The Korean way, in winter",
+  "steps": [
+   {
+    "title": "Go lukewarm",
+    "body": "Warm on your wrist, not hot."
+   },
+   {
+    "title": "Pat, don't rub",
+    "body": "Moisturizer within a minute."
+   }
+  ],
+  "avoid": [
+   "Hot shower water on your face",
+   "Rubbing with a towel"
+  ],
+  "note": "Find gentle cleansers at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Winter Skincare Kit",
+   "dates": "7 – 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "A gentle cleanser",
+     "body": "Low foam, no squeaky feel."
+    },
+    {
+     "title": "A hydrating toner",
+     "body": "Pat it in by hand."
+    },
+    {
+     "title": "A moisturizer",
+     "body": "Within a minute of washing."
+    },
+    {
+     "title": "A daily sunscreen",
+     "body": "Last step every morning."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}
