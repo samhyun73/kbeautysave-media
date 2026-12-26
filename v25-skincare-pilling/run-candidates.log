@@ -1,0 +1,29 @@
+  search 'woman applying face cream mirror': 60 Pixabay, 0 Coverr
+  search 'skincare routine face': 60 Pixabay, 0 Coverr
+  search 'applying moisturizer face': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (0 Coverr)
+  search 'skincare products bottles': 60 Pixabay, 1 Coverr
+  search 'serum dropper': 8 Pixabay, 1 Coverr
+  search 'cosmetic cream texture': 60 Pixabay, 1 Coverr
+scene 2: 8 on-topic clips (3 Coverr)
+  search 'cream on fingertip': 60 Pixabay, 0 Coverr
+  search 'face cream jar': 60 Pixabay, 0 Coverr
+  search 'moisturizer hand': 60 Pixabay, 1 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'serum dropper face': 60 Pixabay, 0 Coverr
+  search 'toner cotton pad face': 60 Pixabay, 0 Coverr
+  search 'skincare serum': 32 Pixabay, 2 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'patting face skincare': 60 Pixabay, 6 Coverr
+  search 'hands on face skincare': 60 Pixabay, 4 Coverr
+  search 'woman touching face mirror': 60 Pixabay, 0 Coverr
+scene 5: 8 on-topic clips (7 Coverr)
+  search 'rubbing face cream': 60 Pixabay, 1 Coverr
+  search 'applying lotion face': 60 Pixabay, 30 Coverr
+  search 'woman skincare bathroom': 60 Pixabay, 3 Coverr
+scene 6: 8 on-topic clips (6 Coverr)
+  search 'woman smiling mirror skincare': 60 Pixabay, 1 Coverr
+  search 'glowing skin face': 60 Pixabay, 0 Coverr
+  search 'skincare flatlay': 60 Pixabay, 0 Coverr
+scene 7: 8 on-topic clips (1 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
