@@ -1,0 +1,83 @@
+{
+ "type": "voice_short",
+ "slug": "v25-skincare-pilling",
+ "lang": "en",
+ "hangul": "밀림",
+ "headline": "Skincare rolling into balls?",
+ "mood": "calm",
+ "seed": 86,
+ "voice_id": "tc_69f2e455ea79fd197aa0476f",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Less, press, wait.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Your skincare keeps rolling into little balls on your face?",
+   "query": [
+    "woman applying face cream mirror",
+    "skincare routine face",
+    "applying moisturizer face"
+   ]
+  },
+  {
+   "say": "It's usually not the products. It's how fast you layer them.",
+   "query": [
+    "skincare products bottles",
+    "serum dropper",
+    "cosmetic cream texture"
+   ]
+  },
+  {
+   "say": "Use less. A pea-sized amount of each is enough.",
+   "label": "Step 1",
+   "check": "Pea-sized amount",
+   "query": [
+    "cream on fingertip",
+    "face cream jar",
+    "moisturizer hand"
+   ]
+  },
+  {
+   "say": "Go thinnest to thickest. Toner, serum, then cream. Sunscreen last.",
+   "label": "Step 2",
+   "check": "Thin to thick",
+   "query": [
+    "serum dropper face",
+    "toner cotton pad face",
+    "skincare serum"
+   ]
+  },
+  {
+   "say": "Press it in with flat palms, and wait about a minute before the next layer.",
+   "label": "Step 3",
+   "check": "Press + wait a minute",
+   "query": [
+    "patting face skincare",
+    "hands on face skincare",
+    "woman touching face mirror"
+   ]
+  },
+  {
+   "say": "The common mistake is rubbing one layer on right after another.",
+   "label": "Common mistake",
+   "query": [
+    "rubbing face cream",
+    "applying lotion face",
+    "woman skincare bathroom"
+   ]
+  },
+  {
+   "say": "Less, press, wait. The shopping link is in my profile.",
+   "query": [
+    "woman smiling mirror skincare",
+    "glowing skin face",
+    "skincare flatlay"
+   ]
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}
