@@ -5,3 +5,4 @@
 - Clips: pb210574, cvGg5RlLSxNp (Coverr), pb117113, pb210846, pb103255, pb42963, pb178472 (Pixabay)
 - Attribution: 🎥 Stock footage: Coverr (in every caption) · ai_generated false
 - Spec: specs/voice/2026-12-27-skincare-pilling-voice.json
+- Buffer: IG 6b30516ceecc05c0d3b95def · FB 6b30516d3b7750b7ea373c1a · YT 6b30516d37f76de5f0ae1781 (asset 6b3051596744d51de7476c7d)

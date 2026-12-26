@@ -1,6 +1,6 @@
 # 2026-12-27 (일) · 스킨케어 밀림(때처럼 뭉침) 막는 법: 적게, 누르고, 기다리기 (스킨케어 · 선데이 리셋)
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v25** (Seohyeon) 19:00 KST 자동 게시 (Buffer) — BUFFER_IDS
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v25** (Seohyeon, 25.1초) 19:00 KST 자동 게시 (Buffer) — IG 6b30516ceecc05c0d3b95def · FB 6b30516d3b7750b7ea373c1a · YT 6b30516d37f76de5f0ae1781
 - 주말 수동 키트: X ×3 · Pinterest ×3 · 웨이보
 - 파일: [short.mp4](short.mp4) (보이스 쇼츠) · [reel.mp4](reel.mp4) (영어 슬라이드 릴, 16.1초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [pin.png](pin.png) · [pin2.png](pin2.png) · [cover.png](cover.png)
 - 보이스 쇼츠 캡션: [voice/](voice/) · 수동 게시 캡션 원문: [copy/](copy/)
