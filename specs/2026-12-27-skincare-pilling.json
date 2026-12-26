@@ -1,0 +1,111 @@
+{
+ "slug": "day86-skincare-pilling",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 86,
+ "hangul": "밀림",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "밀림 · Sunday reset",
+   "title": "Skincare rolling into balls?",
+   "sub": "Usually it's the rubbing ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Use less",
+   "line": "a pea-sized amount",
+   "sub": "Extra product has nowhere to go.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Thin to thick",
+   "line": "toner, serum, cream",
+   "sub": "Sunscreen goes on last.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press it in",
+   "line": "flat palms, no rubbing",
+   "sub": "Hold for a few seconds.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Wait a minute",
+   "line": "before the next layer",
+   "sub": "Let each one settle first.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Less, press,",
+    "wait."
+   ],
+   "sub": "Fast rubbing makes it roll.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "Korean skincare basics",
+  "title": "Stop Skincare Pilling",
+  "sub": "Less, press, wait",
+  "steps": [
+   {
+    "title": "Use less",
+    "body": "A pea-sized amount each."
+   },
+   {
+    "title": "Press, then wait",
+    "body": "About a minute per layer."
+   }
+  ],
+  "avoid": [
+   "Rubbing layers on back to back",
+   "Thick cream before serum"
+  ],
+  "note": "Find light serums and creams at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "Smooth Layers Kit",
+   "dates": "Last day 27 Dec",
+   "dates_label": "Awards Week",
+   "sub": "Canada · UK · Australia · Philippines on Olive Young Global",
+   "items": [
+    {
+     "title": "A watery toner",
+     "body": "Pat it in by hand."
+    },
+    {
+     "title": "A light serum",
+     "body": "Three or four drops."
+    },
+    {
+     "title": "A gel cream",
+     "body": "Pea-sized, pressed in."
+    },
+    {
+     "title": "A daily sunscreen",
+     "body": "Last, after a minute."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

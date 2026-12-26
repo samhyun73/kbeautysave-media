@@ -1,0 +1,54 @@
+{
+ "slug": "day86x3-ampoule",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2088,
+ "hangul": "앰플",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Korean skincare basics",
+   "title": "Ampoule or serum first?",
+   "sub": "Here's the order ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "After toner",
+   "line": "on slightly damp skin",
+   "sub": "Ampoule takes the serum spot.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "2 to 3 drops",
+   "line": "warmed in your palms",
+   "sub": "It's more concentrated.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Press it in",
+   "line": "cheeks, then forehead",
+   "sub": "Cream on top to seal.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Fewer drops,",
+    "pressed in."
+   ],
+   "sub": "One ampoule at a time.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "day86-skincare-pilling-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 86,
+ "hangul": "밀림",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "밀림 · 周日护肤",
+   "title": "护肤搓泥？",
+   "sub": "多半是揉太快了 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "少用一点",
+   "line": "每样豌豆大小",
+   "sub": "多出来的会搓成泥。",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "先薄后厚",
+   "line": "水、精华、面霜",
+   "sub": "防晒放最后。",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "按压吸收",
+   "line": "用掌心，不要揉",
+   "sub": "停留几秒。",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "等一分钟",
+   "line": "再上下一层",
+   "sub": "让每层先服帖。",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "少用，",
+    "按压，等。"
+   ],
+   "sub": "揉得太快就会搓泥。",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "收藏备用",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

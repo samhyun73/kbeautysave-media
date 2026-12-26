@@ -1,0 +1,55 @@
+{
+ "slug": "day86x2-layer-wait",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1087,
+ "transition": "smoothup",
+ "hangul": "기다림",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Layering mistake",
+   "title": "Five layers in ten seconds?",
+   "sub": "Give each one a minute ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Pat in toner",
+   "line": "then count to 30",
+   "sub": "Skin should feel just damp.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Serum next",
+   "line": "press, wait a minute",
+   "sub": "Tacky is fine, wet is not.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Cream + SPF",
+   "line": "2 minutes before base",
+   "sub": "Do your hair while you wait.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Slow layers,",
+    "smooth skin."
+   ],
+   "sub": "Rushing is what makes it roll.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}
