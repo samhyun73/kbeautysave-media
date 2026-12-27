@@ -1,0 +1,108 @@
+{
+ "slug": "day87-gel-removal",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 87,
+ "hangul": "젤네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "젤네일 · Korean nails",
+   "title": "Peeling off your gel nails?",
+   "sub": "Soak, don't pick ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Buff the shine",
+   "line": "light file on the top",
+   "sub": "Stop once it looks matte.",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Soak and wrap",
+   "line": "acetone cotton + foil",
+   "sub": "Wait 10 to 15 minutes.",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Push gently",
+   "line": "wooden stick, base to tip",
+   "sub": "Stuck? Wrap 5 more min.",
+   "tone": "cool",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Oil after",
+   "line": "cuticle oil + hand cream",
+   "sub": "Acetone is drying.",
+   "tone": "warm",
+   "dur": 2.5
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Soak it,",
+    "don't peel it."
+   ],
+   "sub": "Peeling can lift nail layers.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.7
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Gel Off at Home",
+  "sub": "Remove gel nail polish at home",
+  "steps": [
+   {
+    "title": "Buff the shine",
+    "body": "A light file on top."
+   },
+   {
+    "title": "Soak and wrap",
+    "body": "Acetone + foil, 10 min."
+   }
+  ],
+  "avoid": [
+   "Peeling or picking it off",
+   "Scraping hard with metal"
+  ],
+  "note": "Find nail care and remover at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "After gel removal",
+   "title": "Bare Nail Reset",
+   "sub": "Easy nail care after gel",
+   "items": [
+    {
+     "title": "Cuticle oil",
+     "body": "One drop, rub 10 s."
+    },
+    {
+     "title": "Hand cream",
+     "body": "Right after washing."
+    },
+    {
+     "title": "Smooth file",
+     "body": "One direction only."
+    },
+    {
+     "title": "Sheer milky polish",
+     "body": "A soft bare look."
+    }
+   ]
+  }
+ ]
+}

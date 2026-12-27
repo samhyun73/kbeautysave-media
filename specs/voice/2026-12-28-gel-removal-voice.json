@@ -1,0 +1,83 @@
+{
+ "type": "voice_short",
+ "slug": "v26-gel-removal",
+ "lang": "en",
+ "hangul": "젤네일",
+ "headline": "Peeling off your gel nails?",
+ "mood": "bright",
+ "seed": 87,
+ "voice_id": "tc_692799c46508f6b9468c54c7",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Soak it, don't peel it.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Gel nails lifting, and you're about to peel them off?",
+   "query": [
+    "gel nails close up",
+    "manicure hands",
+    "woman looking at nails"
+   ]
+  },
+  {
+   "say": "It's not hard to take off. It just needs a soak.",
+   "query": [
+    "nail polish hands",
+    "manicure close up",
+    "hands nails table"
+   ]
+  },
+  {
+   "say": "Lightly file the shiny top coat until it looks matte.",
+   "label": "Step 1",
+   "check": "File off the shine",
+   "query": [
+    "nail file",
+    "filing nails",
+    "nail buffer"
+   ]
+  },
+  {
+   "say": "Acetone on a cotton pad, wrapped in foil. Wait ten to fifteen minutes.",
+   "label": "Step 2",
+   "check": "Acetone + foil, 10–15 min",
+   "query": [
+    "nail foil wrap",
+    "acetone nail polish remover",
+    "cotton pad nails"
+   ]
+  },
+  {
+   "say": "Push the gel off gently with a wooden stick. Stuck? Wrap it five more minutes.",
+   "label": "Step 3",
+   "check": "Push gently, rewrap if stuck",
+   "query": [
+    "cuticle pusher",
+    "manicure stick",
+    "nail care close up"
+   ]
+  },
+  {
+   "say": "The common mistake is peeling it. That can lift thin layers of your nail.",
+   "label": "Common mistake",
+   "query": [
+    "hands close up",
+    "fingers nails",
+    "woman hands"
+   ]
+  },
+  {
+   "say": "Soak it, don't peel it. Then cuticle oil. The shopping link is in my profile.",
+   "query": [
+    "cuticle oil",
+    "hand cream hands",
+    "bare nails hands"
+   ]
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}

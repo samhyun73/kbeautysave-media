@@ -1,0 +1,61 @@
+{
+ "slug": "day87-gel-removal-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 87,
+ "hangul": "젤네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "젤네일 · 韩式美甲",
+   "title": "直接撕掉？",
+   "sub": "先泡软再推 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "磨掉亮面",
+   "line": "轻轻锉表层",
+   "sub": "变哑光就停",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "泡＋包锡纸",
+   "line": "卸甲水棉片包好",
+   "sub": "等10–15分钟",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "轻轻推掉",
+   "line": "木棒从根部往前",
+   "sub": "推不动再包5分钟",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "最后护理",
+   "line": "甲缘油＋护手霜",
+   "sub": "卸甲水很干",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "泡软，",
+    "别硬撕。"
+   ],
+   "sub": "硬撕会带走指甲表层",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

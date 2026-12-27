@@ -1,0 +1,84 @@
+{
+ "slug": "day87-gel-removal-ja",
+ "lang": "ja",
+ "mood": "bright",
+ "seed": 87,
+ "hangul": "젤네일",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "젤네일 · 韓国風ネイル",
+   "title": "はがす？",
+   "sub": "ジェルは浸してオフ ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "表面を削る",
+   "line": "トップを軽く",
+   "sub": "ツヤが消えたらOK",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "包んで待つ",
+   "line": "アセトン綿＋ホイル",
+   "sub": "10〜15分",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "そっと押す",
+   "line": "ウッドスティックで",
+   "sub": "残ったら5分追加",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "仕上げ保湿",
+   "line": "オイル＋クリーム",
+   "sub": "アセトンは乾燥しがち",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "浸して",
+    "オフ。"
+   ],
+   "sub": "無理にはがさないで",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国風ネイル",
+  "title": "ジェルオフ",
+  "sub": "おうちで優しく",
+  "steps": [
+   {
+    "title": "表面を削る",
+    "body": "ツヤが消えるまで"
+   },
+   {
+    "title": "包んで待つ",
+    "body": "アセトン＋ホイル10分"
+   }
+  ],
+  "avoid": [
+   "無理にはがす",
+   "金属で強くこする"
+  ],
+  "note": "ネイルケアは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}
