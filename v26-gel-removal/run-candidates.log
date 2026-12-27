@@ -1,0 +1,29 @@
+  search 'gel nails close up': 60 Pixabay, 0 Coverr
+  search 'manicure hands': 60 Pixabay, 2 Coverr
+  search 'woman looking at nails': 60 Pixabay, 1 Coverr
+scene 1: 8 on-topic clips (1 Coverr)
+  search 'nail polish hands': 60 Pixabay, 7 Coverr
+  search 'manicure close up': 60 Pixabay, 2 Coverr
+  search 'hands nails table': 60 Pixabay, 1 Coverr
+scene 2: 8 on-topic clips (3 Coverr)
+  search 'nail file': 60 Pixabay, 1 Coverr
+  search 'filing nails': 60 Pixabay, 2 Coverr
+  search 'nail buffer': 58 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (0 Coverr)
+  search 'nail foil wrap': 60 Pixabay, 0 Coverr
+  search 'acetone nail polish remover': 60 Pixabay, 0 Coverr
+  search 'cotton pad nails': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'cuticle pusher': 3 Pixabay, 0 Coverr
+  search 'manicure stick': 60 Pixabay, 0 Coverr
+  search 'nail care close up': 60 Pixabay, 2 Coverr
+scene 5: 8 on-topic clips (1 Coverr)
+  search 'hands close up': 60 Pixabay, 30 Coverr
+  search 'fingers nails': 59 Pixabay, 4 Coverr
+  search 'woman hands': 60 Pixabay, 30 Coverr
+scene 6: 8 on-topic clips (5 Coverr)
+  search 'cuticle oil': 60 Pixabay, 0 Coverr
+  search 'hand cream hands': 60 Pixabay, 14 Coverr
+  search 'bare nails hands': 60 Pixabay, 2 Coverr
+scene 7: 7 on-topic clips (1 Coverr)
+candidates: 55 clips in 7 scenes -> out/vs/candidates.jpg
