@@ -1,0 +1,54 @@
+{
+ "slug": "day87x2-buff-top-coat",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1088,
+ "hangul": "탑코트",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Gel removal mistake",
+   "title": "Gel won't budge in acetone?",
+   "sub": "The top coat blocks it ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Buff the top",
+   "line": "until it looks matte",
+   "sub": "Shine keeps acetone out.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Cover it all",
+   "line": "cotton over the nail",
+   "sub": "Foil tight, 10 to 15 min.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Still stuck?",
+   "line": "wrap 5 more minutes",
+   "sub": "No scraping with metal.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Matte first,",
+    "then soak."
+   ],
+   "sub": "The gel lifts off on its own.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}
