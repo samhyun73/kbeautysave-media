@@ -1,0 +1,61 @@
+{
+ "slug": "day88-exfoliate-face-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 88,
+ "hangul": "각질",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "각질 · 韩式护肤",
+   "title": "狂搓角质？",
+   "sub": "温和一点 ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "选啫喱",
+   "line": "去角质啫喱，不选颗粒",
+   "sub": "或柔软的棉片",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "脸要干",
+   "line": "洗完擦干再用",
+   "sub": "先看产品说明",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "轻轻打圈",
+   "line": "指腹轻揉30秒",
+   "sub": "避开眼周",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "洗净保湿",
+   "line": "温水冲干净",
+   "sub": "再用水和面霜",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "少即是多，",
+    "一周两次。"
+   ],
+   "sub": "搓出的屑多是啫喱",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

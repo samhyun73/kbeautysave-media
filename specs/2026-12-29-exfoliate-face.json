@@ -1,0 +1,108 @@
+{
+ "slug": "day88-exfoliate-face",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 88,
+ "hangul": "각질",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "각질 · Korean skincare",
+   "title": "Scrubbing flakes daily?",
+   "sub": "Go gentler ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Pick a gel",
+   "line": "peeling gel, not grit",
+   "sub": "Or a soft toner pad.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Dry face",
+   "line": "after cleansing, pat dry",
+   "sub": "Check your label first.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Roll lightly",
+   "line": "fingertips, 30 seconds",
+   "sub": "Skip the eye area.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Rinse, cream",
+   "line": "lukewarm water",
+   "sub": "Toner and moisturizer after.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Once or twice",
+    "a week."
+   ],
+   "sub": "The crumbs are mostly gel.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ],
+ "pin": {
+  "kicker": "Korean skincare",
+  "title": "Gentle Exfoliation",
+  "sub": "How to exfoliate your face, the Korean way",
+  "steps": [
+   {
+    "title": "Peeling gel",
+    "body": "On a dry, clean face."
+   },
+   {
+    "title": "Roll lightly",
+    "body": "30 seconds, then rinse."
+   }
+  ],
+  "avoid": [
+   "Scrubbing every day",
+   "Exfoliating irritated skin"
+  ],
+  "note": "Find peeling gels at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "Peeling gel basics",
+   "title": "Peeling Gel 101",
+   "sub": "Four easy steps, once a week",
+   "items": [
+    {
+     "title": "Clean, dry face",
+     "body": "Pat it fully dry."
+    },
+    {
+     "title": "Coin-sized amount",
+     "body": "Spread on one area."
+    },
+    {
+     "title": "Roll 30 seconds",
+     "body": "Light fingertips."
+    },
+    {
+     "title": "Rinse and moisturize",
+     "body": "Toner, then cream."
+    }
+   ]
+  }
+ ]
+}

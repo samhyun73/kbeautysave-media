@@ -1,0 +1,54 @@
+{
+ "slug": "day88x2-exfoliate-how-often",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1089,
+ "hangul": "횟수",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Exfoliation mistake",
+   "title": "Exfoliating every night?",
+   "sub": "Give it a break ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Twice, max",
+   "line": "a week, at night",
+   "sub": "Sensitive skin: once.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Just one",
+   "line": "gel OR acid, not both",
+   "sub": "Same on retinol nights.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Red flags",
+   "line": "tight, stinging, shiny",
+   "sub": "Pause for a week.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Less often,",
+    "more gently."
+   ],
+   "sub": "Moisturizer every night.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

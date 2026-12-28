@@ -1,0 +1,62 @@
+{
+ "slug": "day88x3-lip-scrub",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2090,
+ "hangul": "입술",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "입술 · Korean lip care",
+   "title": "Lip scrub every morning?",
+   "sub": "Weekly is plenty ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Soften first",
+   "line": "warm damp cloth, 1 min",
+   "sub": "Or right after a shower.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Tiny amount",
+   "line": "circles, 20 seconds",
+   "sub": "Gentle, no pressure.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Wipe it off",
+   "line": "lukewarm damp cloth",
+   "sub": "Don't pick at flakes.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Balm on top",
+   "line": "a thick layer",
+   "sub": "Then tint, if you like.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Soften,",
+    "then scrub."
+   ],
+   "sub": "Once a week is enough.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.8
+  }
+ ]
+}
