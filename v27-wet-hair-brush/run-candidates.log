@@ -1,0 +1,34 @@
+  search 'woman brushing wet hair': 59 Pixabay, 0 Coverr
+  search 'combing wet hair': 59 Pixabay, 0 Coverr
+  search 'hair brush after shower': 60 Pixabay, 0 Coverr
+scene 1: 8 on-topic clips (0 Coverr)
+  search 'woman brushing long hair': 60 Pixabay, 5 Coverr
+  search 'hairbrush long hair': 60 Pixabay, 4 Coverr
+  search 'woman touching hair mirror': 60 Pixabay, 0 Coverr
+scene 2: 8 on-topic clips (3 Coverr)
+  search 'towel drying hair': 60 Pixabay, 2 Coverr
+  search 'woman hair towel': 60 Pixabay, 5 Coverr
+  search 'squeeze wet hair': 59 Pixabay, 0 Coverr
+scene 3: 8 on-topic clips (1 Coverr)
+  search 'hair oil ends': 60 Pixabay, 0 Coverr
+  search 'applying hair oil': 60 Pixabay, 0 Coverr
+  search 'hair serum hands': 60 Pixabay, 0 Coverr
+scene 4: 8 on-topic clips (0 Coverr)
+  search 'wide tooth comb hair': 60 Pixabay, 0 Coverr
+  search 'combing hair ends': 60 Pixabay, 0 Coverr
+  search 'comb long hair': 60 Pixabay, 6 Coverr
+scene 5: 8 on-topic clips (1 Coverr)
+  search 'brushing hair roots': 60 Pixabay, 0 Coverr
+  search 'hairbrush tangled hair': 60 Pixabay, 0 Coverr
+  search 'woman brushing hair': 60 Pixabay, 14 Coverr
+scene 6: 8 on-topic clips (2 Coverr)
+  search 'smooth long hair': 60 Pixabay, 0 Coverr
+  search 'woman hair flip': 60 Pixabay, 9 Coverr
+  search 'shiny hair close up': 60 Pixabay, 4 Coverr
+scene 7: 8 on-topic clips (4 Coverr)
+thumb failed pb138711 HTTP Error 429: Too Many Requests
+thumb failed pb190021 HTTP Error 429: Too Many Requests
+thumb failed pb146130 HTTP Error 429: Too Many Requests
+thumb failed pb73803 HTTP Error 429: Too Many Requests
+thumb failed pb51905 HTTP Error 429: Too Many Requests
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
