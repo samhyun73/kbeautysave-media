@@ -1,0 +1,90 @@
+{
+ "type": "voice_short",
+ "slug": "v27-wet-hair-brush",
+ "lang": "en",
+ "hangul": "젖은 머리",
+ "headline": "Hair snapping when you brush it wet?",
+ "mood": "calm",
+ "seed": 89,
+ "voice_id": "tc_6aa23da1f9559d89ed550d7e",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Ends first, roots last.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Hair snapping every time you brush it after a shower?",
+   "query": [
+    "woman brushing wet hair",
+    "combing wet hair",
+    "hair brush after shower"
+   ],
+   "clips": []
+  },
+  {
+   "say": "It's usually where you start brushing, not your hair.",
+   "query": [
+    "woman brushing long hair",
+    "hairbrush long hair",
+    "woman touching hair mirror"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Squeeze the water out, then press with a towel. No rubbing.",
+   "label": "Step 1",
+   "check": "Squeeze + press with a towel",
+   "query": [
+    "towel drying hair",
+    "woman hair towel",
+    "squeeze wet hair"
+   ],
+   "clips": []
+  },
+  {
+   "say": "One or two drops of hair oil on the ends.",
+   "label": "Step 2",
+   "check": "1–2 drops of oil on the ends",
+   "query": [
+    "hair oil ends",
+    "applying hair oil",
+    "hair serum hands"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Use a wide-tooth comb. Start at the ends, then work up a little at a time.",
+   "label": "Step 3",
+   "check": "Wide-tooth comb, ends up",
+   "query": [
+    "wide tooth comb hair",
+    "combing hair ends",
+    "comb long hair"
+   ],
+   "clips": []
+  },
+  {
+   "say": "The common mistake is brushing from the roots straight down on soaking-wet hair.",
+   "label": "Common mistake",
+   "query": [
+    "brushing hair roots",
+    "hairbrush tangled hair",
+    "woman brushing hair"
+   ],
+   "clips": []
+  },
+  {
+   "say": "Ends first, roots last. The shopping link is in my profile.",
+   "query": [
+    "smooth long hair",
+    "woman hair flip",
+    "shiny hair close up"
+   ],
+   "clips": []
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}
