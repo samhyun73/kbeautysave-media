@@ -5,4 +5,4 @@
 - Clips: cvJOVHfRRxzH, cvZWnMNYrzlj, cvD6aXSj6MRc, cvWdw6RibTBZ (Coverr) · pb79386, pb131603, pb79392 (Pixabay)
 - Attribution: 🎥 Stock footage: Coverr (in every caption) · ai_generated false
 - Render 1 → render 2: dark hook clip (cvawZzHfhHhC) and a makeup-table frame (cva18T3AkPLs) / washed-out salon clip (pb51905) swapped for brushing clips
-- Buffer: see post.md
+- Buffer: IG 6b34467d83506ddaddfccd29 · FB 6b34467d131484acae3b298d · YouTube refused ("Automatic publishing to YouTube is not available on the Free plan right now") → manual upload

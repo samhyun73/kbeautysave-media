@@ -1,6 +1,6 @@
 # 2026-12-30 (수) · 젖은 머리 빗는 법: 물기 짜고 수건으로 꾹 누르기, 끝에 오일 1~2방울, 굵은 빗으로 끝부터 조금씩 위로 (뿌리부터 한 번에 빗지 않기)
 
-- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v27** (Krista, ?초) 19:00 KST 자동 게시 (Buffer) — IG ? · FB ? · YT ?
+- 인스타 릴스 · 페이스북 릴스 · 유튜브 쇼츠: **보이스 쇼츠 v27** (Krista, 25.6초) 19:00 KST 자동 게시 (Buffer) — IG 6b34467d83506ddaddfccd29 · FB 6b34467d131484acae3b298d · **YouTube: Buffer가 거부 (무료 플랜에서 YouTube 자동 게시 중단) → short.mp4 직접 업로드 필요**
 - 파일: [short.mp4](short.mp4) (보이스 쇼츠) · [reel.mp4](reel.mp4) (영어 슬라이드 릴, 15.4초) · [reel_x2.mp4](reel_x2.mp4) · [reel_x3.mp4](reel_x3.mp4) · [reel_zh.mp4](reel_zh.mp4) (웨이보) · [reel_ja.mp4](reel_ja.mp4) · [pin.png](pin.png) · [pin2.png](pin2.png) · [pin_ja.png](pin_ja.png) · [cover.png](cover.png)
 - 보이스 쇼츠 캡션: [voice/](voice/) · 수동 게시 캡션 원문: [copy/](copy/)
 
@@ -22,7 +22,7 @@ how to brush wet hair, how to detangle wet hair, how to comb wet hair, wide toot
 ## 유튜브 메모
 - 제목: `How to Brush Wet Hair Without Snapping It (Ends First!) #shorts`
 - 해석: 젖은 머리, 끊기지 않게 빗는 법 (끝부터!)
-- 19:00 게시 후 YouTube Studio → 세부정보 → **유료 프로모션** 체크 (+ 위 태그 붙여넣기)
+- ⚠️ 오늘은 Buffer가 YouTube 자동 게시를 거부 → YouTube Studio에서 short.mp4를 직접 업로드 (제목·설명은 voice/title_youtube.txt, voice/caption_youtube.txt), 업로드할 때 **유료 프로모션** 체크 (+ 위 태그 붙여넣기). 12-29 슬라이드 릴(각질 제거)도 아직 YouTube에 안 올라갔다면 함께 직접 업로드
 
 ## 인스타그램 메모
 - 19:00 릴스가 올라간 뒤: ⋯ → 수정 → 파트너 콘텐츠 → **협찬 광고 레이블 추가** → 브랜드 파트너 `oliveyoung_global`
