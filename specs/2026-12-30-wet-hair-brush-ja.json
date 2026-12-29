@@ -1,0 +1,84 @@
+{
+ "slug": "day89-wet-hair-brush-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 89,
+ "hangul": "젖은 머리",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "젖은 머리 · 韓国ヘア",
+   "title": "濡れ髪で？",
+   "sub": "とかすのは毛先から ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "タオルで押す",
+   "line": "しぼって、押さえる",
+   "sub": "ゴシゴシしない",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "毛先にオイル",
+   "line": "1〜2滴だけ",
+   "sub": "中間から毛先へ",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "粗めのコーム",
+   "line": "目の粗いコーム",
+   "sub": "濡れ髪にやさしく",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "毛先から",
+   "line": "少しずつ上へ",
+   "sub": "絡まりは上を押さえて",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "毛先から、",
+    "根元は後。"
+   ],
+   "sub": "濡れ髪は伸びやすい",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国ヘア",
+  "title": "濡れ髪のとかし方",
+  "sub": "毛先からやさしく",
+  "steps": [
+   {
+    "title": "タオルで押す",
+    "body": "しぼって押さえる"
+   },
+   {
+    "title": "毛先から",
+    "body": "粗いコームで上へ"
+   }
+  ],
+  "avoid": [
+   "根元から一気にとかす",
+   "タオルでこする"
+  ],
+  "note": "ヘアオイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

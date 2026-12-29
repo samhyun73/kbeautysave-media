@@ -1,0 +1,54 @@
+{
+ "slug": "day89x2-roots-first",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1090,
+ "hangul": "빗질",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Wet hair mistake",
+   "title": "Brushing wet hair from the roots?",
+   "sub": "That's the snag ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Hold above",
+   "line": "grip hair over the knot",
+   "sub": "So your scalp doesn't pull.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Short strokes",
+   "line": "ends, then 2 inches up",
+   "sub": "Work up in sections.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Stuck knot?",
+   "line": "a drop of oil, fingers",
+   "sub": "Ease it apart first.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Go short,",
+    "don't tug."
+   ],
+   "sub": "Roots get combed last.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

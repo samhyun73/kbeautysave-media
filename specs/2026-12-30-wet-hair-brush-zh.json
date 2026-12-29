@@ -1,0 +1,61 @@
+{
+ "slug": "day89-wet-hair-brush-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 89,
+ "hangul": "젖은 머리",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "젖은 머리 · 韩式护发",
+   "title": "湿发梳断？",
+   "sub": "先从发尾梳 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "毛巾按压",
+   "line": "先挤水，再轻按",
+   "sub": "不要来回搓",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "发尾抹油",
+   "line": "1到2滴就够",
+   "sub": "只抹中段到发尾",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "宽齿梳",
+   "line": "湿发别用密梳",
+   "sub": "对湿发更温和",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "从发尾梳",
+   "line": "再一段段往上",
+   "sub": "打结处先捏住上方",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "先发尾，",
+    "后发根。"
+   ],
+   "sub": "湿发更容易被拉长",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "day89x3-leave-in",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2091,
+ "hangul": "헤어 에센스",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Leave-in conditioner",
+   "title": "Leave-in making hair greasy?",
+   "sub": "It's the amount ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Damp hair",
+   "line": "towel press first",
+   "sub": "Drips dilute it.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Just a dab",
+   "line": "pea size, between palms",
+   "sub": "Thick hair? A bit more.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Ends to mid",
+   "line": "skip the scalp",
+   "sub": "Then comb it through.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Less product,",
+    "more spread."
+   ],
+   "sub": "No rinsing needed.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "day89-wet-hair-brush",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 89,
+ "hangul": "젖은 머리",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "젖은 머리 · Korean hair",
+   "title": "Wet hair snapping in the brush?",
+   "sub": "Start at the ends ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Towel press",
+   "line": "squeeze, then press",
+   "sub": "No rubbing back and forth.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Oil the ends",
+   "line": "1 to 2 drops",
+   "sub": "Mid-lengths to tips only.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Wide comb",
+   "line": "wide teeth, not a brush",
+   "sub": "Gentler on wet strands.",
+   "tone": "cool",
+   "dur": 2.7
+  },
+  {
+   "type": "step",
+   "title": "Ends first",
+   "line": "then work up bit by bit",
+   "sub": "Hold the hair above a knot.",
+   "tone": "warm",
+   "dur": 2.7
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Ends first,",
+    "roots last."
+   ],
+   "sub": "Wet hair stretches more.",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.7
+  }
+ ],
+ "pin": {
+  "kicker": "Korean hair at home",
+  "title": "Detangle Wet Hair",
+  "sub": "How to brush wet hair gently",
+  "steps": [
+   {
+    "title": "Towel press",
+    "body": "Squeeze, then press."
+   },
+   {
+    "title": "Ends first",
+    "body": "Wide comb, work up."
+   }
+  ],
+  "avoid": [
+   "Brushing roots down first",
+   "Rubbing with a towel"
+  ],
+  "note": "Find hair oil at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "After the shower",
+   "title": "Combing Wet Hair",
+   "sub": "Easy steps for wet hair",
+   "items": [
+    {
+     "title": "Soft towel",
+     "body": "Press, don't twist."
+    },
+    {
+     "title": "Leave-in or oil",
+     "body": "Ends only, 1 to 2 drops."
+    },
+    {
+     "title": "Wide comb",
+     "body": "Ends, then up."
+    },
+    {
+     "title": "Low heat dry",
+     "body": "Roots first, cool end."
+    }
+   ]
+  }
+ ]
+}
