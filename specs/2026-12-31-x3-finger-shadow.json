@@ -1,0 +1,55 @@
+{
+ "slug": "day90x3-finger-shadow",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2092,
+ "transition": "smoothup",
+ "hangul": "손가락 섀도",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Eyeshadow with fingers",
+   "title": "No eyeshadow brush?",
+   "sub": "Use your fingers ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Ring finger",
+   "line": "the lightest pressure",
+   "sub": "Softest touch you have.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Just tap",
+   "line": "pat it on, no rubbing",
+   "sub": "Shimmer stays put.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Clean edge",
+   "line": "cotton swab, flick up",
+   "sub": "Softens a hard line.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Tap,",
+    "don't drag."
+   ],
+   "sub": "Warm fingers melt it in.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ]
+}

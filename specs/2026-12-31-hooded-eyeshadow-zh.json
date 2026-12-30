@@ -1,0 +1,61 @@
+{
+ "slug": "day90-hooded-eyeshadow-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 90,
+ "hangul": "아이섀도",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "아이섀도 · 韩式妆容",
+   "title": "眼影不见？",
+   "sub": "睁着眼画 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "睁眼画",
+   "line": "镜子与眼齐平",
+   "sub": "目视前方",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "往上一点",
+   "line": "画在褶皱上方",
+   "sub": "睁眼也看得到",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "中间亮片",
+   "line": "指腹轻轻按",
+   "sub": "只在眼皮中间",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "下眼尾",
+   "line": "外侧三分之一",
+   "sub": "同一个棕色",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "睁眼画，",
+    "往上画。"
+   ],
+   "sub": "褶皱会藏住其余",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 2.6
+  }
+ ]
+}

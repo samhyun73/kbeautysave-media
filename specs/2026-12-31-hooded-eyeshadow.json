@@ -1,0 +1,108 @@
+{
+ "slug": "day90-hooded-eyeshadow",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 90,
+ "hangul": "아이섀도",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "아이섀도 · Korean makeup",
+   "title": "Eyeshadow gone once eyes open?",
+   "sub": "Do it eyes open ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Eyes open",
+   "line": "mirror at eye level",
+   "sub": "Look straight ahead.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Shade high",
+   "line": "just above the fold",
+   "sub": "Where you can see it.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Shimmer",
+   "line": "fingertip, pressed on",
+   "sub": "Middle of the lid only.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Smudge low",
+   "line": "outer third, lower lash",
+   "sub": "Same soft brown.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Eyes open,",
+    "shade up."
+   ],
+   "sub": "The fold hides the rest.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ],
+ "pin": {
+  "kicker": "Korean makeup at home",
+  "title": "Hooded Eye Shadow",
+  "sub": "Eyeshadow for hooded eyes, easy",
+  "steps": [
+   {
+    "title": "Eyes open",
+    "body": "Mirror at eye level."
+   },
+   {
+    "title": "Shade high",
+    "body": "Just above the fold."
+   }
+  ],
+  "avoid": [
+   "Blending with eyes closed",
+   "Glitter on the whole lid"
+  ],
+  "note": "Find eyeshadow palettes at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "list",
+   "kicker": "New Year's Eve eyes",
+   "title": "NYE Shimmer Eyes",
+   "sub": "Party eyes in 4 steps",
+   "items": [
+    {
+     "title": "Matte base",
+     "body": "One soft brown, blended."
+    },
+    {
+     "title": "Shimmer dot",
+     "body": "Center of the lid."
+    },
+    {
+     "title": "Lower lash",
+     "body": "Outer third only."
+    },
+    {
+     "title": "Mascara last",
+     "body": "Curl, then one coat."
+    }
+   ]
+  }
+ ]
+}

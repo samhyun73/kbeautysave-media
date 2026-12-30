@@ -1,0 +1,54 @@
+{
+ "slug": "day90x2-eyes-open",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1091,
+ "hangul": "눈 뜨고",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Hooded eyes",
+   "title": "Shadow with eyes closed?",
+   "sub": "That's the catch ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Eyes open",
+   "line": "look straight ahead",
+   "sub": "Not down, not closed.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Dot the line",
+   "line": "where shadow shows",
+   "sub": "Just above the fold.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Blend up",
+   "line": "small circles, light hand",
+   "sub": "Soft edge, no stripe.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Check it",
+    "eyes open."
+   ],
+   "sub": "That's how people see it.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ]
+}
