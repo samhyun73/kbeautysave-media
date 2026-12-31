@@ -81,28 +81,31 @@
  },
  "pins": [
   {
-   "layout": "list",
-   "kicker": "New Year's Eve eyes",
-   "title": "NYE Shimmer Eyes",
-   "sub": "Party eyes in 4 steps",
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "New Year Eye Kit",
+   "dates": "31 Dec – 7 Jan",
+   "dates_label": "New Year Sale",
+   "sub": "Canada · Australia on Olive Young Global",
    "items": [
     {
-     "title": "Matte base",
-     "body": "One soft brown, blended."
+     "title": "A soft brown palette",
+     "body": "Matte shades to blend."
     },
     {
-     "title": "Shimmer dot",
+     "title": "A shimmer shade",
      "body": "Center of the lid."
     },
     {
-     "title": "Lower lash",
-     "body": "Outer third only."
+     "title": "A brown pencil",
+     "body": "Outer lower lash."
     },
     {
-     "title": "Mascara last",
+     "title": "A curling mascara",
      "body": "Curl, then one coat."
     }
-   ]
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
   }
  ]
 }

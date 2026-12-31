@@ -14,6 +14,10 @@
  "scenes": [
   {
    "say": "Eyeshadow disappearing the second you open your eyes?",
+   "clips": [
+    "pb12004",
+    "cv0nq4v90yNo"
+   ],
    "query": [
     "woman applying eyeshadow",
     "eyeshadow brush eyelid",
@@ -22,6 +26,10 @@
   },
   {
    "say": "It's usually where you put it, not the shadow.",
+   "clips": [
+    "cvwVYeSpEQoZ",
+    "cvXQoTqbEf8P"
+   ],
    "query": [
     "woman makeup mirror",
     "eye makeup mirror",
@@ -32,6 +40,10 @@
    "say": "Do it with your eyes open. Mirror at eye level, look straight ahead.",
    "label": "Step 1",
    "check": "Eyes open, mirror at eye level",
+   "clips": [
+    "cvkiaKuNFBSt",
+    "cvsAibMdAOQE"
+   ],
    "query": [
     "woman looking in mirror makeup",
     "applying makeup mirror",
@@ -42,6 +54,10 @@
    "say": "Put your shade just above the fold, where you can still see it.",
    "label": "Step 2",
    "check": "Shade just above the fold",
+   "clips": [
+    "pb80615",
+    "pb72008"
+   ],
    "query": [
     "eyeshadow brush blending",
     "blending eyeshadow",
@@ -52,6 +68,10 @@
    "say": "Press a little shimmer on the center of the lid with a fingertip.",
    "label": "Step 3",
    "check": "Shimmer in the center, pressed",
+   "clips": [
+    "pb73809",
+    "pb77005"
+   ],
    "query": [
     "glitter eyeshadow",
     "shimmer eye makeup",
@@ -61,6 +81,10 @@
   {
    "say": "The common mistake is blending along your crease with your eyes closed. It folds away.",
    "label": "Common mistake",
+   "clips": [
+    "pb73803",
+    "pb77006"
+   ],
    "query": [
     "eyes closed makeup",
     "eyeshadow closed eyes",
@@ -69,6 +93,10 @@
   },
   {
    "say": "Eyes open, shade up. The shopping link is in my profile.",
+   "clips": [
+    "cvwEgILCSBPK",
+    "cvCdiHkRhhJb"
+   ],
    "query": [
     "eye makeup close up",
     "woman smiling makeup",
