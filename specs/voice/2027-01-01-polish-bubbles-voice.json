@@ -1,0 +1,83 @@
+{
+ "type": "voice_short",
+ "slug": "v29-polish-bubbles",
+ "lang": "en",
+ "hangul": "매니큐어",
+ "headline": "Stop shaking your polish",
+ "mood": "calm",
+ "seed": 91,
+ "voice_id": "tc_69f2e455ea79fd197aa0476f",
+ "tempo": 1.1,
+ "emotion": "relief",
+ "shareable_line": "Roll, don't shake.",
+ "ai_generated": false,
+ "scenes": [
+  {
+   "say": "Tiny bubbles all over your fresh nail polish?",
+   "query": [
+    "painting nails nail polish",
+    "applying nail polish close up",
+    "manicure nail polish brush"
+   ]
+  },
+  {
+   "say": "It's usually the bottle, not the polish. Shaking it whips air in.",
+   "query": [
+    "nail polish bottle",
+    "nail polish bottles hand",
+    "shaking nail polish"
+   ]
+  },
+  {
+   "say": "Roll the bottle between your palms for about ten seconds instead.",
+   "label": "Step 1",
+   "check": "Roll the bottle, don't shake",
+   "query": [
+    "nail polish bottle hands",
+    "holding nail polish",
+    "nail polish"
+   ]
+  },
+  {
+   "say": "Wipe one side of the brush so each coat goes on thin.",
+   "label": "Step 2",
+   "check": "Wipe one side, thin coats",
+   "query": [
+    "nail polish brush",
+    "applying nail polish",
+    "painting fingernails"
+   ]
+  },
+  {
+   "say": "Wait two minutes between coats, then float on the top coat.",
+   "label": "Step 3",
+   "check": "Two minutes between coats",
+   "query": [
+    "clear top coat nails",
+    "painted nails drying",
+    "manicure close up"
+   ]
+  },
+  {
+   "say": "The common mistake is pumping the brush in and out of the bottle. That pushes air in too.",
+   "label": "Common mistake",
+   "query": [
+    "nail polish brush bottle",
+    "opening nail polish",
+    "manicure table"
+   ]
+  },
+  {
+   "say": "Roll, don't shake. The shopping link is in my profile.",
+   "query": [
+    "painted nails close up",
+    "glossy manicure hands",
+    "nail polish colors"
+   ]
+  }
+ ],
+ "cta": {
+  "line": "Shop the K-beauty picks",
+  "main": "Link in my profile"
+ }
+}
