@@ -1,0 +1,23 @@
+Stock footage (Pixabay: no attribution required; Coverr: attribution required):
+pb12004  whitesession (Pixabay)  https://pixabay.com/videos/id-12004/
+cvwVYeSpEQoZ  Coverr  
+cvkiaKuNFBSt  Coverr  
+cvsAibMdAOQE  Coverr  
+pb80615  My_movie (Pixabay)  https://pixabay.com/videos/id-80615/
+pb73809  innamykytas (Pixabay)  https://pixabay.com/videos/id-73809/
+pb73803  innamykytas (Pixabay)  https://pixabay.com/videos/id-73803/
+pb77006  My_movie (Pixabay)  https://pixabay.com/videos/id-77006/
+cvwEgILCSBPK  Coverr  
+cvCdiHkRhhJb  Coverr  
+
+Shot log:
+   0.0s  scene 1  pb12004  woman, makeup, makeup artist, makeup brush, face, eye, eyelid, beauty, close-up, portrait, model, application, professional, preparation, skin, fashion, eye makeup, cosmetics, smile, natural look
+   3.5s  scene 2  cvwVYeSpEQoZ  Using green makeup, girl, green screen, eyeshadow, makeup, brush, makeup brush, sparkle, pigmented, colorful, beauty, cosmetics, industry, people, artsy, background
+   6.8s  scene 3  cvkiaKuNFBSt  A woman contouring her face, girl, woman, contour, contouring, face, powder, brush, bronzer, bronze, small, round, rounded, mirror, plant, succulent, home, makeup, beauty, cosmetics, industry, people, artsy, background
+   9.1s  scene 3  cvsAibMdAOQE  Blonde woman putting on lipstick, girl, woman, pink, lipstick, makeup, cosmetics, beauty, industry, highlighter, contour, contouring, eyeshadow, powder, powder brush, mascara, small, rounded, mirror, succulent, plant, candle, decoration, interior, beautiful, brushes, people, artsy, background
+  11.4s  scene 4  pb80615  eye, eyelid, eyeshadow, makeup, woman, face, eyebrow, eyelash, eyeliner, mascara, beauty, cosmetics, skin, close-up, portrait, pink, purple, black hair, eye makeup, glamour, iris
+  14.9s  scene 5  pb73809  woman, makeup, makeup artist, eyeliner, eyeshadow, eye makeup, beauty, portrait, face, cosmetic brush, application, blue eyeshadow, glamour, model, close-up, cosmetics, beauty treatment, professional makeup, dark hair, brown eyes
+  18.6s  scene 6  pb73803  woman, makeup, eyeshadow, makeup brush, eye, eyelid, makeup application, beauty, cosmetics, model, portrait, close-up, getting ready, makeup artist, eyebrow, face, earring, black hair, brown eyeshadow, beauty routine
+  21.5s  scene 6  pb77006  woman, eye, makeup, eyeshadow, eyeliner, eyelash, eyebrow, mascara, cosmetic, beauty, face, skin, close-up, colorful, blue, pink, orange, gradient, blinking, portrait, black-hair
+  24.5s  scene 7  cvwEgILCSBPK  Woman showing off her makeup, brilliant, slow motion, bright, face, diamond, girl, makeup, brunette, cosmetics, mua, skin, close up, beauty, shining, smiling, industry, skincare
+  27.2s  scene 7  cvCdiHkRhhJb  Woman with orange eye makeup, girl, woman, female, human, model, orange, eyes, makeup, black, arrow, face, portrait, pose, photography, photographer, filming, interesting, beautiful, colorful, people, artsy, background
