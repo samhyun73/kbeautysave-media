@@ -1,0 +1,61 @@
+{
+ "slug": "day91-polish-bubbles-zh",
+ "lang": "zh",
+ "mood": "calm",
+ "seed": 91,
+ "hangul": "매니큐어",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "매니큐어 · 韩式美甲",
+   "title": "起泡了？",
+   "sub": "问题在摇瓶 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "搓一搓",
+   "line": "双手掌心搓10秒",
+   "sub": "别上下摇瓶",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "刷一边",
+   "line": "每层都薄薄的",
+   "sub": "太厚会锁住空气",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "等2分钟",
+   "line": "每层之间",
+   "sub": "表干再刷下一层",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "一笔亮油",
+   "line": "顺着刷一次",
+   "sub": "不要来回刷",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "要搓，",
+    "别摇。"
+   ],
+   "sub": "空气就进不去",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 2.6
+  }
+ ]
+}

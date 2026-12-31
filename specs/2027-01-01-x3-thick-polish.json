@@ -1,0 +1,55 @@
+{
+ "slug": "day91x3-thick-polish",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 2093,
+ "transition": "smoothleft",
+ "hangul": "희석제",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Nail polish",
+   "title": "Polish gone thick?",
+   "sub": "Don't toss it yet ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Use thinner",
+   "line": "2–3 drops of nail thinner",
+   "sub": "Not polish remover.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Roll it",
+   "line": "palms, about a minute",
+   "sub": "Then test one nail.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Wipe the rim",
+   "line": "a little remover on it",
+   "sub": "So the cap seals tight.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "A few drops,",
+    "not a splash."
+   ],
+   "sub": "Add more only if needed.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ]
+}

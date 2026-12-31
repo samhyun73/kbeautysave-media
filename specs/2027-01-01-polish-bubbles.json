@@ -1,0 +1,111 @@
+{
+ "slug": "day91-polish-bubbles",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 91,
+ "hangul": "매니큐어",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "매니큐어 · Korean nails",
+   "title": "Bubbles in your polish?",
+   "sub": "It's the shake ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Roll it",
+   "line": "10 s between your palms",
+   "sub": "Never shake the bottle.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Thin coats",
+   "line": "wipe one side of the brush",
+   "sub": "Thick coats trap air.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Wait 2 min",
+   "line": "between every coat",
+   "sub": "Touch-dry, then the next.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Float it",
+   "line": "top coat in one pass",
+   "sub": "No going back over it.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Roll,",
+    "don't shake."
+   ],
+   "sub": "Keep the air out.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ],
+ "pin": {
+  "kicker": "Korean nails at home",
+  "title": "Bubble-Free Polish",
+  "sub": "How to paint nails without bubbles",
+  "steps": [
+   {
+    "title": "Roll it",
+    "body": "10 s between your palms."
+   },
+   {
+    "title": "Thin coats",
+    "body": "Wipe one side, wait 2 min."
+   }
+  ],
+  "avoid": [
+   "Shaking the bottle",
+   "Pumping the brush"
+  ],
+  "note": "Find nail polish at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "New Year Nail Kit",
+   "dates": "31 Dec – 7 Jan",
+   "dates_label": "New Year Sale",
+   "sub": "Canada · Australia on Olive Young Global",
+   "items": [
+    {
+     "title": "A base coat",
+     "body": "One thin layer first."
+    },
+    {
+     "title": "A sheer polish",
+     "body": "Two thin coats."
+    },
+    {
+     "title": "A quick-dry top coat",
+     "body": "Floated on in one pass."
+    },
+    {
+     "title": "Polish remover",
+     "body": "Wipe nails before you start."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}

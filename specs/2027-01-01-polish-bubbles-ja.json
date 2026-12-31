@@ -1,0 +1,84 @@
+{
+ "slug": "day91-polish-bubbles-ja",
+ "lang": "ja",
+ "mood": "calm",
+ "seed": 91,
+ "hangul": "매니큐어",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "매니큐어 · 韓国ネイル",
+   "title": "泡だらけ？",
+   "sub": "原因はボトルを振ること ↓",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "手で転がす",
+   "line": "手のひらで10秒",
+   "sub": "上下に振らない",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "片面をしごく",
+   "line": "毎回うすく塗る",
+   "sub": "厚塗りは空気を閉じ込める",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "2分待つ",
+   "line": "1度塗りごとに",
+   "sub": "触って乾いたら次へ",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "トップは一度",
+   "line": "のせるように一筆",
+   "sub": "往復しない",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "振らずに、",
+    "転がす。"
+   ],
+   "sub": "空気を入れない",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "title": "保存してね",
+   "code_label": "ログイン後 クーポンコード",
+   "where_html": "<b>Olive Young Global</b> で5%オフ",
+   "tags": "#PR #oliveyoungaffiliate",
+   "dur": 3.0
+  }
+ ],
+ "pin": {
+  "kicker": "韓国ネイル",
+  "title": "気泡ゼロの塗り方",
+  "sub": "マニキュアは振らずに転がす",
+  "steps": [
+   {
+    "title": "手で転がす",
+    "body": "手のひらで10秒"
+   },
+   {
+    "title": "うすく塗る",
+    "body": "1度ごとに2分待つ"
+   }
+  ],
+  "avoid": [
+   "ボトルを振る",
+   "ハケを出し入れする"
+  ],
+  "note": "ネイルは Olive Young Global で",
+  "code_line": "ログイン後、Olive Young Global の決済で5%オフ",
+  "avoid_label": "やらないこと",
+  "tag": "#PR"
+ }
+}

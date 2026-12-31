@@ -1,0 +1,54 @@
+{
+ "slug": "day91x2-dont-shake",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 1092,
+ "hangul": "기포",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Nail polish",
+   "title": "Still shaking the bottle?",
+   "sub": "That's where bubbles start ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Roll instead",
+   "line": "palms, about 10 seconds",
+   "sub": "Mixes it, no air.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Let it sit",
+   "line": "a minute if you shook it",
+   "sub": "Bubbles rise and pop.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Brush, once",
+   "line": "no pumping in and out",
+   "sub": "Wipe it on the neck.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Mix it gently,",
+    "paint it thin."
+   ],
+   "sub": "Air is the enemy.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ]
+}
