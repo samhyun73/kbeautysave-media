@@ -1,0 +1,29 @@
+  search 'woman applying eyeshadow': 60 Pixabay, 13 Coverr
+  search 'eyeshadow brush eyelid': 60 Pixabay, 1 Coverr
+  search 'eye makeup close up': 60 Pixabay, 13 Coverr
+scene 1: 8 on-topic clips (4 Coverr)
+  search 'woman makeup mirror': 60 Pixabay, 14 Coverr
+  search 'eye makeup mirror': 60 Pixabay, 0 Coverr
+  search 'eyeshadow palette': 21 Pixabay, 14 Coverr
+scene 2: 8 on-topic clips (3 Coverr)
+  search 'woman looking in mirror makeup': 60 Pixabay, 3 Coverr
+  search 'applying makeup mirror': 60 Pixabay, 7 Coverr
+  search 'makeup mirror': 60 Pixabay, 16 Coverr
+scene 3: 8 on-topic clips (5 Coverr)
+  search 'eyeshadow brush blending': 60 Pixabay, 1 Coverr
+  search 'blending eyeshadow': 43 Pixabay, 1 Coverr
+  search 'eye makeup brush': 60 Pixabay, 6 Coverr
+scene 4: 8 on-topic clips (4 Coverr)
+  search 'glitter eyeshadow': 60 Pixabay, 0 Coverr
+  search 'shimmer eye makeup': 60 Pixabay, 1 Coverr
+  search 'finger applying eyeshadow': 59 Pixabay, 1 Coverr
+scene 5: 8 on-topic clips (0 Coverr)
+  search 'eyes closed makeup': 60 Pixabay, 19 Coverr
+  search 'eyeshadow closed eyes': 60 Pixabay, 4 Coverr
+  search 'makeup artist eye': 60 Pixabay, 11 Coverr
+scene 6: 8 on-topic clips (4 Coverr)
+  search 'eye makeup close up': 60 Pixabay, 13 Coverr
+  search 'woman smiling makeup': 60 Pixabay, 6 Coverr
+  search 'eyeshadow palette': 21 Pixabay, 14 Coverr
+scene 7: 8 on-topic clips (5 Coverr)
+candidates: 56 clips in 7 scenes -> out/vs/candidates.jpg
