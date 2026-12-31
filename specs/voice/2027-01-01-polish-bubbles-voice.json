@@ -37,7 +37,7 @@
    ]
   },
   {
-   "say": "Roll the bottle between your palms for about ten seconds instead.",
+   "say": "Roll the bottle between your palms for about ten seconds instead. It mixes the color without the air.",
    "label": "Step 1",
    "check": "Roll the bottle, don't shake",
    "query": [
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "say": "Wait two minutes between coats, then float on the top coat.",
+   "say": "Wait about two minutes between coats, until each one is touch-dry, then float on the top coat.",
    "label": "Step 3",
    "check": "Two minutes between coats",
    "query": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "say": "Roll, don't shake. The shopping link is in my profile.",
+   "say": "Roll, don't shake, and keep every coat thin. The shopping link is in my profile.",
    "query": [
     "painted nails close up",
     "glossy manicure hands",
