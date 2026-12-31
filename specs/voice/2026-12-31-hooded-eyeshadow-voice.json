@@ -3,7 +3,7 @@
  "slug": "v28-hooded-eyeshadow",
  "lang": "en",
  "hangul": "아이섀도",
- "headline": "Eyeshadow gone when eyes open?",
+ "headline": "Hooded eyes hide shadow?",
  "mood": "bright",
  "seed": 90,
  "voice_id": "tc_6a7446c19f2d7dfed990a900",
@@ -15,8 +15,8 @@
   {
    "say": "Eyeshadow disappearing the second you open your eyes?",
    "clips": [
-    "pb12004",
-    "cv0nq4v90yNo"
+    "pb77006",
+    "pb12004"
    ],
    "query": [
     "woman applying eyeshadow",
@@ -82,8 +82,7 @@
    "say": "The common mistake is blending along your crease with your eyes closed. It folds away.",
    "label": "Common mistake",
    "clips": [
-    "pb73803",
-    "pb77006"
+    "pb73803"
    ],
    "query": [
     "eyes closed makeup",
