@@ -1,0 +1,63 @@
+{
+ "slug": "day92x3-color-corrector",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 2094,
+ "transition": "smoothleft",
+ "hangul": "색보정",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Color corrector",
+   "title": "Green, peach or lavender?",
+   "sub": "Here's which does what ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Green",
+   "line": "on red areas, thinly",
+   "sub": "Red and green cancel out.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Peach",
+   "line": "on blue-ish dark circles",
+   "sub": "Orange-ish for deeper skin.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Lavender",
+   "line": "on a dull, yellow tone",
+   "sub": "A sheer layer is enough.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Then your base",
+   "line": "tap it on, don't wipe",
+   "sub": "Corrector stays put.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "A thin veil,",
+    "not a mask."
+   ],
+   "sub": "Less is easier to blend.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ]
+}

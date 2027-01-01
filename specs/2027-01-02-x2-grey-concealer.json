@@ -1,0 +1,54 @@
+{
+ "slug": "day92x2-grey-concealer",
+ "lang": "en",
+ "mood": "calm",
+ "seed": 1093,
+ "hangul": "다크서클",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Under-eye concealer",
+   "title": "Concealer turning grey?",
+   "sub": "It's the shade, not you ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Peach first",
+   "line": "thin, only on the blue",
+   "sub": "It cancels the grey tone.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Near-match on top",
+   "line": "close to your skin tone",
+   "sub": "Not two shades lighter.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Tap the edges",
+   "line": "ring finger, a tiny amount",
+   "sub": "Thick layers crease.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Cancel the colour,",
+    "then conceal."
+   ],
+   "sub": "Light alone goes ashy.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "day92-concealer-shade-zh",
+ "lang": "zh",
+ "mood": "bright",
+ "seed": 92,
+ "transition": "smoothup",
+ "hangul": "컨실러",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "遮瑕 误区 vs 真相",
+   "title": "越亮越好？",
+   "sub": "韩国彩妆说：不对 ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "痘印：选同色",
+   "line": "在下颌线上试色",
+   "sub": "太亮反而更显眼。",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "黑眼圈：橘调",
+   "line": "薄薄盖住发青处",
+   "sub": "再叠接近肤色的。",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "点拍，别抹",
+   "line": "无名指或小刷子",
+   "sub": "只晕开边缘。",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "轻轻定妆",
+   "line": "少量散粉按压",
+   "sub": "只压容易卡纹处。",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "贴近肤色，",
+    "不选更亮。"
+   ],
+   "sub": "太亮会发灰。",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "先收藏。",
+   "code_label": "额外95折 优惠码",
+   "where_html": "在 <b>Olive Young Global</b><br>结账时输入",
+   "tags": "#广告",
+   "dur": 2.6
+  }
+ ]
+}

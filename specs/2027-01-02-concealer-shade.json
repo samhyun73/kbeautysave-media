@@ -1,0 +1,112 @@
+{
+ "slug": "day92-concealer-shade",
+ "lang": "en",
+ "mood": "bright",
+ "seed": 92,
+ "transition": "smoothup",
+ "hangul": "컨실러",
+ "frames": [
+  {
+   "type": "hook",
+   "kicker": "Myth vs fact",
+   "title": "Lighter concealer hides more?",
+   "sub": "Korean makeup says no ↓",
+   "dur": 2.5
+  },
+  {
+   "type": "step",
+   "title": "Spots: exact match",
+   "line": "test it on your jawline",
+   "sub": "Lighter makes them pop.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Dark circles: peach",
+   "line": "a thin layer on the blue",
+   "sub": "Then a near-match on top.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Tap, don't swipe",
+   "line": "ring finger or a small brush",
+   "sub": "Blend only the edges.",
+   "tone": "cool",
+   "dur": 2.6
+  },
+  {
+   "type": "step",
+   "title": "Set it lightly",
+   "line": "a little powder, pressed on",
+   "sub": "Only where it creases.",
+   "tone": "warm",
+   "dur": 2.6
+  },
+  {
+   "type": "statement",
+   "lines": [
+    "Match your skin,",
+    "not a shade lighter."
+   ],
+   "sub": "Too light reads grey.",
+   "dur": 2.5
+  },
+  {
+   "type": "cta",
+   "title": "Save this one.",
+   "dur": 2.6
+  }
+ ],
+ "pin": {
+  "kicker": "Korean makeup at home",
+  "title": "Concealer Shade Guide",
+  "sub": "How to choose your concealer shade",
+  "steps": [
+   {
+    "title": "Spots",
+    "body": "Exact match, tested on the jaw."
+   },
+   {
+    "title": "Dark circles",
+    "body": "Thin peach first, then a near-match."
+   }
+  ],
+  "avoid": [
+   "A shade lighter on spots",
+   "Thick swipes under the eyes"
+  ],
+  "note": "Find concealer at Olive Young Global."
+ },
+ "pins": [
+  {
+   "layout": "deal",
+   "kicker": "K-beauty sale",
+   "title": "New Year Base Kit",
+   "dates": "31 Dec – 7 Jan",
+   "dates_label": "New Year Sale",
+   "sub": "Canada · Australia on Olive Young Global",
+   "items": [
+    {
+     "title": "A skin-match concealer",
+     "body": "Test it on your jawline."
+    },
+    {
+     "title": "A peach corrector",
+     "body": "Thin, only on the blue."
+    },
+    {
+     "title": "A small flat brush",
+     "body": "Tap, don't swipe."
+    },
+    {
+     "title": "A light setting powder",
+     "body": "Pressed on, where it creases."
+    }
+   ],
+   "note": "Sign in, then enter KBEAUTY73 at checkout for an extra 5% off."
+  }
+ ]
+}
